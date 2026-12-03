@@ -6,12 +6,75 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: dsb\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);\n"
 "Generated-By: Pontoon\n"
+
+#: sites/common/includes/base/moz-footer-block.html:13 sites/common/includes/base/moz-footer.html:8
+msgid "Privacy Policy"
+msgstr ""
+
+#: sites/common/includes/base/moz-footer-block.html:14 sites/common/includes/base/moz-footer.html:9 sites/updates.thunderbird.net/includes/base/footer.html:13
+#: sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428
+#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:275 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:294
+#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:410
+msgid "Cookies"
+msgstr "Cookieje"
+
+#: sites/common/includes/base/moz-footer-block.html:15 sites/common/includes/base/moz-footer.html:10 sites/updates.thunderbird.net/includes/base/footer.html:15
+#: sites/www.thunderbird.net/contact/index.html:41 sites/www.thunderbird.net/includes/appeal-footer.html:11 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:356
+#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:432 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:279
+#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:298 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:414
+msgid "Legal"
+msgstr "Pšawniske"
+
+#: sites/common/includes/base/moz-footer-block.html:16 sites/common/includes/base/moz-footer.html:11 sites/updates.thunderbird.net/includes/base/footer.html:17
+#: sites/www.thunderbird.net/includes/appeal-footer.html:13
+msgid "Send DMCA Notice"
+msgstr "Powěźeńku DMCA pósłaś"
+
+#: sites/common/includes/base/moz-footer-block.html:17 sites/common/includes/base/moz-footer.html:12 sites/updates.thunderbird.net/includes/base/footer.html:19
+#: sites/www.thunderbird.net/includes/appeal-footer.html:15
+msgid "Report Fraud"
+msgstr "Wobšudu k wěsći daś"
+
+#: sites/common/includes/base/moz-footer-block.html:18 sites/common/includes/base/moz-footer.html:13 sites/updates.thunderbird.net/includes/base/footer.html:21
+#: sites/www.thunderbird.net/includes/appeal-footer.html:17 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:360 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:436
+#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:283 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:302
+#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:418
+msgid "Participation Guidelines"
+msgstr "Wobźěleńske směrnice"
+
+#: sites/common/includes/base/moz-footer-block.html:23
+#, python-format
+msgid ""
+"Thunderbird Technologies Corporation.\n"
+"      Proudly part of the Mozilla family.\n"
+"      Portions of this content are ©1998–%(current_year)s by individual\n"
+"      contributors. Content available under\n"
+"      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
+msgstr ""
+
+#: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
+#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
+#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:326 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:442
+msgid "Contribute to this site"
+msgstr "K toś tomu sedłoju pśinosowaś"
+
+#: sites/common/includes/base/moz-footer.html:17
+#, python-format
+msgid ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>Proudly part of the Mozilla family.</em>\n"
+"        Portions of this content are ©1998–%(current_year)s by individual\n"
+"        contributors. Content available under\n"
+"        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -30,8 +93,9 @@ msgid "Thunderbird for Android. Follow the roadmap from active work to to future
 msgstr "Thunderbird za Android. Slědujśo wuwijańskemu planoju wót aktiwnego źěła do pśichodnych idejow. Casowe plany mógu se změniś, dokulaž wuknjomy a wóspjetujomy."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:6 sites/roadmaps.thunderbird.net/desktop/index.html:6 sites/roadmaps.thunderbird.net/ios/index.html:6
-msgid "Last updated July 23, 2026"
-msgstr "Slědna aktualizacija: 23. julija 2026"
+#: sites/roadmaps.thunderbird.net/services/index.html:6
+msgid "Last updated October 22, 2026"
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/android/index.html:7
 msgid "Download Thunderbird for Android"
@@ -56,80 +120,103 @@ msgid "Notifications &amp; Synchronization"
 msgstr "Powěźeńki a synchronizacija"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:12
-msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-msgstr "Smy to z programa pśestrukturěrowanja wułamali, aby toś tej wěstej procy prioritu dali, dokulaž wjele z niskich pógódnośenjow togodla eksistěrujo a na to słuchamy, což našo zgromaźeństwo co."
+msgid ""
+"Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
+"documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
+msgstr ""
 
-#: sites/roadmaps.thunderbird.net/android/index.html:14 sites/roadmaps.thunderbird.net/desktop/index.html:18 sites/roadmaps.thunderbird.net/ios/index.html:14
-#: sites/roadmaps.thunderbird.net/services/index.html:14
+#: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
+msgid "Calendar Exploration"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:13
+msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
+#: sites/roadmaps.thunderbird.net/services/index.html:15
 msgid "Planned"
 msgstr "Planowany"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:16
+#: sites/roadmaps.thunderbird.net/android/index.html:17
 msgid "Message List Improvements"
 msgstr "Pólěpšenja powěsćoweje lisćiny"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:16
+#: sites/roadmaps.thunderbird.net/android/index.html:17
 msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-"improving this primary view and addressing all major concerns."
+"improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
-"Wužywarje pśepóruju nejwěcej casa z powěsćoweju lisćinu, cakaju na zacytanje powěsćow, kulaju, aby powěsći namakali a interagěruju malsnje z nimi pśez akcije šmarnjenja. Toś ta proca měri se na "
-"pólěpšenje toś togo głownego naglěda a na rozwězanje wšych wažnych problemow."
 
-#: sites/roadmaps.thunderbird.net/android/index.html:17
+#: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
 msgstr "Wuslěźenje pódpěry JMAP"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:17
-msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-msgstr "Wuslěźćo integraciju JMAP a zgóńśo, což groni, na Android nowy protokol pśidaś a zawěsććo pśichodny šćit pśeśiwo proprietarnym protokolam."
-
 #: sites/roadmaps.thunderbird.net/android/index.html:18
+msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
 msgstr "Pólěpšenja powěsćowego naglěda – faza 2"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:18
-msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
+#: sites/roadmaps.thunderbird.net/android/index.html:19
+msgid ""
+"Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
+"planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
 msgstr ""
-"Powěsćowy naglěd modernizěrowaś, aby se nejwidobnjejše problemy kaž z wobchadom z pśidankami, zacytanim powěsćow, měritkom, wótwónoźowanim wobrazow atd. rozwězali. Pśez to ma dožywjenje z konkurencu"
-" pśirownujobne byś."
 
-#: sites/roadmaps.thunderbird.net/android/index.html:20 sites/roadmaps.thunderbird.net/desktop/index.html:22 sites/roadmaps.thunderbird.net/ios/index.html:19
+#: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
 msgid "Shipped"
 msgstr "Librowany"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:23
+msgid "HTML Signatures"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:23
+msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/desktop/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:27
+#: sites/roadmaps.thunderbird.net/ios/index.html:26 sites/roadmaps.thunderbird.net/services/index.html:21 sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:23 sites/roadmaps.thunderbird.net/services/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:25
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "September 2026"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "CASA Approval"
 msgstr "Pśizwólenje CASA"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "Complete the Cloud Application Security Assessment (CASA)"
 msgstr "Cloud Application Security Assessment (CASA) dokóńcyś"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "March 2025"
 msgstr "Měrc 2025"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23
+#: sites/roadmaps.thunderbird.net/android/index.html:25
 msgid "Thundermail Integration - QR Code Login"
 msgstr "Integracija Thundermail – pśizjawjenje z QR-kodom"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23
+#: sites/roadmaps.thunderbird.net/android/index.html:25
 msgid "Added and prioritized due to the Thundermail release. Implemented one-click OAuth on the first screen and implemented QR code scanning for Thundermail (from web) for easy account setup."
 msgstr "Wersije Thundermail dla pśidane a priorizěrowane. Jadnoklinjeński OAuth jo se na prědnej wobrazowce implementěrował a scannowanje QR-koda za Thundermail (z weba) za lažku konfiguraciju."
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/android/index.html:24 sites/roadmaps.thunderbird.net/desktop/index.html:30
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/roadmaps.thunderbird.net/ios/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:21
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:25 sites/roadmaps.thunderbird.net/android/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:34
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35 sites/roadmaps.thunderbird.net/ios/index.html:25 sites/roadmaps.thunderbird.net/services/index.html:27
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "June 2026"
 msgstr "Junij 2026"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:24
+#: sites/roadmaps.thunderbird.net/android/index.html:26
 msgid "Message View Improvements - Phase 1"
 msgstr "Pólěpšenja powěsćowego naglěda – faza 1"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:24
+#: sites/roadmaps.thunderbird.net/android/index.html:26
 msgid ""
 "We added a message header indicator as well as an attachment button. Now attachments are shown in-line as well as at the bottom of the message. We also improved text rendering and tackled the worst "
 "HTML and CSS rendering bug reports, to mitigate the most glaring issues."
@@ -154,8 +241,10 @@ msgid "Exchange (EWS, GraphAPI)"
 msgstr "Exchange (EWS, GraphAPI)"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:11
-msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-msgstr "Źěło na protokolu Exchange zakóńcyś, aby se wšykne wersije Exchange a Microsoft 365 pódpěrali, inkluziwnje pódpěru za kalender a adresnik."
+msgid ""
+"Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
+"calendar discovery and event sync have been implemented."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
@@ -180,113 +269,151 @@ msgstr "Pólěpšenja koděrowanja a wěstoty"
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid ""
 "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-"vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
+"vulnerabilities, upstream changes, AI-powered sec reports and regressions. Post-quantum encryption has also come a long way, see the"
 msgstr ""
-"Pólěpšowanje pódpěry a wótekšyśa OpenPGP a S/SMIME, pólěpšowanje slědowańskego šćita za e-mail a zmócnjenje šćita pśeśiwo mejlkam złoźejstwa. To se cełe lěto pókšacujo, mjaztym až na zranjobnosći "
-"wusokeje priority, upstreamowe změny, wěstotne rozpšawy zepěrane na KI a regresije reagěrujomy. (stajne wótwardowanje)"
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:14
+msgid "PQC testing page"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:14
+msgid ". (Ongoing maintenance)"
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
 msgid "Settings Interface Improvements"
 msgstr "Pólěpšenja pówjercha nastajenjow"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
-msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-msgstr "Zrumowanje a pśetwórjenje nastajenjow w pśeglědnjejšych wótrězkach a pólěpšone pytanje. Wopšašowanje wužywarjow buźo kóńcny wuslědk bejnje wobwliwowaś."
+msgid ""
+"Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result. We are aiming to have all the strings, content "
+"navigation, and a first round of UI refresh completed by the end of 2026."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Calendar Dialogs UI/UX"
 msgstr "UI/UX kalenderowych dialogow"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
-msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-msgstr "Wótnowjenje kalenderowego pówjercha a wužywaŕske dožywjenje zakóńcyś. Někotare protokole, kótarež ze změnami wobchadaju, su snaź trjebne."
+msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
+msgstr ""
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:20
+#: sites/roadmaps.thunderbird.net/desktop/index.html:17
+msgid "System Add-on Integration - Remote Updates"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:17
+msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:21
+msgid "Conversation View"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:21
+msgid "Display related messages together as a single conversation. This work depends on the new Global Database (Panorama)."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:22
+msgid "JMAP"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:22
+msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid "OAuth2 Enhancements"
 msgstr "Pólěpšenja OAuth2"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:20
+#: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid ""
 "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-"Thundermail sign-in experience."
+"Thundermail sign-in experience. Delivery began in 154."
 msgstr ""
-"OAuth jo wuznamna iniciatiwa dla rozwijajucych se pominanjow awtentifikacije póbitowarjowo (inkluziwnje zawjeźenje PKCE), pólěpšenjow na wobglědowaku bazěrujuceje awtentifikacije a trjebnosći, "
-"direktne pśizjawjeńske dožywjenje Thundermail bitowaś."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24
+#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+msgid "Thunderbird Enterprise"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "First Time User Experience: Account Hub"
 msgstr "Prědny kšac wužywaŕskego dožywjenja: Kontowy centrum"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "Complete Account Hub for all account creations, enable it for first time users."
 msgstr "Kontowy centrum za wšykne kontowe załoženja zakóńcyś, zmóžniśo jen za prědnych wužywarjow."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/desktop/index.html:25 sites/roadmaps.thunderbird.net/ios/index.html:23
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28 sites/roadmaps.thunderbird.net/desktop/index.html:29 sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid "March 2026"
 msgstr "Měrc 2026"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:25
+#: sites/roadmaps.thunderbird.net/desktop/index.html:29
 msgid "Unobtrusive Signatures"
 msgstr "Njenadpadne signatury"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:25
+#: sites/roadmaps.thunderbird.net/desktop/index.html:29
 msgid "This was part of the larger “Encryption and Security Improvements” initiative and has been completed to reduce confusion around OpenPGP signatures."
 msgstr "To jo było źěl wětšeje iniciatiwy „Pólěpšenja koděrowanja a wěstoty“ a jo se zakóńcyło, aby konfuziju wó signaturach OpenPGP reducěrowało."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "Exchange Email Support"
 msgstr "Pódpěra za e-mail Exchange"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "Full support of email operations and account creation."
 msgstr "Dopołna pódpěra za e-mailowe operacije a załoženje kontow."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "November 2025"
 msgstr "Nowember 2025"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27 sites/updates.thunderbird.net/thunderbird/140.0/whatsnew/index.html:79
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/updates.thunderbird.net/thunderbird/140.0/whatsnew/index.html:79
 msgid "Native OS Notifications"
 msgstr "Natiwne powěźeńki ze źěłowego systema"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31
 msgid "Add quick actions to reply, delete, mark messages as read/unread, and manage the notifications."
 msgstr "Pśidajśo malsne akcije, aby powěsći, jo ako pśecytane/njecytane markěrował, jo wulašował a na nje wótegronił a powěźeńki zastojał."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27 sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "July 2025"
 msgstr "Julij 2025"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "Implement Glean Telemetry"
 msgstr "Telemetriju Glean implementěrowaś"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "Move away from the old telemetry implementation and add the new Glean Telemetry."
 msgstr "Rozžognujśo se wót stareje implementacije telemetrije a pśidajśo nowu telemetriju Glean."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "April 2025"
 msgstr "Apryl 2025"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "In-App Notifications"
 msgstr "Powěźeńki w nałoženju"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "Implement a new notification system that allows the Thunderbird team to push important, time-sensitive information directly to a user's Thunderbird desktop client."
 msgstr "Implementěrowanje nowego systema powěźeńkow, kótaryž teamoju Thunderbird zmóžnja, wažne, wót casa wótwisne informacije direktnje na desktopowy Thunderbird wužywarja pósłaś."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "May 2025"
 msgstr "Maj 2025"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:30
+#: sites/roadmaps.thunderbird.net/desktop/index.html:34
 msgid "First Time User Experience"
 msgstr "Prědne wužywaŕske dožywjenje"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:30
+#: sites/roadmaps.thunderbird.net/desktop/index.html:34
 msgid ""
 "We had to refocus on the email onboarding section of the Account Hub due to Exchange, Graph, and Thundermail release. User feedback &amp; telemetry data points at a large percentage of manual config"
 " usage, and the new protocols come with very complex manual user flows. First introduction of a 1-click setup OAuth for Thundermail."
@@ -295,13 +422,17 @@ msgstr ""
 "wjelika procentowa sajźba konfiguracije se manuelnje pśewjeźo a nowe protokole wjelgin kompleksne manuelne wužywaŕske wótběgi sobu pśinjasu. Prědne zawjeźenje konfiguracije OAuth za Thundermail z 1 "
 "kliknjenim."
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35
 msgid "System add-on integration"
 msgstr "Integracija systemowego dodanka"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35
 msgid "Allowing to ship ad-hoc features faster for objectives that supersede the release train. This will be in 153!"
 msgstr "Zmóžnja, funkcije ad-hoc malsnjej za cele k dispoziciji stajiś, kótarež wózjawjeński śěg narownuju. To buźo we wersiji 153 k dispoziciji!"
+
+#: sites/roadmaps.thunderbird.net/includes/base/base.html:11
+msgid "Thunderbird's Public Roadmaps"
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/includes/base/base.html:12 sites/updates.thunderbird.net/includes/base/base.html:1 sites/www.thunderbird.net/includes/base/base.html:15
 msgid "Thunderbird is a free email application that’s easy to set up and customize - and it’s loaded with great features!"
@@ -428,7 +559,7 @@ msgstr "Desktopowy wuwijański plan pokazaś"
 msgid "View roadmap"
 msgstr "Wuwijański plan pokazaś"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:23
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:23 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
 msgid "Android"
 msgstr "Android"
 
@@ -440,7 +571,7 @@ msgstr "Transparentny pśeglěd pśichodnych funkcijow a pólěpšenjow Android.
 msgid "View Android roadmap"
 msgstr "Wuwijański plan za Android pokazaś"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:39
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:39 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
 msgid "iOS"
 msgstr "iOS"
 
@@ -452,7 +583,7 @@ msgstr "Priority za wugbaśe, bźezbariernosć a mobilne wužywaŕske dožywjenj
 msgid "View iOS roadmap"
 msgstr "Wuwijański plan iOS pokazaś"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:54
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:54 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
 msgid "Services"
 msgstr "Słužby"
 
@@ -463,6 +594,14 @@ msgstr "Slědujśo wuwijańskemu planoju słužbow, aby zgónił, co za Thunderm
 #: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:62
 msgid "View services roadmap"
 msgstr "Wuwijański plan słužbow pokazaś"
+
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:152
+msgid "Fund the work behind these roadmaps."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:153
+msgid "Donate Now"
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/includes/base/nav.html:24 sites/www.thunderbird.net/includes/base/nav.html:24
 msgid "Meet the powerful email, calendar, and contacts app for Windows, Linux, and macOS."
@@ -524,6 +663,30 @@ msgstr "Logo Thunderbird"
 msgid "Open or close site navigation"
 msgstr "Sedłowu nawigaciju wócyniś a zacyniś"
 
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:14
+msgid "Project roadmaps"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
+msgid "Desktop roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
+msgid "Desktop"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
+msgid "Android roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
+msgid "iOS roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
+msgid "Services roadmap"
+msgstr ""
+
 #: sites/roadmaps.thunderbird.net/ios/index.html:4
 msgid "iOS Roadmap"
 msgstr "Wuwijański plan za iOS"
@@ -541,43 +704,48 @@ msgid "Full Email Writing and Reading Experience"
 msgstr "Wobšyrne dožywjenje pśi pisanju a cytanju mejlkow"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
-msgid ""
-"Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-" piece is to connect the protocol and database to render email."
+msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
 msgstr ""
-"Implementěrowanje dopołnego cytańskego a pisańskego e-mailowego dožywjenja na mobilnych rědach, inkluziwnje zachopnu pódpěru za skoděrowane powěsći (OpnePGP a S/MIME z eksistěrujucymi bibliotekami)."
-" WYSIWYG se něnto dokóńcyjo. Pśiducy nadawk jo, protokol a datowu banku jaden z drugeju zwězaś, aby se e-mail zwobrazniła."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
-msgid "JMAP Support - Exploration"
-msgstr "Pódpěra JMAP – wuslěźenje"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:12
-#, python-format
-msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-msgstr "Južo 80 % dokóńcone. Dopołny protokol z cełeju zakładneju infrastrukturu ma se na městnje implementěrowaś."
+msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
 msgstr "Pódpěra JMAP – dopołna implementacija"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
-msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-msgstr "Pódpěra protokola JMAP ako jaden z prědnych pśidatnych protokolow, kótarež pó standarźe zwenka IMAP k dispoziciji stajamy. Tuchylu dawamy IMAP a prědnej wužywaŕskej wersiji prioritu."
+msgid ""
+"Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
+" 2027."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
-msgid "Database"
-msgstr "Datowa banka"
+msgid "Database - Phase 2"
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
-msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-msgstr "Změnjamy wašnju, kak e-mail pufrujomy, aby wužywaŕski pówjerch malsnjej wužywali a pśepołožujomy źěło z datoweju banku, kótarež pó wózjawjanju prědneje wersije nastawa, na wužywarjow."
+msgid ""
+"Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
+msgstr ""
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/ios/index.html:18
+msgid "Email Encryption Support"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:18
+msgid ""
+"Initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). This was previously part of the Full Email Writing and Reading Experience initiative and is now planned for 2027."
+" We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
+"(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
 msgstr "Architektura"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid ""
 "Establish a robust and scalable architecture to begin the Thunderbird for iOS project and create the backend. This architecture will include strategies for code sharing across platforms, taking into"
 " account the Android and Desktop clients."
@@ -585,35 +753,43 @@ msgstr ""
 "Napóranje robustneje a skalěrujobneje architektury za wózjawjenje projekta Thunderbird za iOS a napóranje backenda. Toś ta architektura buźo strategije za źělenje koda pśez platformy wopśimowaś, "
 "źiwajucy na klienty za Android a desktop."
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Autoconfiguration"
 msgstr "Awtomatiska konfiguracija"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Add DNS MX lookup to autoconfig feature library and move SRV record lookup into autoconfig feature library and delete Autodiscover core library"
 msgstr ""
 "Pśidaśe wótpšašowanja DNS MX k bibliotece funkcijow awtomatiskeje konfiguracije a pśesunjenje wótpšašowanja zapiskow do biblioteki funkcijow awtomatiskeje konfiguracije a lašowanje jědroweje "
 "biblioteki Autodiscover"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "September 2025"
 msgstr "September 2025"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:23
+#: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Account Creation Flow"
 msgstr "Wótběg kontowego załoženja"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:23
+#: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Implement a full automated and manual setup, including autodiscovery and OAuth."
 msgstr "Implementěrowanje dopołneje awtomatizěrowaneje a manuelneje konfiguracije, inkluziwnje awtomatiske namakanje a OAuth."
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/ios/index.html:25
 msgid "iOS Create Protocol &amp; Framework"
 msgstr "Protokol iOS Create a Framework"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/ios/index.html:25
 msgid "Implement the IMAP protocol first as it's the most widespread protocol currently in use. We completed the protocol work and basic framework."
 msgstr "Implementěrowanje protokola IMAP, dokulaž jo nejdalej rozšyrjony protokol, kótaryž se tuchylu wužywa. Smy źěło na protokolu a na zakładnym ramiku dokóńcyli."
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:26
+msgid "JMAP Support - Exploration"
+msgstr "Pódpěra JMAP – wuslěźenje"
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:26
+msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -623,45 +799,38 @@ msgstr "Wuwijański plan słužbow"
 msgid "Thundermail Services and Infrastructure Support. Follow the roadmap from active work to future ideas. Timelines may change as we learn and iterate."
 msgstr "Słužby Thundermail a pódpěra infrastruktury. Slědujśo wuwijańskemu planoju wót aktiwnego źěła do pśichodnych idejow. Casowe plany mógu se změniś, dokulaž wuknjomy a wóspjetujomy."
 
-#: sites/roadmaps.thunderbird.net/services/index.html:6
-msgid "Last updated August 4, 2026"
-msgstr "Slědna aktualizacija: 4. awgusta 2026"
-
 #: sites/roadmaps.thunderbird.net/services/index.html:7
 msgid "Submit your ideas for Thundermail"
 msgstr "Zapódajśo swóje ideje za Thundermail"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:11
-msgid "Active Sessions"
-msgstr "Aktiwne pósejźenja"
-
-#: sites/roadmaps.thunderbird.net/services/index.html:11
-msgid "Give the user a view on their active sessions and allow them to end the session."
-msgstr "Dajśo wužywarjeju doglěd do jogo aktiwnych pósejźenjow a zmóžniśo jomu pósejźenje dokóńcyś."
-
-#: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Thundermail: Webmail"
 msgstr "Thundermail: Webmail"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:12
+#: sites/roadmaps.thunderbird.net/services/index.html:11
 msgid ""
 "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-"scope will initially be limited to basic folder visibility and message display."
+"scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
+"webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
-"Co by e-mailowa słužba bźez webmail była? Źěłamy na to, proof of concept wěcej wužywajobny cyniś a to ako eksperimentelnu funkciju za wužywarjow zmóžniś, kótarež kśě nowe wěcy docasa wopytaś. "
-"Wobceŕk se na zachopjeńku na zakładnu widobnosć a pokazowanje powěsćow wobgranicujo."
 
-#: sites/roadmaps.thunderbird.net/services/index.html:16
-msgid "Improve Thundermail Add-on Integration"
-msgstr "Integraciju dodanka Thundermail pólěpšyś"
+#: sites/roadmaps.thunderbird.net/services/index.html:12
+msgid "Account Offboarding"
+msgstr ""
 
-#: sites/roadmaps.thunderbird.net/services/index.html:16
+#: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
-"We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-"add-on mechanism. This makes these features easier to discover and use within Thunderbird."
+"Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
+"through Q4 and into early 2027."
 msgstr ""
-"Dodawamy dodank, aby funkcije Thundermail w Thunderbird za desktop zmóžnili. Aby zastup wólažcyli, comy integraciju pśez to pólěpšyś, až systemowy dodank abo nowy kontowy mechanizm za dodanki "
-"wužywamy. To nam zmóžnja, toś te funkcije lažčej namakaś a w Thunderbird wužywaś."
+
+#: sites/roadmaps.thunderbird.net/services/index.html:13
+msgid "Accessibility Improvements"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:13
+msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
+msgstr ""
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
@@ -670,32 +839,80 @@ msgstr "E-mail, kontakty a kalendaŕ importěrowaś"
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid ""
 "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-"users’ primary inbox."
+"users’ primary inbox. Now planned for 2027."
 msgstr ""
-"Ako jadna z nejwěcej woblubowanych idejow na ideas.tb.pro smy toś to naraźenje z https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature pśidali, a góźi se k našomu celoju, Thundermail k "
-"primarnemu dochadoju za wužywarjow cyniś."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:21
+msgid "Improve Thundermail Add-on Integration"
+msgstr "Integraciju dodanka Thundermail pólěpšyś"
+
+#: sites/roadmaps.thunderbird.net/services/index.html:21
+msgid ""
+"The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
+"Thunderbird."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:22
+msgid "Active Sessions"
+msgstr "Aktiwne pósejźenja"
+
+#: sites/roadmaps.thunderbird.net/services/index.html:22
+msgid "Give the user a view on their active sessions and allow them to end the session."
+msgstr "Dajśo wužywarjeju doglěd do jogo aktiwnych pósejźenjow a zmóžniśo jomu pósejźenje dokóńcyś."
+
+#: sites/roadmaps.thunderbird.net/services/index.html:23
+msgid "Observability and Alerting"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:23
+msgid "Improved monitoring and alerting across our services."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:24
+msgid "Services Logging"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:24
+msgid "Centralized logging for our services."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:25
+msgid "ArgoCD and CI/CD Improvements"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:25
+msgid "Improved our deployment pipelines and continuous delivery tooling."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "Staff OIDC Instance"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "Set up a staff OpenID Connect (OIDC) instance for MZLA services."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "MFA Support"
 msgstr "Pódpěra MFA"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:21
+#: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "Multifactor authentication via TOTP or a similar method is an essential security feature."
 msgstr "Multifaktorowa awtentifikacija pśez TOTP abo pódobna metoda jo wažna wěstotna funkcija."
 
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "Send UI Completion"
 msgstr "Wudopołnjenje wužywaŕskego pówjercha Send"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "Send was shipped as a system add-on and that UI work was completed."
 msgstr "Send jo se librował ako systemowy dodank a źěło na wužywaŕskim pówjerchu jo dokóńcone."
 
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid "Thundermail: Spam Filtering"
 msgstr "Thundermail: Spamowe filtrowanje"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid ""
 "The spam filtering was very aggressive, causing many emails to unintentionally land in the spam folder. The filtering mechanism has been changed to significantly improve this behavior. A big thank "
 "you to Mauro and team from Stalwart, who have made the spam detection algorithm more sophisticated and accurate!"
@@ -901,33 +1118,6 @@ msgstr "Mozilla"
 #: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:407
 msgid "Privacy"
 msgstr "Priwatnosć"
-
-#: sites/updates.thunderbird.net/includes/base/footer.html:13 sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352
-#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:275
-#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:294 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:410
-msgid "Cookies"
-msgstr "Cookieje"
-
-#: sites/updates.thunderbird.net/includes/base/footer.html:15 sites/www.thunderbird.net/contact/index.html:41 sites/www.thunderbird.net/includes/appeal-footer.html:11
-#: sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:356 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:432
-#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:279 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:298
-#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:414
-msgid "Legal"
-msgstr "Pšawniske"
-
-#: sites/updates.thunderbird.net/includes/base/footer.html:17 sites/www.thunderbird.net/includes/appeal-footer.html:13
-msgid "Send DMCA Notice"
-msgstr "Powěźeńku DMCA pósłaś"
-
-#: sites/updates.thunderbird.net/includes/base/footer.html:19 sites/www.thunderbird.net/includes/appeal-footer.html:15
-msgid "Report Fraud"
-msgstr "Wobšudu k wěsći daś"
-
-#: sites/updates.thunderbird.net/includes/base/footer.html:21 sites/www.thunderbird.net/includes/appeal-footer.html:17 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:360
-#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:436 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:283
-#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:302 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:418
-msgid "Participation Guidelines"
-msgstr "Wobźěleńske směrnice"
 
 #: sites/updates.thunderbird.net/includes/macros/donate-button.html:4
 msgid "Click here to <b>donate</b>"
@@ -3189,7 +3379,7 @@ msgstr "Woglědajśo se k našomu blogoju"
 msgid "smartphone"
 msgstr "smartfon"
 
-#: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:65
+#: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:65 sites/www.thunderbird.net/includes/donor-contact/fa-body.html:67
 msgid "I need"
 msgstr "Trjebam"
 
@@ -3458,14 +3648,6 @@ msgstr "Waš system njewotpowědujo <a href=\"%(url)s\">pominanjam</a>, aby Thun
 msgid "Please follow <a href=\"%(url)s\">these instructions</a> to install Thunderbird."
 msgstr "Pšosym slědujśo <a href=\"%(url)s\">toś tym instrukcijam</a> za instalěrowanje Thunderbird."
 
-#: sites/www.thunderbird.net/includes/download/download-button.html:90
-msgid "Thunderbird Beta"
-msgstr "Thunderbird Beta"
-
-#: sites/www.thunderbird.net/includes/download/download-button.html:92
-msgid "Thunderbird Daily"
-msgstr "Thunderbird Daily"
-
 #: sites/www.thunderbird.net/includes/download/download-button.html:102 sites/www.thunderbird.net/includes/download/macros/download-desktop.html:30
 #: sites/www.thunderbird.net/includes/download/macros/download-mobile.html:29 sites/www.thunderbird.net/includes/download/macros/download-smart.html:48
 msgid "Free forever."
@@ -3487,6 +3669,15 @@ msgstr "Google Play"
 #: sites/www.thunderbird.net/includes/download/macros/download-mobile.html:25
 msgid "F-Droid"
 msgstr "F-Droid"
+
+#: sites/www.thunderbird.net/includes/download/macros/product-all.html:21
+msgid "No matching languages found."
+msgstr ""
+
+#: sites/www.thunderbird.net/includes/download/macros/product-all.html:37
+#, python-format
+msgid "Download for %(platform)s in %(locale)s"
+msgstr ""
 
 #: sites/www.thunderbird.net/mobile/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:161 sites/www.thunderbird.net/thunderbird/all/index.html:227
 msgid "Thunderbird Mobile."
@@ -4262,12 +4453,6 @@ msgstr ""
 "      Źěle toś togo wopśimjeśa su wót jadnotliwych sobuskutkujucych ©1998–%(current_year)s\n"
 "      napórane. Wopśimjeśe stoji pód licencu\n"
 "      <a href=\"%(url)s\" class=\"inline-link\">Creative Commons</a> k dispoziciji."
-
-#: sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460
-#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:326
-#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:442
-msgid "Contribute to this site"
-msgstr "K toś tomu sedłoju pśinosowaś"
 
 #: sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:387 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:463
 #: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:310 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:329
@@ -5198,6 +5383,11 @@ msgstr "Kanal Atom Wersijowe informacije Thunderbird"
 msgid "Thunderbird release notes are specific to each version of the application. Select your version from the list below to see the release notes for it."
 msgstr "Wersijowe informacije Thunderbird pśecej wěstu wersiju nałoženja nastupaju. Wubjeŕśo swóju wersiju ze slědujuceje lisćiny, aby se jeje wersijowe informacije woglědał."
 
+#: sites/www.thunderbird.net/thunderbird/releases/index.html:34 sites/www.thunderbird.net/thunderbird/releases/index.html:49
+#, python-format
+msgid "Stability releases for version %(version)s"
+msgstr ""
+
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:8
 msgid "Wallpaper"
 msgstr "Slězynowy wobraz"
@@ -5209,3 +5399,97 @@ msgstr "Desktopowy slězynowy wobraz Thunderbird"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Desktopowy slězynowy wobraz Thunderbird"
+
+#~ msgid "Last updated July 23, 2026"
+#~ msgstr "Slědna aktualizacija: 23. julija 2026"
+
+#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
+#~ msgstr "Smy to z programa pśestrukturěrowanja wułamali, aby toś tej wěstej procy prioritu dali, dokulaž wjele z niskich pógódnośenjow togodla eksistěrujo a na to słuchamy, což našo zgromaźeństwo co."
+
+#~ msgid ""
+#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
+#~ "improving this primary view and addressing all major concerns."
+#~ msgstr ""
+#~ "Wužywarje pśepóruju nejwěcej casa z powěsćoweju lisćinu, cakaju na zacytanje powěsćow, kulaju, aby powěsći namakali a interagěruju malsnje z nimi pśez akcije šmarnjenja. Toś ta proca měri se na "
+#~ "pólěpšenje toś togo głownego naglěda a na rozwězanje wšych wažnych problemow."
+
+#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
+#~ msgstr "Wuslěźćo integraciju JMAP a zgóńśo, což groni, na Android nowy protokol pśidaś a zawěsććo pśichodny šćit pśeśiwo proprietarnym protokolam."
+
+#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
+#~ msgstr ""
+#~ "Powěsćowy naglěd modernizěrowaś, aby se nejwidobnjejše problemy kaž z wobchadom z pśidankami, zacytanim powěsćow, měritkom, wótwónoźowanim wobrazow atd. rozwězali. Pśez to ma dožywjenje z konkurencu"
+#~ " pśirownujobne byś."
+
+#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
+#~ msgstr "Źěło na protokolu Exchange zakóńcyś, aby se wšykne wersije Exchange a Microsoft 365 pódpěrali, inkluziwnje pódpěru za kalender a adresnik."
+
+#~ msgid ""
+#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
+#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
+#~ msgstr ""
+#~ "Pólěpšowanje pódpěry a wótekšyśa OpenPGP a S/SMIME, pólěpšowanje slědowańskego šćita za e-mail a zmócnjenje šćita pśeśiwo mejlkam złoźejstwa. To se cełe lěto pókšacujo, mjaztym až na zranjobnosći "
+#~ "wusokeje priority, upstreamowe změny, wěstotne rozpšawy zepěrane na KI a regresije reagěrujomy. (stajne wótwardowanje)"
+
+#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
+#~ msgstr "Zrumowanje a pśetwórjenje nastajenjow w pśeglědnjejšych wótrězkach a pólěpšone pytanje. Wopšašowanje wužywarjow buźo kóńcny wuslědk bejnje wobwliwowaś."
+
+#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
+#~ msgstr "Wótnowjenje kalenderowego pówjercha a wužywaŕske dožywjenje zakóńcyś. Někotare protokole, kótarež ze změnami wobchadaju, su snaź trjebne."
+
+#~ msgid ""
+#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
+#~ "Thundermail sign-in experience."
+#~ msgstr ""
+#~ "OAuth jo wuznamna iniciatiwa dla rozwijajucych se pominanjow awtentifikacije póbitowarjowo (inkluziwnje zawjeźenje PKCE), pólěpšenjow na wobglědowaku bazěrujuceje awtentifikacije a trjebnosći, "
+#~ "direktne pśizjawjeńske dožywjenje Thundermail bitowaś."
+
+#~ msgid ""
+#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
+#~ " piece is to connect the protocol and database to render email."
+#~ msgstr ""
+#~ "Implementěrowanje dopołnego cytańskego a pisańskego e-mailowego dožywjenja na mobilnych rědach, inkluziwnje zachopnu pódpěru za skoděrowane powěsći (OpnePGP a S/MIME z eksistěrujucymi bibliotekami)."
+#~ " WYSIWYG se něnto dokóńcyjo. Pśiducy nadawk jo, protokol a datowu banku jaden z drugeju zwězaś, aby se e-mail zwobrazniła."
+
+#, python-format
+#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
+#~ msgstr "Južo 80 % dokóńcone. Dopołny protokol z cełeju zakładneju infrastrukturu ma se na městnje implementěrowaś."
+
+#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
+#~ msgstr "Pódpěra protokola JMAP ako jaden z prědnych pśidatnych protokolow, kótarež pó standarźe zwenka IMAP k dispoziciji stajamy. Tuchylu dawamy IMAP a prědnej wužywaŕskej wersiji prioritu."
+
+#~ msgid "Database"
+#~ msgstr "Datowa banka"
+
+#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
+#~ msgstr "Změnjamy wašnju, kak e-mail pufrujomy, aby wužywaŕski pówjerch malsnjej wužywali a pśepołožujomy źěło z datoweju banku, kótarež pó wózjawjanju prědneje wersije nastawa, na wužywarjow."
+
+#~ msgid "Last updated August 4, 2026"
+#~ msgstr "Slědna aktualizacija: 4. awgusta 2026"
+
+#~ msgid ""
+#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
+#~ "scope will initially be limited to basic folder visibility and message display."
+#~ msgstr ""
+#~ "Co by e-mailowa słužba bźez webmail była? Źěłamy na to, proof of concept wěcej wužywajobny cyniś a to ako eksperimentelnu funkciju za wužywarjow zmóžniś, kótarež kśě nowe wěcy docasa wopytaś. "
+#~ "Wobceŕk se na zachopjeńku na zakładnu widobnosć a pokazowanje powěsćow wobgranicujo."
+
+#~ msgid ""
+#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
+#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
+#~ msgstr ""
+#~ "Dodawamy dodank, aby funkcije Thundermail w Thunderbird za desktop zmóžnili. Aby zastup wólažcyli, comy integraciju pśez to pólěpšyś, až systemowy dodank abo nowy kontowy mechanizm za dodanki "
+#~ "wužywamy. To nam zmóžnja, toś te funkcije lažčej namakaś a w Thunderbird wužywaś."
+
+#~ msgid ""
+#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
+#~ "users’ primary inbox."
+#~ msgstr ""
+#~ "Ako jadna z nejwěcej woblubowanych idejow na ideas.tb.pro smy toś to naraźenje z https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature pśidali, a góźi se k našomu celoju, Thundermail k "
+#~ "primarnemu dochadoju za wužywarjow cyniś."
+
+#~ msgid "Thunderbird Beta"
+#~ msgstr "Thunderbird Beta"
+
+#~ msgid "Thunderbird Daily"
+#~ msgstr "Thunderbird Daily"
