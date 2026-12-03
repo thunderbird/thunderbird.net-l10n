@@ -29,10 +29,6 @@ msgstr "Android 版功能規劃"
 msgid "Thunderbird for Android. Follow the roadmap from active work to to future ideas. Timelines may shift as we learn and iterate."
 msgstr "Thunderbird for Android。請參考本頁面了解開發中的功能與未來規劃。時程可能會隨著我們的發展與迭代進步而有所調整。"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:6 sites/roadmaps.thunderbird.net/desktop/index.html:6 sites/roadmaps.thunderbird.net/ios/index.html:6
-msgid "Last updated July 23, 2026"
-msgstr "最後更新於：2026 年 7 月 23 日"
-
 #: sites/roadmaps.thunderbird.net/android/index.html:7
 msgid "Download Thunderbird for Android"
 msgstr "下載 Thunderbird for Android"
@@ -54,77 +50,59 @@ msgstr "將我們從 K9 繼承的原始碼現代化、解決最明顯的維護�
 msgid "Notifications &amp; Synchronization"
 msgstr "通知與同步"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:12
-msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-msgstr "由於許多人都因此項目而給本應用程式低評價，我們聽取社群的需求，所以將此項目自重構計畫中抽出來，優先處理。"
-
-#: sites/roadmaps.thunderbird.net/android/index.html:14 sites/roadmaps.thunderbird.net/desktop/index.html:18 sites/roadmaps.thunderbird.net/ios/index.html:14
-#: sites/roadmaps.thunderbird.net/services/index.html:14
+#: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
+#: sites/roadmaps.thunderbird.net/services/index.html:15
 msgid "Planned"
 msgstr "已規劃"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:16
+#: sites/roadmaps.thunderbird.net/android/index.html:17
 msgid "Message List Improvements"
 msgstr "郵件清單改進"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:16
-msgid ""
-"Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-"improving this primary view and addressing all major concerns."
-msgstr "使用者大部分的時間都花在訊息清單中，等待訊息載入、捲動尋找訊息，並透過滑動動作來快速操作。這份工作的目標是希望改善此主要畫面，並解決所有主要問題。"
-
-#: sites/roadmaps.thunderbird.net/android/index.html:17
+#: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
 msgstr "探索 JMAP 支援"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:17
-msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-msgstr "探索 JMAP 整合功能、了解在 Android 上新增通訊協定的意義，並確保未來能因應專有通訊協定的任何變化。"
-
-#: sites/roadmaps.thunderbird.net/android/index.html:18
+#: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
 msgstr "郵件畫面改進 - 第二階段"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:18
-msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-msgstr "將訊息畫面現代化，以解決附件處理、訊息載入、縮放、刪除圖片等最明顯的問題。讓使用體驗可與競爭者匹敵。"
-
-#: sites/roadmaps.thunderbird.net/android/index.html:20 sites/roadmaps.thunderbird.net/desktop/index.html:22 sites/roadmaps.thunderbird.net/ios/index.html:19
+#: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
 msgid "Shipped"
 msgstr "已推出"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "CASA Approval"
 msgstr "CASA 認證"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "Complete the Cloud Application Security Assessment (CASA)"
 msgstr "完成雲端應用程式安全性評估（CASA）"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "March 2025"
 msgstr "2025 年 3 月"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23
+#: sites/roadmaps.thunderbird.net/android/index.html:25
 msgid "Thundermail Integration - QR Code Login"
 msgstr "Thundermail 整合 - QR Code 登入"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23
+#: sites/roadmaps.thunderbird.net/android/index.html:25
 msgid "Added and prioritized due to the Thundermail release. Implemented one-click OAuth on the first screen and implemented QR code scanning for Thundermail (from web) for easy account setup."
 msgstr "因應推出 Thundermail 而新增並列為優先項目。在第一個畫面實作一鍵式 OAuth，並支援掃描網頁版 Thundermail 的 QR Code，讓帳號設定更輕鬆。"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/android/index.html:24 sites/roadmaps.thunderbird.net/desktop/index.html:30
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/roadmaps.thunderbird.net/ios/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:21
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/android/index.html:25 sites/roadmaps.thunderbird.net/android/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:34
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35 sites/roadmaps.thunderbird.net/ios/index.html:25 sites/roadmaps.thunderbird.net/services/index.html:27
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "June 2026"
 msgstr "2026 年六月"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:24
+#: sites/roadmaps.thunderbird.net/android/index.html:26
 msgid "Message View Improvements - Phase 1"
 msgstr "郵件畫面改進 - 第一階段"
 
-#: sites/roadmaps.thunderbird.net/android/index.html:24
+#: sites/roadmaps.thunderbird.net/android/index.html:26
 msgid ""
 "We added a message header indicator as well as an attachment button. Now attachments are shown in-line as well as at the bottom of the message. We also improved text rendering and tackled the worst "
 "HTML and CSS rendering bug reports, to mitigate the most glaring issues."
@@ -146,10 +124,6 @@ msgstr "下載 Thunderbird 桌面版"
 msgid "Exchange (EWS, GraphAPI)"
 msgstr "Exchange（EWS、GraphAPI）"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:11
-msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-msgstr "完成開發 Exchange 通訊協定，以支援所有版本的 Exchange 與 Microsoft 365，包含行事曆與通訊錄等功能。"
-
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
 msgstr "全球資料庫"
@@ -170,122 +144,102 @@ msgstr "改進目前提供的 API，並著重於存取新區塊與核心功能�
 msgid "Encryption and Security Improvements"
 msgstr "加密與安全性改進"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:14
-msgid ""
-"Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-"vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-msgstr "改善了 OpenPGP 與 S/MIME 的支援及探索功能、強化電子郵件追蹤防護，並提升網路釣魚郵件的防範能力。我們一整年都會持續因應高優先等級的漏洞、上游變更、由 AI 輔助產生的安全性報告及重複出現的問題。（持續維護）"
-
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
 msgid "Settings Interface Improvements"
 msgstr "設定介面改進"
-
-#: sites/roadmaps.thunderbird.net/desktop/index.html:15
-msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-msgstr "清理並重新整理設定項目，將其歸類至更容易找到的區段，同時改善搜尋功能。將大幅參考使用者研究的結果來決定最終成果。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Calendar Dialogs UI/UX"
 msgstr "行事曆對話框的 UI/UX 設計"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:16
-msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-msgstr "完成對行事曆介面與使用者體驗的重新整理，可能會調整某些通訊協定。"
-
-#: sites/roadmaps.thunderbird.net/desktop/index.html:20
+#: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid "OAuth2 Enhancements"
 msgstr "OAuth2 加強功能"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:20
-msgid ""
-"OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-"Thundermail sign-in experience."
-msgstr "隨著服務提供者的身分驗證要求不斷演進（包括採用 PKCE）、瀏覽器驗證機制持續改善，以及在 Thundermail 提供流暢地登入體驗的需求日益增加，OAuth 成為一項重點項目。"
-
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "First Time User Experience: Account Hub"
 msgstr "使用者首次使用體驗：帳號中心"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "Complete Account Hub for all account creations, enable it for first time users."
 msgstr "完成「帳號中心」功能，提供所有類型帳號註冊，並對首次使用的使用者開啟此功能。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/desktop/index.html:25 sites/roadmaps.thunderbird.net/ios/index.html:23
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/desktop/index.html:28 sites/roadmaps.thunderbird.net/desktop/index.html:29 sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid "March 2026"
 msgstr "2026 年 3 月"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:25
+#: sites/roadmaps.thunderbird.net/desktop/index.html:29
 msgid "Unobtrusive Signatures"
 msgstr "非干擾式簽章"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:25
+#: sites/roadmaps.thunderbird.net/desktop/index.html:29
 msgid "This was part of the larger “Encryption and Security Improvements” initiative and has been completed to reduce confusion around OpenPGP signatures."
 msgstr "此項目原本是「加密與安全性改善」倡議的一部份，以減少與 OpenPGP 簽章功能混淆。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "Exchange Email Support"
 msgstr "支援 Exchange 郵件"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "Full support of email operations and account creation."
 msgstr "完整支援電子郵件操作與帳號建立。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+#: sites/roadmaps.thunderbird.net/desktop/index.html:30
 msgid "November 2025"
 msgstr "2025 年 11 月"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27 sites/updates.thunderbird.net/thunderbird/140.0/whatsnew/index.html:79
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/updates.thunderbird.net/thunderbird/140.0/whatsnew/index.html:79
 msgid "Native OS Notifications"
 msgstr "作業系統原生通知"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31
 msgid "Add quick actions to reply, delete, mark messages as read/unread, and manage the notifications."
 msgstr "加入回覆、刪除、將訊息標示為已讀/未讀，以及管理通知的快速操作功能。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:27 sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/desktop/index.html:31 sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "July 2025"
 msgstr "2025 年 7 月"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "Implement Glean Telemetry"
 msgstr "實作 Glean 遙測"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "Move away from the old telemetry implementation and add the new Glean Telemetry."
 msgstr "移除舊版的遙測功能實作，並加入新的 Glean 遙測功能。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:28
+#: sites/roadmaps.thunderbird.net/desktop/index.html:32
 msgid "April 2025"
 msgstr "2025 年 4 月"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "In-App Notifications"
 msgstr "應用程式內通知"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "Implement a new notification system that allows the Thunderbird team to push important, time-sensitive information directly to a user's Thunderbird desktop client."
 msgstr "實作新的通知系統，讓 Thunderbird 團隊可以將重要、有時效性的資訊直接推送到使用者的 Thunderbird 桌面版。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:29
+#: sites/roadmaps.thunderbird.net/desktop/index.html:33
 msgid "May 2025"
 msgstr "2025 年 5 月"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:30
+#: sites/roadmaps.thunderbird.net/desktop/index.html:34
 msgid "First Time User Experience"
 msgstr "首次使用體驗"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:30
+#: sites/roadmaps.thunderbird.net/desktop/index.html:34
 msgid ""
 "We had to refocus on the email onboarding section of the Account Hub due to Exchange, Graph, and Thundermail release. User feedback &amp; telemetry data points at a large percentage of manual config"
 " usage, and the new protocols come with very complex manual user flows. First introduction of a 1-click setup OAuth for Thundermail."
 msgstr "因應 Exchange、Graph 與 Thundermail 的推出，我們必須重新聚焦於「帳號中心」的電子郵件初始設定區塊。使用者意見回饋與遙測資料顯示，採用手動設定的比例相當高，而新通訊協定的手動操作流程十分複雜。首次為 Thundermail 導入一鍵式 OAuth 設定。"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35
 msgid "System add-on integration"
 msgstr "整合系統附加元件"
 
-#: sites/roadmaps.thunderbird.net/desktop/index.html:31
+#: sites/roadmaps.thunderbird.net/desktop/index.html:35
 msgid "Allowing to ship ad-hoc features faster for objectives that supersede the release train. This will be in 153!"
 msgstr "針對提早完成的目標，可在例行版本發布前就提早推出。此功能將於 153 版起提供！"
 
@@ -343,8 +297,8 @@ msgstr "取得幫助"
 msgid "Downloads"
 msgstr "下載"
 
-#: sites/roadmaps.thunderbird.net/includes/base/footer.html:25 sites/www.thunderbird.net/includes/base/footer.html:25 sites/www.thunderbird.net/thunderbird/all/index.html:147
-#: sites/www.thunderbird.net/thunderbird/all/index.html:216
+#: sites/roadmaps.thunderbird.net/includes/base/footer.html:25 sites/www.thunderbird.net/includes/base/footer.html:25 sites/www.thunderbird.net/thunderbird/all/index.html:154
+#: sites/www.thunderbird.net/thunderbird/all/index.html:223
 msgid "Release Notes"
 msgstr "發行公告"
 
@@ -414,7 +368,7 @@ msgstr "檢視桌面版功能規劃"
 msgid "View roadmap"
 msgstr "檢視功能規劃"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:23
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:23 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
 msgid "Android"
 msgstr "Android"
 
@@ -426,7 +380,7 @@ msgstr "透明地說明即將推出的 Android 版功能與改進。依照里程
 msgid "View Android roadmap"
 msgstr "檢視 Android 版功能規劃"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:39
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:39 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
 msgid "iOS"
 msgstr "iOS"
 
@@ -438,7 +392,7 @@ msgstr "效能、無障礙輔助、在 iPhone 與 iPad 上提供手勢優先的�
 msgid "View iOS roadmap"
 msgstr "檢視 iOS 版功能規劃"
 
-#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:54
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:54 sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
 msgid "Services"
 msgstr "服務"
 
@@ -526,72 +480,49 @@ msgstr "下載 TestFlight 應用程式"
 msgid "Full Email Writing and Reading Experience"
 msgstr "完整的郵件撰寫與閱讀體驗"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:11
-msgid ""
-"Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-" piece is to connect the protocol and database to render email."
-msgstr "在行動版實作完整的電子郵件閱讀與撰寫體驗，包括初步支援以現有程式庫處理加密郵件（OpenPGP 與 S/MIME）。所見即所得編輯器的開發已接近完成。下一步是要串接用來呈現電子郵件的通訊協定與資料庫。"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:12
+#: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "JMAP Support - Exploration"
 msgstr "探索 JMAP 支援"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:12
-#, python-format
-msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-msgstr "已完成 80%。目標是在所有基礎架構就緒後，完整實作此通訊協定。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
 msgstr "JMAP 支援 - 完整實作"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:16
-msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-msgstr "除了 IMAP 之外，JMAP 將是首批預設提供的額外通訊協定之一。目前我們還在優先處理 IMAP 與第一個能推出給使用者的版本。"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:17
-msgid "Database"
-msgstr "資料庫"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:17
-msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-msgstr "我們將調整電子郵件的快取方式，以加快 UI 載入速度，並將資料庫相關工作延後至第一版推出後再著手進行。"
-
-#: sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
 msgstr "架構"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:21
+#: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid ""
 "Establish a robust and scalable architecture to begin the Thunderbird for iOS project and create the backend. This architecture will include strategies for code sharing across platforms, taking into"
 " account the Android and Desktop clients."
 msgstr "建立靈活且具擴充性的架構，作為 Thunderbird for iOS 專案與後端開發的基礎。此架構將納入跨平台共用程式碼的策略，並兼顧 Android 與桌面版客戶端軟體。"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Autoconfiguration"
 msgstr "自動設定"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Add DNS MX lookup to autoconfig feature library and move SRV record lookup into autoconfig feature library and delete Autodiscover core library"
 msgstr "對自動設定功能的程式庫加入 DNS MX 查詢機制，並將 SRV 紀錄查詢移動進自動設定程式庫，並刪除自動探索的核心程式庫"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:22
+#: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "September 2025"
 msgstr "2025 年 9 月"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:23
+#: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Account Creation Flow"
 msgstr "帳號註冊流程"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:23
+#: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Implement a full automated and manual setup, including autodiscovery and OAuth."
 msgstr "實作自動探索與 OAuth，以提供完整的帳號自動或手動設定流程。"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/ios/index.html:25
 msgid "iOS Create Protocol &amp; Framework"
 msgstr "iOS Create 通訊協定、架構"
 
-#: sites/roadmaps.thunderbird.net/ios/index.html:24
+#: sites/roadmaps.thunderbird.net/ios/index.html:25
 msgid "Implement the IMAP protocol first as it's the most widespread protocol currently in use. We completed the protocol work and basic framework."
 msgstr "因為 IMAP 它是目前最普及的通訊協定，我們優先實作。我們已完成通訊協定相關工作與基本框架。"
 
@@ -603,73 +534,51 @@ msgstr "服務功能規劃"
 msgid "Thundermail Services and Infrastructure Support. Follow the roadmap from active work to future ideas. Timelines may change as we learn and iterate."
 msgstr "Thundermail 的服務與基礎架構支援。請參考本頁面了解開發中的功能與未來規劃。時程可能會隨著我們的發展與迭代進步而有所調整。"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:6
-msgid "Last updated August 4, 2026"
-msgstr "最後更新於：2026 年 8 月 4 日"
-
 #: sites/roadmaps.thunderbird.net/services/index.html:7
 msgid "Submit your ideas for Thundermail"
 msgstr "提供您對 Thundermail 的點子"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:11
+#: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Active Sessions"
 msgstr "使用中的階段"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:11
+#: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Give the user a view on their active sessions and allow them to end the session."
 msgstr "讓使用者了解有哪些使用中的階段，並允許他們結束使用階段。"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:12
+#: sites/roadmaps.thunderbird.net/services/index.html:11
 msgid "Thundermail: Webmail"
 msgstr "Thundermail：網頁郵件服務"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:12
-msgid ""
-"What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-"scope will initially be limited to basic folder visibility and message display."
-msgstr "電子郵件服務怎能少了網頁郵件功能？我們會投入時間來提升概念驗證版本的易用性，並將此做為實驗性功能，供願意嘗鮮的使用者使用。初期範圍僅限於基本的信件匣瀏覽與郵件顯示。"
-
-#: sites/roadmaps.thunderbird.net/services/index.html:16
+#: sites/roadmaps.thunderbird.net/services/index.html:21
 msgid "Improve Thundermail Add-on Integration"
 msgstr "改善與 Thundermail 附加元件整合"
-
-#: sites/roadmaps.thunderbird.net/services/index.html:16
-msgid ""
-"We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-"add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-msgstr "我們推出了一套附加元件，讓您可以在 Thunderbird 桌面版中使用 Thundermail 功能。為了降低門檻，我們想要透過使用系統級附加元件或新帳號附加元件機制來改善整合度。如此一來就可以讓 Thunderbird 的這些功能更容易被發現與使用。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
 msgstr "匯入電子郵件、聯絡人、行事曆功能"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:17
-msgid ""
-"As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-"users’ primary inbox."
-msgstr "這是 ideas.tb.pro 上最受歡迎的提案之一，我們已採納來自 https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature 的建議，也符合我們致力讓 Thundermail 成為使用者主要信件服務的目標。"
-
-#: sites/roadmaps.thunderbird.net/services/index.html:21
+#: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "MFA Support"
 msgstr "支援多因素驗證"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:21
+#: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "Multifactor authentication via TOTP or a similar method is an essential security feature."
 msgstr "透過 TOTP 或類似方法進行多因素驗證，是一個重要的安全性功能。"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "Send UI Completion"
 msgstr "完成 Send 的使用者介面"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:28
 msgid "Send was shipped as a system add-on and that UI work was completed."
 msgstr "Send 作為系統級附加元件推出，已完成介面設計。"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid "Thundermail: Spam Filtering"
 msgstr "Thundermail：過濾垃圾信"
 
-#: sites/roadmaps.thunderbird.net/services/index.html:23
+#: sites/roadmaps.thunderbird.net/services/index.html:29
 msgid ""
 "The spam filtering was very aggressive, causing many emails to unintentionally land in the spam folder. The filtering mechanism has been changed to significantly improve this behavior. A big thank "
 "you to Mauro and team from Stalwart, who have made the spam detection algorithm more sophisticated and accurate!"
@@ -870,30 +779,34 @@ msgstr "Mozilla"
 msgid "Privacy"
 msgstr "隱私權"
 
-#: sites/updates.thunderbird.net/includes/base/footer.html:13 sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352
-#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:275
-#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:294 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:410
+#: sites/common/includes/base/moz-footer-block.html:14 sites/common/includes/base/moz-footer.html:9 sites/updates.thunderbird.net/includes/base/footer.html:13
+#: sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428
+#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:275 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:294
+#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:410
 msgid "Cookies"
 msgstr "Cookie"
 
-#: sites/updates.thunderbird.net/includes/base/footer.html:15 sites/www.thunderbird.net/contact/index.html:41 sites/www.thunderbird.net/includes/appeal-footer.html:11
-#: sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:356 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:432
-#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:279 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:298
-#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:414
+#: sites/common/includes/base/moz-footer-block.html:15 sites/common/includes/base/moz-footer.html:10 sites/updates.thunderbird.net/includes/base/footer.html:15
+#: sites/www.thunderbird.net/contact/index.html:41 sites/www.thunderbird.net/includes/appeal-footer.html:11 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:356
+#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:432 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:279
+#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:298 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:414
 msgid "Legal"
 msgstr "法律資訊"
 
-#: sites/updates.thunderbird.net/includes/base/footer.html:17 sites/www.thunderbird.net/includes/appeal-footer.html:13
+#: sites/common/includes/base/moz-footer-block.html:16 sites/common/includes/base/moz-footer.html:11 sites/updates.thunderbird.net/includes/base/footer.html:17
+#: sites/www.thunderbird.net/includes/appeal-footer.html:13
 msgid "Send DMCA Notice"
 msgstr "提出 DMCA 通知"
 
-#: sites/updates.thunderbird.net/includes/base/footer.html:19 sites/www.thunderbird.net/includes/appeal-footer.html:15
+#: sites/common/includes/base/moz-footer-block.html:17 sites/common/includes/base/moz-footer.html:12 sites/updates.thunderbird.net/includes/base/footer.html:19
+#: sites/www.thunderbird.net/includes/appeal-footer.html:15
 msgid "Report Fraud"
 msgstr "回報詐騙網站"
 
-#: sites/updates.thunderbird.net/includes/base/footer.html:21 sites/www.thunderbird.net/includes/appeal-footer.html:17 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:360
-#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:436 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:283
-#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:302 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:418
+#: sites/common/includes/base/moz-footer-block.html:18 sites/common/includes/base/moz-footer.html:13 sites/updates.thunderbird.net/includes/base/footer.html:21
+#: sites/www.thunderbird.net/includes/appeal-footer.html:17 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:360 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:436
+#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:283 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:302
+#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:418
 msgid "Participation Guidelines"
 msgstr "參與準則"
 
@@ -1065,7 +978,7 @@ msgstr "%(rating)s 分，滿分 5 分"
 msgid "For those who value long-term stability and are willing to wait up to a year for new features."
 msgstr "適合需要長期穩定度，願意等待最多一年才收到新功能的使用者。"
 
-#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:67
+#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:67 sites/www.thunderbird.net/thunderbird/all/index.html:71
 msgid "Release"
 msgstr "正式發行版"
 
@@ -1077,7 +990,7 @@ msgstr "適合尋求穩定度，又想要每個月都能收到新功能的使用
 msgid "Most users."
 msgstr "適合多數使用者。"
 
-#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:80
+#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:80 sites/www.thunderbird.net/thunderbird/all/index.html:72
 msgid "Beta"
 msgstr "Beta 測試版"
 
@@ -1085,7 +998,7 @@ msgstr "Beta 測試版"
 msgid "For those willing to test releases a few weeks early and report any issues they discover."
 msgstr "給願意提早幾週進行測試，並回報使用問題的使用者使用。"
 
-#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:90
+#: sites/updates.thunderbird.net/thunderbird/128.0/monthly/index.html:90 sites/www.thunderbird.net/thunderbird/all/index.html:73
 msgid "Daily"
 msgstr "Daily 測試版"
 
@@ -2427,11 +2340,11 @@ msgid ""
 "send a DMCA notice."
 msgstr "可透過回報商標濫用來保護 Thunderbird 使用者未來不受惡意軟體、資料探勘或被仿冒銷售 Thunderbird。若您認為我們侵害了您的著作權或商標，請寄送 DMCA 通知。"
 
-#: sites/www.thunderbird.net/desktop/index.html:23 sites/www.thunderbird.net/thunderbird/all/index.html:20 sites/www.thunderbird.net/thunderbird/all/index.html:236
+#: sites/www.thunderbird.net/desktop/index.html:23 sites/www.thunderbird.net/thunderbird/all/index.html:20 sites/www.thunderbird.net/thunderbird/all/index.html:243
 msgid "Thunderbird Desktop."
 msgstr "Thunderbird 桌面版。"
 
-#: sites/www.thunderbird.net/desktop/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:21 sites/www.thunderbird.net/thunderbird/all/index.html:237
+#: sites/www.thunderbird.net/desktop/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:21 sites/www.thunderbird.net/thunderbird/all/index.html:244
 msgid "Thunderbird <span class=\"txt-gradient\">Desktop</span>"
 msgstr "Thunderbird <span class=\"txt-gradient\">桌面版</span>"
 
@@ -2737,7 +2650,7 @@ msgid "Support Thunderbird for Android"
 msgstr "支援 Thunderbird for Android"
 
 #: sites/www.thunderbird.net/download/index.html:9 sites/www.thunderbird.net/includes/download/macros/download-desktop.html:23 sites/www.thunderbird.net/thunderbird/all/index.html:10
-#: sites/www.thunderbird.net/thunderbird/all/index.html:120
+#: sites/www.thunderbird.net/thunderbird/all/index.html:127
 msgid "Download"
 msgstr "下載"
 
@@ -2998,7 +2911,7 @@ msgstr "前往我們的部落格"
 msgid "smartphone"
 msgstr "智慧型手機"
 
-#: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:65
+#: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:65 sites/www.thunderbird.net/includes/donor-contact/fa-body.html:67
 msgid "I need"
 msgstr "我需要"
 
@@ -3284,11 +3197,11 @@ msgstr "Google Play"
 msgid "F-Droid"
 msgstr "F-Droid"
 
-#: sites/www.thunderbird.net/mobile/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:161 sites/www.thunderbird.net/thunderbird/all/index.html:227
+#: sites/www.thunderbird.net/mobile/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:168 sites/www.thunderbird.net/thunderbird/all/index.html:234
 msgid "Thunderbird Mobile."
 msgstr "Thunderbird 行動版。"
 
-#: sites/www.thunderbird.net/mobile/index.html:25 sites/www.thunderbird.net/thunderbird/all/index.html:162 sites/www.thunderbird.net/thunderbird/all/index.html:228
+#: sites/www.thunderbird.net/mobile/index.html:25 sites/www.thunderbird.net/thunderbird/all/index.html:169 sites/www.thunderbird.net/thunderbird/all/index.html:235
 msgid "Thunderbird <span class=\"txt-gradient\">Mobile</span>"
 msgstr "Thunderbird <span class=\"txt-gradient\">行動版</span>"
 
@@ -4000,9 +3913,9 @@ msgstr ""
 "Thunderbird 是非營利的 Mozilla.org 的全資子公司 <a href=\"%(mzla)s\" class=\"inline-link\">MZLA Technologies Corporation</a> 的一部分。\n"
 "本頁的部分內容著作權為 ©1998–%(current_year)s 由個別貢獻者所有，使用<a href=\"%(url)s\" class=\"inline-link\">創用 CC 授權條款</a>授權大眾使用。"
 
-#: sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460
-#: sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307 sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:326
-#: sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:442
+#: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
+#: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
+#: sites/www.thunderbird.net/thunderbird/78.0/whatsnew/index.html:326 sites/www.thunderbird.net/thunderbird/91.0/whatsnew/index.html:442
 msgid "Contribute to this site"
 msgstr "貢獻至此網站"
 
@@ -4758,71 +4671,71 @@ msgstr "語系"
 msgid "Release Channel"
 msgstr "發行頻道"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:81
+#: sites/www.thunderbird.net/thunderbird/all/index.html:88
 msgid "Operating System"
 msgstr "作業系統"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:93
+#: sites/www.thunderbird.net/thunderbird/all/index.html:100
 msgid "Need a specific installer?"
 msgstr "需要特定版本的安裝程式嗎？"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:97
+#: sites/www.thunderbird.net/thunderbird/all/index.html:104
 msgid "Installer Type"
 msgstr "安裝程式類型"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:125 sites/www.thunderbird.net/thunderbird/all/index.html:173
+#: sites/www.thunderbird.net/thunderbird/all/index.html:132 sites/www.thunderbird.net/thunderbird/all/index.html:180
 msgid "Other Downloads"
 msgstr "其他下載項目"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:128
+#: sites/www.thunderbird.net/thunderbird/all/index.html:135
 msgid "Microsoft Apps Store"
 msgstr "Microsoft 應用程式商店"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:131
+#: sites/www.thunderbird.net/thunderbird/all/index.html:138
 msgid "Flathub"
 msgstr "Flathub"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:134
+#: sites/www.thunderbird.net/thunderbird/all/index.html:141
 msgid "Snap Store"
 msgstr "Snap 商店"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:141 sites/www.thunderbird.net/thunderbird/all/index.html:210
+#: sites/www.thunderbird.net/thunderbird/all/index.html:148 sites/www.thunderbird.net/thunderbird/all/index.html:217
 msgid "More Information"
 msgstr "更多資訊"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:144 sites/www.thunderbird.net/thunderbird/all/index.html:213
+#: sites/www.thunderbird.net/thunderbird/all/index.html:151 sites/www.thunderbird.net/thunderbird/all/index.html:220
 msgid "System Requirements"
 msgstr "系統需求"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:150
+#: sites/www.thunderbird.net/thunderbird/all/index.html:157
 msgid "Choosing a Release Channel"
 msgstr "選擇發行頻道"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:163
+#: sites/www.thunderbird.net/thunderbird/all/index.html:170
 msgid "New"
 msgstr "新產品"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:166 sites/www.thunderbird.net/thunderbird/all/index.html:230
+#: sites/www.thunderbird.net/thunderbird/all/index.html:173 sites/www.thunderbird.net/thunderbird/all/index.html:237
 msgid "These are officially maintained and distributed by Thunderbird Mobile."
 msgstr "下列是由 Thunderbird 官方維護發行的行動版。"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:182
+#: sites/www.thunderbird.net/thunderbird/all/index.html:189
 msgid "Binary (.apk)"
 msgstr "二進位檔案（.apk）"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:192
+#: sites/www.thunderbird.net/thunderbird/all/index.html:199
 msgid "Google Play (Beta)"
 msgstr "Google Play（Beta 測試版）"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:202
+#: sites/www.thunderbird.net/thunderbird/all/index.html:209
 msgid "F-Droid (Beta)"
 msgstr "F-Droid（Beta 測試版）"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:239
+#: sites/www.thunderbird.net/thunderbird/all/index.html:246
 msgid "These are officially maintained and distributed by Thunderbird."
 msgstr "下列是由 Thunderbird 官方維護發行的版本。"
 
-#: sites/www.thunderbird.net/thunderbird/all/index.html:240
+#: sites/www.thunderbird.net/thunderbird/all/index.html:247
 msgid "Jump to the language you wish to download by using the legend below."
 msgstr "可使用下方圖表，直接跳到您想到下載的語言版本。"
 
@@ -4849,3 +4762,388 @@ msgstr "Thunderbird 桌面板桌布"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Thunderbird 桌面板桌布"
+
+#: sites/common/includes/base/moz-footer-block.html:13 sites/common/includes/base/moz-footer.html:8
+msgid "Privacy Policy"
+msgstr ""
+
+#: sites/common/includes/base/moz-footer-block.html:23
+#, python-format
+msgid ""
+"Thunderbird Technologies Corporation.\n"
+"      Proudly part of the Mozilla family.\n"
+"      Portions of this content are ©1998–%(current_year)s by individual\n"
+"      contributors. Content available under\n"
+"      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
+msgstr ""
+
+#: sites/common/includes/base/moz-footer.html:17
+#, python-format
+msgid ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>Proudly part of the Mozilla family.</em>\n"
+"        Portions of this content are ©1998–%(current_year)s by individual\n"
+"        contributors. Content available under\n"
+"        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:6 sites/roadmaps.thunderbird.net/desktop/index.html:6 sites/roadmaps.thunderbird.net/ios/index.html:6
+#: sites/roadmaps.thunderbird.net/services/index.html:6
+msgid "Last updated October 22, 2026"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:12
+msgid ""
+"Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
+"documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
+msgid "Calendar Exploration"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:13
+msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:17
+msgid ""
+"Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
+"improving this primary view and addressing all major concerns. Now planned for 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:18
+msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:19
+msgid ""
+"Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
+"planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:23
+msgid "HTML Signatures"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:23
+msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/desktop/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:27
+#: sites/roadmaps.thunderbird.net/ios/index.html:26 sites/roadmaps.thunderbird.net/services/index.html:21 sites/roadmaps.thunderbird.net/services/index.html:22
+#: sites/roadmaps.thunderbird.net/services/index.html:23 sites/roadmaps.thunderbird.net/services/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:25
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "September 2026"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:11
+msgid ""
+"Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
+"calendar discovery and event sync have been implemented."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:14
+msgid ""
+"Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
+"vulnerabilities, upstream changes, AI-powered sec reports and regressions. Post-quantum encryption has also come a long way, see the"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:14
+msgid "PQC testing page"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:14
+msgid ". (Ongoing maintenance)"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:15
+msgid ""
+"Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result. We are aiming to have all the strings, content "
+"navigation, and a first round of UI refresh completed by the end of 2026."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:16
+msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:17
+msgid "System Add-on Integration - Remote Updates"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:17
+msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:21
+msgid "Conversation View"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:21
+msgid "Display related messages together as a single conversation. This work depends on the new Global Database (Panorama)."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:22
+msgid "JMAP"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:22
+msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:26
+msgid ""
+"OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
+"Thundermail sign-in experience. Delivery began in 154."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+msgid "Thunderbird Enterprise"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/desktop/index.html:27
+msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/base.html:11
+msgid "Thunderbird's Public Roadmaps"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:152
+msgid "Fund the work behind these roadmaps."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:153
+msgid "Donate Now"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:14
+msgid "Project roadmaps"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
+msgid "Desktop roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
+msgid "Desktop"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
+msgid "Android roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
+msgid "iOS roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
+msgid "Services roadmap"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:11
+msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:12
+msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:16
+msgid ""
+"Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
+" 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:17
+msgid "Database - Phase 2"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:17
+msgid ""
+"Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:18
+msgid "Email Encryption Support"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:18
+msgid ""
+"Initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). This was previously part of the Full Email Writing and Reading Experience initiative and is now planned for 2027."
+" We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
+"(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/ios/index.html:26
+msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:11
+msgid ""
+"What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
+"scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
+"webmail into the main product headers. Work on webmail will continue into 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:12
+msgid "Account Offboarding"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:12
+msgid ""
+"Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
+"through Q4 and into early 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:13
+msgid "Accessibility Improvements"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:13
+msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:17
+msgid ""
+"As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
+"users’ primary inbox. Now planned for 2027."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:21
+msgid ""
+"The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
+"Thunderbird."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:23
+msgid "Observability and Alerting"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:23
+msgid "Improved monitoring and alerting across our services."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:24
+msgid "Services Logging"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:24
+msgid "Centralized logging for our services."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:25
+msgid "ArgoCD and CI/CD Improvements"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:25
+msgid "Improved our deployment pipelines and continuous delivery tooling."
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "Staff OIDC Instance"
+msgstr ""
+
+#: sites/roadmaps.thunderbird.net/services/index.html:26
+msgid "Set up a staff OpenID Connect (OIDC) instance for MZLA services."
+msgstr ""
+
+#: sites/www.thunderbird.net/includes/download/macros/product-all.html:21
+msgid "No matching languages found."
+msgstr ""
+
+#: sites/www.thunderbird.net/includes/download/macros/product-all.html:37
+#, python-format
+msgid "Download for %(platform)s in %(locale)s"
+msgstr ""
+
+#: sites/www.thunderbird.net/thunderbird/all/index.html:70
+msgid "Extended Support Release"
+msgstr ""
+
+#: sites/www.thunderbird.net/thunderbird/all/index.html:78
+#, python-format
+msgid "Thunderbird %(channel_name)s (Recommended)"
+msgstr ""
+
+#: sites/www.thunderbird.net/thunderbird/all/index.html:80
+#, python-format
+msgid "Thunderbird %(channel_name)s"
+msgstr ""
+
+#: sites/www.thunderbird.net/thunderbird/releases/index.html:34 sites/www.thunderbird.net/thunderbird/releases/index.html:49
+#, python-format
+msgid "Stability releases for version %(version)s"
+msgstr ""
+
+#~ msgid "Last updated July 23, 2026"
+#~ msgstr "最後更新於：2026 年 7 月 23 日"
+
+#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
+#~ msgstr "由於許多人都因此項目而給本應用程式低評價，我們聽取社群的需求，所以將此項目自重構計畫中抽出來，優先處理。"
+
+#~ msgid ""
+#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
+#~ "improving this primary view and addressing all major concerns."
+#~ msgstr "使用者大部分的時間都花在訊息清單中，等待訊息載入、捲動尋找訊息，並透過滑動動作來快速操作。這份工作的目標是希望改善此主要畫面，並解決所有主要問題。"
+
+#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
+#~ msgstr "探索 JMAP 整合功能、了解在 Android 上新增通訊協定的意義，並確保未來能因應專有通訊協定的任何變化。"
+
+#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
+#~ msgstr "將訊息畫面現代化，以解決附件處理、訊息載入、縮放、刪除圖片等最明顯的問題。讓使用體驗可與競爭者匹敵。"
+
+#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
+#~ msgstr "完成開發 Exchange 通訊協定，以支援所有版本的 Exchange 與 Microsoft 365，包含行事曆與通訊錄等功能。"
+
+#~ msgid ""
+#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
+#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
+#~ msgstr "改善了 OpenPGP 與 S/MIME 的支援及探索功能、強化電子郵件追蹤防護，並提升網路釣魚郵件的防範能力。我們一整年都會持續因應高優先等級的漏洞、上游變更、由 AI 輔助產生的安全性報告及重複出現的問題。（持續維護）"
+
+#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
+#~ msgstr "清理並重新整理設定項目，將其歸類至更容易找到的區段，同時改善搜尋功能。將大幅參考使用者研究的結果來決定最終成果。"
+
+#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
+#~ msgstr "完成對行事曆介面與使用者體驗的重新整理，可能會調整某些通訊協定。"
+
+#~ msgid ""
+#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
+#~ "Thundermail sign-in experience."
+#~ msgstr "隨著服務提供者的身分驗證要求不斷演進（包括採用 PKCE）、瀏覽器驗證機制持續改善，以及在 Thundermail 提供流暢地登入體驗的需求日益增加，OAuth 成為一項重點項目。"
+
+#~ msgid ""
+#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
+#~ " piece is to connect the protocol and database to render email."
+#~ msgstr "在行動版實作完整的電子郵件閱讀與撰寫體驗，包括初步支援以現有程式庫處理加密郵件（OpenPGP 與 S/MIME）。所見即所得編輯器的開發已接近完成。下一步是要串接用來呈現電子郵件的通訊協定與資料庫。"
+
+#, python-format
+#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
+#~ msgstr "已完成 80%。目標是在所有基礎架構就緒後，完整實作此通訊協定。"
+
+#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
+#~ msgstr "除了 IMAP 之外，JMAP 將是首批預設提供的額外通訊協定之一。目前我們還在優先處理 IMAP 與第一個能推出給使用者的版本。"
+
+#~ msgid "Database"
+#~ msgstr "資料庫"
+
+#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
+#~ msgstr "我們將調整電子郵件的快取方式，以加快 UI 載入速度，並將資料庫相關工作延後至第一版推出後再著手進行。"
+
+#~ msgid "Last updated August 4, 2026"
+#~ msgstr "最後更新於：2026 年 8 月 4 日"
+
+#~ msgid ""
+#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
+#~ "scope will initially be limited to basic folder visibility and message display."
+#~ msgstr "電子郵件服務怎能少了網頁郵件功能？我們會投入時間來提升概念驗證版本的易用性，並將此做為實驗性功能，供願意嘗鮮的使用者使用。初期範圍僅限於基本的信件匣瀏覽與郵件顯示。"
+
+#~ msgid ""
+#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
+#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
+#~ msgstr "我們推出了一套附加元件，讓您可以在 Thunderbird 桌面版中使用 Thundermail 功能。為了降低門檻，我們想要透過使用系統級附加元件或新帳號附加元件機制來改善整合度。如此一來就可以讓 Thunderbird 的這些功能更容易被發現與使用。"
+
+#~ msgid ""
+#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
+#~ "users’ primary inbox."
+#~ msgstr "這是 ideas.tb.pro 上最受歡迎的提案之一，我們已採納來自 https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature 的建議，也符合我們致力讓 Thundermail 成為使用者主要信件服務的目標。"
