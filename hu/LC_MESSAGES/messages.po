@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: hu\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Pontoon\n"
@@ -5415,102 +5413,3 @@ msgstr "Thunderbird háttérkép"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Thunderbird háttérkép"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Legutóbbi frissítés: 2026. július 23."
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr "Kiemeltük az architektúraváltási programból, hogy ezt a konkrét törekvést priorizáljuk, mert sok alacsony értékelést okoz, és mert figyelünk arra, hogy a közösségünk mit szeretne."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "A felhasználók az idejük nagy részét az üzenetlistán töltik, ahol várnak az üzenetek betöltésére, görgetéssel megtalálják az üzeneteket, és gyorsan interakcióba lépnek velük a csúsztatási "
-#~ "műveletekkel. Ez az erőfeszítés ezen elsődleges nézet fejlesztését, és az összes fő probléma elhárítását célozza."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "A JMAP integráció felfedezése, egy új protokoll hozzáadásának megismerése Androidon, és jövőállóvá tétel a zárt protokollokkal szemben."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr ""
-#~ "Az üzenetnézet modernizálása, hogy megoldjuk a legszembetűnőbb problémákat, mint a mellékletkezelés, az üzenetbetöltés, a nagyítás, a képek törlése, és így tovább. Annak biztosítása, hogy az élmény "
-#~ "összehasonlítható legyen a versenytársakkal."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Az Exchange protokollon végzett munka befejezése, hogy támogassa az Exchange és a Microsoft 365 összes verzióját, beleértve a naptár- és címjegyzék támogatást."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Az OpenPGP és az S/MIME támogatásának és felfedezésének, az e-mailes nyomkövetés elleni védelem, és az adathalász e-mailek megakadályozásának fejlesztése. Ezek egész évben folytatódni fognak, ahogy "
-#~ "válaszolunk a kiemelt sérülékenységekre, az upstream változásokra, az MI-alapú biztonsági jelentésekre és a regressziókra. (Folyamatos karbantartás)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr "Beállítások átnézése és felfedezhetőbb szakaszokba rendezése, a keresés fejlesztése. A felhasználói felmérés erősen befolyásolja a végeredményt."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "A naptár felületének és felhasználói élményének frissítésének befejezése. Néhány protokollkezelési változás lehet szükséges."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "Az OAuth fontos kezdeményezéssé vált a fejlődő szolgáltatói hitelesítési követelmények (beleértve a PKCE elfogadását is), a böngészőalapú hitelesítési fejlesztések, és a Thundermailbe való "
-#~ "zökkenőmentes bejelentkezés biztosítása miatt."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "A teljes e-mail-olvasási és -írási élmény megvalósítása mobilon, beleértve a titkosított üzenetek kezdeti támogatását (OpenPGP és S/MIME a meglévő könyvtárakkal). A WYSIWYG fejlesztése lassan véget "
-#~ "ér, a következő rész a levelek megjelenítéséhez használt protokoll és adatbázis."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Már a 80%-a elkészült. A cél a teljes protokoll megvalósítása, az alapvető infrastruktúra rendelkezésre állásával."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr ""
-#~ "A JMAP protokoll támogatása, mint az egyik első olyan további protokoll, amelyet alapértelmezés szerint az IMAP mellett szállítunk. Jelenleg az IMAP-ra és az első felhasználói kiadásra "
-#~ "összpontosítunk."
-
-#~ msgid "Database"
-#~ msgstr "Adatbázis"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr ""
-#~ "Módosítjuk az e-mailek gyorsítótárazásának módját, hogy gyorsabban tudjuk használni a felhasználói felületet, és az adatbázissal kapcsolatos munkákat áthelyezzük az első verzió felhasználókhoz való "
-#~ "kiadása utáni időszakra."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Legutóbbi frissítés: 2026. augusztus 4."
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Milyen lenne egy e-mail-szolgáltatás webmail nélkül? Időt szánunk arra, hogy a koncepcióbizonyítást használhatóbbá tegyük, és kísérleti funkcióként tegyük elérhetővé azoknak a felhasználóknak, akik "
-#~ "hajlandóak korán kipróbálni az új dolgokat. A hatókör kezdetben a mappák alapvető láthatóságára és az üzenetek megjelenítésére korlátozódik."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Egy olyan kiegészítőt szállítunk, amely lehetővé teszi a Thundermail funkciók használatát az asztali Thunderbirdben. A belépési küszöb alacsonyan tartása érdekében javítani szeretnénk az "
-#~ "integrációt, így a rendszer-kiegészítők vagy az új fiókok kiegészítőinek mechanizmusát fogjuk használni. Ez lehetővé teszi, hogy ezeket a funkciókat könnyebben felfedezhessék és használhassák a "
-#~ "Thunderbirdben."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Az Ideas.tb.pro egyik legnépszerűbb ötleteként adtuk hozzá ezt a javaslatot: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature, és jól illeszkedik a küldetésünkbe, hogy a "
-#~ "Thundermailt a felhasználók elsődleges postafiókjává tegyük."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"

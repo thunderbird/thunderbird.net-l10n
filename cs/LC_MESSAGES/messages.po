@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "Generated-By: Pontoon\n"
@@ -5366,101 +5364,3 @@ msgstr "Tapeta Thunderbirdu na plochu"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Tapeta Thunderbirdu na plochu"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Naposledy aktualizováno 23. července 2026"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr ""
-#~ "Tuto konkrétní iniciativu jsme vyčlenili z programu přebudování architektury, abychom jí mohli věnovat přednostní pozornost, protože právě toto je příčinou mnoha nízkých hodnocení a my nasloucháme "
-#~ "přáním naší komunity."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "Uživatelé tráví většinu času v seznamu zpráv, kde čekají na načtení zpráv, procházejí seznamem a hledají konkrétní zprávy a rychle s nimi pracují pomocí gest. Naše úsilí je zaměřeno na vylepšení "
-#~ "tohoto hlavního zobrazení a řešení všech hlavních problémů."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "Prozkoumání integrace JMAP, seznámení se s tím, co obnáší přidání nového protokolu v systému Android, a zajištění budoucí kompatibility s proprietárními protokoly."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr ""
-#~ "Modernizujeme zobrazení zpráv tak, aby byly vyřešeny nejzávažnější problémy, jako je práce s přílohami, načítání zpráv, přiblížení, odstranění obrázků a podobně. Cílem je, aby uživatelský zážitek "
-#~ "byl srovnatelný s konkurencí."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Dokončit práce na protokolu Exchange tak, aby byly podporovány všechny verze Exchange a Microsoft 365, včetně podpory kalendáře a adresáře."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Zlepšit podporu a detekci protokolů OpenPGP a S/MIME, posílit ochranu proti sledování e-mailů a zvýšit účinnost prevence phishingových e-mailů. Na těchto úkolech budeme pracovat po celý rok, přičemž"
-#~ " budeme reagovat na zranitelnosti s vysokou prioritou, změny v nadřazených projektech, bezpečnostní zprávy generované umělou inteligencí a regresní chyby. (Průběžná údržba)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr "Uspořádání a přeskupení nastavení do přehlednějších sekcí a vylepšení vyhledávání. Konečný výsledek bude do značné míry ovlivněn průzkumem mezi uživateli."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "Dokončit aktualizaci rozhraní kalendáře a uživatelského prostředí. Možná bude nutné upravit některé protokoly pro zpracování změn."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "OAuth se stal významnou iniciativou v důsledku měnících se požadavků na ověřování poskytovatelů (včetně zavedení PKCE), vylepšení ověřování v prohlížečích a potřeby zajistit plynulé přihlášení do "
-#~ "služby Thundermail."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "Implementace plnohodnotné funkce pro čtení a psaní e-mailů na mobilních zařízeních, včetně počáteční podpory šifrovaných zpráv (OpenPGP a S/MIME s využitím stávajících knihoven). Práce na režimu "
-#~ "WYSIWYG se nyní chýlí ke konci. Dalším krokem bude propojení protokolu a databáze za účelem vykreslování e-mailů."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Hotovo už je 80 %. Cílem je implementovat celý protokol včetně veškeré základní infrastruktury."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr ""
-#~ "Podpora protokolu JMAP jako jeden z prvních doplňkových protokolů, které standardně dodáváme kromě protokolu IMAP. V současné době se zaměřujeme především na protokol IMAP a první verzi pro "
-#~ "uživatele."
-
-#~ msgid "Database"
-#~ msgstr "Databáze"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr "Měníme způsob ukládání e-mailů do mezipaměti, aby bylo možné rychleji využívat uživatelské rozhraní, a práce s databází přesouváme na dobu po vydání první verze pro uživatele."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Naposledy aktualizováno 4. srpna 2026"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Co by to bylo za e-mailová služba bez webmailu? Budeme se věnovat vylepšení použitelnosti tohoto prototypu a zpřístupníme jej jako experimentální funkci pro uživatele, kteří jsou ochotni nové věci "
-#~ "vyzkoušet jako první. Rozsah funkcí bude zpočátku omezen na základní zobrazení složek a zpráv."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Vydáváme doplněk, který zpřístupňuje funkce Thundermailu v desktopové aplikaci Thunderbird. Aby bylo co nejsnazší začít, chceme zlepšit integraci pomocí systémového doplňku nebo nového mechanismu "
-#~ "doplňků pro účty. Tyto funkce tak bude v Thunderbirdu snazší najít a používat."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Jako jeden z nejoblíbenějších návrhů na webu ideas.tb.pro jsme přidali tento návrh z adresy: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature, který zapadá do našeho úsilí učinit z "
-#~ "Thundermailu primární schránku uživatelů."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"

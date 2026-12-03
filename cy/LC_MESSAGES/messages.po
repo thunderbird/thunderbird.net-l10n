@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: cy\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n == 3) ? 3 : ((n == 6) ? 4 : 5))));\n"
 "Generated-By: Pontoon\n"
@@ -5410,98 +5408,3 @@ msgstr "Papur Wal Bwrdd Gwaith Thunderbird"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Papur Wal Bwrdd Gwaith Thunderbird"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Wedi ei ddiweddaru ddiwethaf, Gorffennaf 23, 2026"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr ""
-#~ "Wedi'i flaenoriaethu o'r rhaglen ail-bensaernïo i flaenoriaethu'r ymdrech benodol hon, oherwydd bod llawer o'r graddfeydd isel yn cael eu hachosi oherwydd hyn ac rydym yn gwrando ar yr hyn y mae ein"
-#~ " cymuned ei eisiau."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "Mae defnyddwyr yn treulio'r rhan fwyaf o'u hamser ar y rhestr negeseuon, yn aros am negeseuon i'w llwytho, yn sgrolio i ddod o hyd i negeseuon, ac yn rhyngweithio'n gyflym â nhw trwy weithrediadau "
-#~ "llusgo. Nod yr ymdrech hon yw gwella'r brif olwg a mynd i'r afael â'r holl bryderon mawr."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "Archwilio integreiddio JMAP, dysgu beth mae'n ei olygu i ychwanegu protocol newydd ar Android, a sicrhau prawfesur i'r dyfodol yn erbyn protocolau perchnogol."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr "Moderneiddio'r olwg neges i fynd i'r afael â'r materion mwyaf amlwg fel trin atodiadau, llwytho negeseuon, chwyddo, tynnu delweddau, ac ati. Gwneud y profiad yn debyg i'r gystadleuaeth."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Cwblhau'r gwaith ar y protocol Exchange er mwyn cefnogi pob fersiwn o Exchange a Microsoft 365, gan gynnwys cymorth calendr a llyfr cyfeiriadau."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Gwella cefnogaeth a darganfyddiad OpenPGP ac S/MIME, gwella diogelwch rhag tracio e-byst, a chaledu ataliad e-bost gwe-rwydo. Bydd y rhain yn parhau drwy'r flwyddyn wrth i ni ymateb i wendidau "
-#~ "blaenoriaeth uchel, newidiadau'n uwch yn y gadwyn, adroddiadau wedi'u pweru gan AI ac atchweliadau. (Cynnal a chadw parhaus)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr "Glanhau ac ad-drefnu'r gosodiadau yn adrannau mwy darganfyddadwy a gwella ei chwilio. Bydd arolwg defnyddwyr yn dylanwadu'n fawr ar y canlyniad terfynol."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "Cwblhau adnewyddiad y rhyngwyneb calendr a phrofiad y defnyddiwr. Efallai y bydd angen rhai protocolau i ymdrin â newidiadau."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "Daeth OAuth yn fenter sylweddol oherwydd gofynion dilysu esblygol darparwyr (gan gynnwys mabwysiadu PKCE), gwelliannau dilysu ar sail porwr, a'r angen i ddarparu profiad mewngofnodi di-dor i "
-#~ "Thundermail."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "Gweithredu'r profiad e-bost darllen ac ysgrifennu llawn ar ffôn symudol, gan gynnwys cefnogaeth gychwynnol ar gyfer negeseuon wedi'u hamgryptio (OpenPGP ac S/MIME gyda'r llyfrgelloedd presennol). "
-#~ "Mae WYSIWYG bellach bron yn barod. Y darn nesaf yw cysylltu'r protocol a'r gronfa ddata i rendro e-bost."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Eisoes 80% yn barod. Y bwriad yw gweithredu'r protocol llawn gyda'r holl seilwaith sylfaenol yn ei le."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr ""
-#~ "Yn cefnogi'r protocol JMAP fel un o'r protocolau ychwanegol cyntaf rydyn ni'n eu hanfon yn ragosodedig y tu allan i IMAP. Ar hyn o bryd rydym yn blaenoriaethu IMAP a fersiwn defnyddiwr cyntaf."
-
-#~ msgid "Database"
-#~ msgstr "Cronfa Ddata"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr "Rydyn ni'n newid sut rydyn ni'n storio'r e-bost i allu defnyddio'r UI yn gyflymach, ac yn symud y gwaith cronfa ddata ar gyfer y cyfnod wedi i'r fersiwn gyntaf gael ei hanfon i'r defnyddwyr."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Wedi ei ddiweddaru ddiwethaf, Awst 4, 2026"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Beth fyddai gwasanaeth e-bost heb gwe-bost? Byddwn yn treulio amser yn gwneud y prawf cysyniad yn fwy defnyddiol, ac yn galluogi hyn fel nodwedd arbrofol i ddefnyddwyr sy'n barod i roi cynnig cynnar"
-#~ " ar bethau newydd. Bydd y cwmpas yn cael ei gyfyngu i ddechrau i welededd ffolderi sylfaenol a dangos negeseuon."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Rydym yn ryddhau ychwanegyn Thunderbird Pro i alluogi nodweddion Pro ar Thunderbird y Bwrdd Gwaith . Ar gyfer ryddhau mynediad rydym am wella integreiddio trwy ddefnyddio'r ychwanegyn system neu "
-#~ "fecanwaith ychwanegu cyfrif newydd. Mae hyn yn ein galluogi i wneud y nodweddion hyn yn haws i'w darganfod a'u defnyddio o fewn Thunderbird."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Fel un o'r prif syniadau ar ideas.tb.pro, rydym wedi ychwanegu'r awgrym hwn o: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature ac mae'n cyd-fynd â'n hymgais i wneud Thundermail y "
-#~ "prif flwch derbyn ar gyfer defnyddwyr."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"

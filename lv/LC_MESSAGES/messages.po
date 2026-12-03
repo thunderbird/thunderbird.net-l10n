@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==0 || n%100>=11 && n%100<=19 ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
 "Generated-By: Pontoon\n"
@@ -5394,99 +5392,3 @@ msgstr "Thunderbird darbvirsmas tapete"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Thunderbird darbvirsmas fona attēls"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Pēdējoreiz atjaunināts 2026. gada 23. jūlijā"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr "Atdalījāmies no pārbūves programmas, lai pievērstos šim noteiktajam centienam, jo daudzi zemie vērtējumi ir tieši šī iemesla dēļ, un mēs ieklausāmies mūsu kopienas vēlmēs."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "Lietotāji lielāko daļu laika pavada ziņojumu sarakstā, gaidot ziņojumu ielādi, ritinot, lai atrastu ziņojumus, un ātri mijiedarboties ar tiem ar vilkšanas darbībām. Šo centienu mērķis ir šī galvenā "
-#~ "skata uzlabošana un visu būtisko nebūšanu risināšana."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "JMAP iekļaušanas izpēte, noskaidrošana, ko nozīmē jauna protokola pievienošana Android, un nodrošinoties pret īpašniecisko protokolu izmaiņām nākotnē."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr ""
-#~ "Mūsdienīgot ziņojumu skatu, lai risinātu tādas būtiskākās nepilnības kā pielikumu apstrāde, ziņojumu ielādēšana, tālummaiņa, attēlu noņemšana un tā tālāk. Pieredzes padarīšana līdzvērtīgai ar to, ko"
-#~ " sniedz sāncenši."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Pabeigt darbu pie Exchange protokola, lai atbalstītu visas Exchange un Microsoft 365 versijas, tostarp kalendāra un adrešu grāmatas atbalstu."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Uzlabot OpenPGP un S/MIME atbalstu un atklāšanu, uzlabot aizsardzību pret izsekošanu e-pastā un pastiprināt pikšķerēšanas e-vēstuļu novēršanu. Šie darbi turpināsies visu gadu, jo mēs pievēršamies "
-#~ "augsta nozīmīguma ievainojamībām, izmaiņām augšpusē, ar MI darbinātiem drošības ziņojumiem un regresijām. (Pastāvīga uzturēšana)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr "Iestatījumu attīrīšana un pārkārtošana vieglāk atklājamās sadaļās un to meklēšanas uzlabošana. Lietotāju aptauja būtiski ietekmēs gala iznākumu."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "Pabeigt kalendāra saskarnes un lietotāja pieredzes atsvaidzināšanu. Var būt nepieciešamas izmaiņas dažu protokolu apstrādē."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "OAuth kļuva par nozīmīgu iniciatīvu, pateicoties mainīgajām pakalpojumu sniedzēju autentifikācijas prasībām (tostarp PKCE ieviešanai), pārlūkprogrammā balstītas autentifikācijas uzlabojumiem un "
-#~ "nepieciešamībai nodrošināt nevainojamu Thundermail pierakstīšanās pieredzi."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "Ieviest pilnīgu e-pasta lasīšanas un rakstīšanas pieredzi mobilajās ierīcēs, tostarp sākotnējo atbalstu šifrētiem ziņojumiem (OpenPGP un S/MIME ar esošajām bibliotēkām). WYSIWYG tagad tiek pabeigts."
-#~ " Nākamais solis ir savienot protokolu un datubāzi, lai renderētu e-pastu."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Jau 80% pabeigts. Mērķis ir ieviest pilnu protokolu ar visu pamata infrastruktūru."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr ""
-#~ "Atbalstīt JMAP protokolu kā vienu no pirmajiem papildu protokoliem, ko mēs pēc noklusējuma piegādājam ārpus IMAP. Pašlaik mēs piešķiram prioritāti IMAP un pirmajam lietotājam paredzētajam "
-#~ "izlaidumam."
-
-#~ msgid "Database"
-#~ msgstr "Datubāze"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr "Mēs mainām e-pasta kešatmiņu, lai varētu ātrāk izmantot lietotāja saskarni, un pārvietojam datubāzes darbu uz laiku pēc pirmās versijas izlaišanas lietotājiem."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Pēdējoreiz atjaunināts 2026. gada 4. augustā"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Kas gan būtu e-pasta pakalpojums bez tīmekļa pasta? Mēs veltīsim laiku, lai padarītu koncepcijas pierādījumu vieglāk lietojamu, un padarīsim to par eksperimentālu funkciju lietotājiem, kuri vēlas "
-#~ "izmēģināt jaunas lietas jau agrīnā stadijā. Sākotnēji darbības joma būs ierobežota līdz pamata mapju redzamībai un ziņojumu attēlošanai."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Mēs piegādājam papildinājumu, kas iespējo Thundermail iespējas Thunderbird darbvirsmai. Lai samazinātu uzsākšanas slieksni, mēs vēlamies uzlabot iekļaušanu ar sistēmas papildinājuma vai jauno konta "
-#~ "papildinājuma mehānisma izmantošanu. Tas atvieglo šo iespēju atklāšanu un izmantošanu Thunderbird."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Kā vienu no labākajām idejām vietnē ideas.tb.pro esam pievienojuši šo ieteikumu no: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature , un tas atbilst mūsu centieniem padarīt "
-#~ "Thundermail par lietotāju galveno iesūtni."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"

@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Generated-By: Pontoon\n"
@@ -5057,81 +5055,3 @@ msgstr "Thunderbird 桌面版壁纸"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Thunderbird 桌面版壁纸"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "最后更新于 2026 年 7 月 23 日"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr "从重新架构计划中分离出来来优先考虑这项特定工作因为许多低收视率都是因此而我们正在倾听我们社区的想法。"
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr "用户将大部分时间花在消息列表上等待消息加载、滚动查找消息并通过滑动操作快速与其交互。此努力旨在改进此主要视图并解决所有主要问题。"
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "探索 JMAP 集成了解在 Android 上添加一个新协议意味着什么以及面向未来确保不受专有协议的影响。"
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr "现代化的消息视图解决最明显的问题例如附件处理、消息加载、缩放、移除图片等等。使体验在竞争中具有可比性。"
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "完成 Exchange 协议的完善工作以支持 Exchange 和 Microsoft 365 的所有版本包括支持日历和通讯录。"
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr "改进对 OpenPGP 与 S/MIME 的支持与发现、改进电子邮件跟踪保护并强化网络钓鱼邮件防护。这些活动将全年持续我们会回应高优先级漏洞、上游变更、基于 AI 的安全报告与性能回归。维护中"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr "清理并重新组织设置到更多的可见部分并改进搜索。用户调查将在很大程度上影响最终结果。"
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "完成日历界面和用户体验焕新。可能需要更改部分协议处理方式。"
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr "OAuth 成为一项重大倡议由于不断发展的提供者身份验证要求包括 PKCE 的采用、基于浏览器的身份验证改进以及提供 Thundermail 无缝登录体验的需要。"
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr "实现移动设备上完整的读写邮件体验包括初步支持加密邮件OpenPGP 和 S/MIME 以及现有的库。所见即所得即将结束。下一步是连接协议和数据库以呈现电子邮件。"
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "已经完成 80%。目的是实现带有所有基础设施的完整协议。"
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr "支持 JMAP 协议作为我们默认附带的除 IMAP 之外的首批额外协议之一。目前我们正在优先支持 IMAP 并向首次用户发布。"
-
-#~ msgid "Database"
-#~ msgstr "数据库"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr "我们正在更改我们缓存电子邮件的方式以便能够更快地使用这个界面并将第一个版本发布后有关数据库的工作转移给用户。"
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "最后更新于 2026 年 8 月 4 日"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr "如果没有 webmail 的电子邮件服务将会怎样我们将花时间使概念验证更具可用性并将其作为愿意尽早尝试新事物的用户的实验功能启用。范围最初仅限于基本的文件夹可见性和消息显示。"
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr "我们正在发布一个附加组件来启用 Thunderbird 桌面版中的 Thundermail 功能。为了保持较低的进入门槛我们希望通过使用系统附加组件或新账户附加组件机制来改进集成。这将使 Thunderbird 中的这些功能更易于发现和使用。"
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr "作为 ideas.tb.pro 上的热门想法之一我们添加了来自 https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature 的此建议它符合我们的追求将 Thundermail 设为用户的主收件箱。"
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird 每日版"

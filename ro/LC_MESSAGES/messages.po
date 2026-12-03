@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
 "Generated-By: Pontoon\n"
@@ -5432,101 +5430,3 @@ msgstr "Imagine de fundal Thunderbird pentru desktop"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Imagine de fundal Thunderbird pentru desktop"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Ultima actualizare la 23 iulie 2026"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr ""
-#~ "Extras din programul de refacere a arhitecturii pentru prioritizarea acestui efort specific, pentru că multe dintre ratingurile scăzute sunt din această cauză și noi ascultăm ce își dorește "
-#~ "comunitatea."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "Utilizatorii își petrec majoritatea timpului în lista de mesaje, așteptând încărcarea mesajelor, derulând ca să găsească mesaje și interacționând rapid cu ele prin acțiuni de glisare. Efortul are "
-#~ "menirea de a îmbunătăți această vizualizare primară și să rezolve toate preocupările majore."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "Explorarea integrării JMAP, înțelegerea a ce înseamnă adăugarea unui protocol nou în Android și asigurarea compatibilității viitoare cu protocoalele proprietare."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr ""
-#~ "Modernizează vizualizarea mesajelor pentru abordarea celor mai dificile probleme precum gestionarea atașamentelor, încărcarea mesajelor, zoom, eliminarea imaginilor ș.a.m.d. Experiența devine "
-#~ "comparabilă cu cea a concurenței."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Finalizează lucrările la protocolul Exchange pentru suport pentru toate versiunile Exchange și Microsoft 365, inclusiv suport pentru calendar și agenda de contacte."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Îmbunătățirea descoperirii și suportului pentru OpenPGP și S/MIME, îmbunătățirea protecției împotriva urmăririi pe e-mail și consolidarea prevenției e-mailurilor de tip phishing. Vor continua tot "
-#~ "anul pe măsură ce abordăm vulnerabilități cu prioritate ridicată, modificări în amonte, rapoarte de securitate bazate pe AI și regresii (întreținere în curs)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr ""
-#~ "Curățarea și reorganizarea setărilor în secțiuni mai ușor de găsit și îmbunătățirea funcției încorporate de căutare. Rezultatul final va fi puternic influențat de sondajul în rândurile "
-#~ "utilizatorilor."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "Finalizează actualizarea interfeței calendarului și experienței utilizatorului. Este posibil să necesite unele protocoale de gestionare a modificărilor."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "OAuth a devenit o inițiativă semnificativă datorită cerințelor de autentificare în continuă evoluție ale furnizorilor (inclusiv adoptarea PKCE), îmbunătățirilor de autentificare bazate pe browser și"
-#~ " necesității de a oferi o experiență de autentificare fără probleme în contul Thundermail."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "Implementarea experienței complete de citire și scriere a e-mailurilor pe mobil, inclusiv suport inițial pentru mesaje criptate (OpenPGP și S/MIME cu biblioteci existente). WYSIWYG este acum în curs"
-#~ " de finalizare. Următorul pas este conectarea protocolului și a bazei de date pentru redarea e-mailurilor."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Deja finalizat în proporție de 80%. Intenția este de a implementa protocolul complet, cu toată infrastructura de bază instalată."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr "Acceptă protocolul JMAP ca unul dintre primele protocoale suplimentare pe care le livrăm implicit, în afara IMAP. În prezent, prioritizăm IMAP și o primă versiune pentru utilizatori."
-
-#~ msgid "Database"
-#~ msgstr "Bază de date"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr "Schimbăm modul în care stocăm e-mailurile în cache pentru a putea utiliza interfața mai rapid și mutăm munca bazei de date pentru după ce va fi disponibilă prima versiune pentru utilizatori."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Ultima actualizare la 4 august 2026"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Ce ar fi un serviciu de e-mail fără webmail? Vom dedica timp pentru a face demonstrația conceptului mai utilizabilă și îl vom activa ca funcționalitate experimentală pentru utilizatorii care doresc "
-#~ "să încerce lucruri noi din timp. Inițial, domeniul de aplicare va fi limitat la vizibilitatea de bază a dosarelor și afișarea mesajelor."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Lansăm un supliment care activează funcționalitățile Thundermail în aplicația desktop Thunderbird. Pentru a menține o barieră joasă de intrare, dorim să îmbunătățim integrarea folosind mecanismul de"
-#~ " suplimente de sistem sau suplimente pentru conturi noi. Funcționalitățile vor fi mai ușor de descoperit și utilizat în Thunderbird."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Ca una dintre ideile de top de pe ideas.tb.pro, am adăugat această sugestie de pe: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature și am integrat-o în obiectivul nostru de a face "
-#~ "Thundermail caseta de poștă electronică primară a utilizatorilor."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"

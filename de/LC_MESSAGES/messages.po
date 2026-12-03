@@ -6,11 +6,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-03 22:41+0000\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Pontoon\n"
@@ -5432,105 +5430,3 @@ msgstr "Thunderbird-Desktop-Hintergrundbild"
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:17
 msgid "Thunderbird Desktop Wallpaer"
 msgstr "Thunderbird-Desktop-Hintergrundbild"
-
-#~ msgid "Last updated July 23, 2026"
-#~ msgstr "Zuletzt aktualisiert am 23. Juli 2026"
-
-#~ msgid "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants."
-#~ msgstr ""
-#~ "Wir haben diesen Bereich aus dem Umstrukturierungsprogramm herausgelöst, um diesem konkreten Vorhaben Priorität einzuräumen, da viele der schlechten Bewertungen darauf zurückzuführen sind und wir "
-#~ "auf die Wünsche unserer Gemeinschaft hören."
-
-#~ msgid ""
-#~ "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
-#~ "improving this primary view and addressing all major concerns."
-#~ msgstr ""
-#~ "Benutzer verbringen die meiste Zeit in der Nachrichtenübersicht, warten auf das Laden von Nachrichten, scrollen, um Nachrichten zu finden, und durch Wischgesten schnell mit ihnen interagieren. Diese"
-#~ " Maßnahmen zielen darauf ab, diese Hauptansicht zu verbessern und alle wesentlichen Probleme zu beheben."
-
-#~ msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols."
-#~ msgstr "Sehen Sie sich die JMAP-Integration an, erfahren Sie, was es bedeutet, ein neues Protokoll unter Android hinzuzufügen, und sorgen Sie für Zukunftssicherheit gegenüber proprietären Protokolle."
-
-#~ msgid "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition."
-#~ msgstr ""
-#~ "Modernisierung der Nachrichtenansicht, um die gravierendsten Probleme wie die Verarbeitung von Anhängen, Laden von Nachrichten, Zoom, Entfernen von Bildern und so weiter zu beheben. So soll die "
-#~ "Benutzererfahrung mit der der Konkurrenz vergleichbar werden."
-
-#~ msgid "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support."
-#~ msgstr "Abschließen der Arbeit am Exchange-Protokoll abschließen, um alle Versionen von Exchange und Microsoft 365, einschließlich Kalender- und Adressbuch, zu unterstützen."
-
-#~ msgid ""
-#~ "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
-#~ "vulnerabilities, upstream changes, AI-powered sec reports and regressions. (Ongoing maintenance)"
-#~ msgstr ""
-#~ "Verbesserung von Unterstützung und Erkennung von OpenPGP und S/MIME, verbesserter Schutz vor E-Mail-Verfolgung und Verstärkung der Abwehr von Phishing-E-Mails. Diese Maßnahmen werden das ganze Jahr "
-#~ "über fortgesetzt, während wir auf Schwachstellen mit hoher Priorität, Änderungen im Upstream, KI-gestützte Sicherheitsberichte und Regressionen reagieren. (Laufende Wartung)"
-
-#~ msgid "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result."
-#~ msgstr ""
-#~ "Die Einstellungen sollen bereinigt und in übersichtlichere Bereiche gegliedert werden, und die Suchfunktion soll verbessert werden. Die Ergebnisse der Nutzerbefragung werden das Endergebnis "
-#~ "maßgeblich beeinflussen."
-
-#~ msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed."
-#~ msgstr "Abschließen der Aktualisierung der Kalenderoberfläche und des Benutzererlebnisses. Einige Änderungen an der Protokollierung können erforderlich sein."
-
-#~ msgid ""
-#~ "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
-#~ "Thundermail sign-in experience."
-#~ msgstr ""
-#~ "OAuth hat aufgrund der sich weiterentwickelnden Anforderungen an die Anbieterauthentifizierung (einschließlich der Einführung von PKCE), der Verbesserungen bei der browserbasierten Authentifizierung"
-#~ " und der Notwendigkeit, eine nahtlose Thundermail-Anmeldung zu bieten, an Bedeutung gewonnen."
-
-#~ msgid ""
-#~ "Implement the full reading and writing email experience on mobile, including initial support for encrypted messages (OpenPGP and S/MIME with existing libraries). WYSIWYG is now wrapping up. The next"
-#~ " piece is to connect the protocol and database to render email."
-#~ msgstr ""
-#~ "Implementierung der vollständigen E-Mail-Funktionen zum Lesen und Schreiben auf Mobilgeräten, einschließlich einer ersten Unterstützung für verschlüsselte Nachrichten (OpenPGP und S/MIME mit "
-#~ "vorhandenen Bibliotheken). Die WYSIWYG-Funktion befindet sich derzeit in der Endphase. Als Nächstes müssen das Protokoll und die Datenbank miteinander verbunden werden, um E-Mails darzustellen."
-
-#, python-format
-#~ msgid "Already 80% finished. The intention is to implement the full protocol with all the basic infrastructure in place."
-#~ msgstr "Bereits zu 80 % fertig. Es soll das vollständige Protokoll mit der gesamten Basisinfrastruktur implementiert werden."
-
-#~ msgid "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP and a first user release."
-#~ msgstr ""
-#~ "Das JMAP-Protokoll soll als eines der ersten zusätzlichen Protokolle unterstützt werden, die wir standardmäßig neben IMAP mitliefern. Derzeit legen wir den Schwerpunkt auf IMAP und eine erste "
-#~ "Nutzerversion."
-
-#~ msgid "Database"
-#~ msgstr "Datenbank"
-
-#~ msgid "We’re changing how we cache the email to be able to consume the UI faster, and moving the database work for after the first version is out to the users."
-#~ msgstr ""
-#~ "Wir ändern die Art und Weise, wie wir die E-Mails zwischenspeichern, um die Benutzeroberfläche schneller nutzen zu können, und verlagern die Datenbankarbeit, die nach der Veröffentlichung der ersten"
-#~ " Version anfällt, auf die Nutzer."
-
-#~ msgid "Last updated August 4, 2026"
-#~ msgstr "Zuletzt aktualisiert am 4. August 2026"
-
-#~ msgid ""
-#~ "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
-#~ "scope will initially be limited to basic folder visibility and message display."
-#~ msgstr ""
-#~ "Was wäre ein E-Mail-Dienst ohne Webmail? Wir werden daran arbeiten, den Proof of Concept benutzerfreundlicher zu gestalten, und ihn als experimentelle Funktion für Nutzer freischalten, die bereit "
-#~ "sind, neue Funktionen frühzeitig auszuprobieren. Der Umfang wird sich zunächst auf die grundlegende Anzeige von Ordnern und Nachrichten beschränken."
-
-#~ msgid ""
-#~ "We are shipping an add-on that enables Thundermail features in Thunderbird desktop. To keep the barrier to entry low, we want to improve integration by using the system add-on or the new account "
-#~ "add-on mechanism. This makes these features easier to discover and use within Thunderbird."
-#~ msgstr ""
-#~ "Wir stellen ein Add-on bereit, das Thundermail-Funktionen in Thunderbird für Desktop aktiviert. Um den Einstieg möglichst einfach zu gestalten, möchten wir die Integration mithilfe des System-Add-"
-#~ "ons oder des neuen Mechanismus für Konto-Add-ons verbessern. So lassen sich diese Funktionen in Thunderbird leichter finden und nutzen."
-
-#~ msgid ""
-#~ "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
-#~ "users’ primary inbox."
-#~ msgstr ""
-#~ "Als eine der beliebtesten Ideen auf ideas.tb.pro haben wir diesen Vorschlag von https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature aufgenommen, der gut zu unserem Ziel passt, "
-#~ "Thundermail zum primären Posteingang der Nutzer zu machen."
-
-#~ msgid "Thunderbird Beta"
-#~ msgstr "Thunderbird Beta"
-
-#~ msgid "Thunderbird Daily"
-#~ msgstr "Thunderbird Daily"
