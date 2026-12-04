@@ -57,6 +57,11 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"Thunderbird Technologies Corporation.\n"
+"      Z dumą należymy do rodziny Mozilli.\n"
+"      Prawa autorskie do części tych treści należą w latach ©1998–%(current_year)s do poszczególnych\n"
+"      autorów. Treści są dostępne na warunkach\n"
+"      <a href=\"%(url)s\" class=\"inline-link\">licencji Creative Commons</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -73,6 +78,11 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"      <em>Z dumą należymy do rodziny Mozilli.</em>\n"
+"      Prawa autorskie do części tych treści należą w latach ©1998–%(current_year)s do poszczególnych\n"
+"      autorów. Treści są dostępne na warunkach\n"
+"      <a href=\"%(url)s\" class=\"inline-link\">licencji Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -124,14 +134,16 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
+"Wyodrębniliśmy to zadanie z programu przebudowy architektury, aby nadać mu wyższy priorytet, ponieważ odpowiada ono za wiele niskich ocen, a my wsłuchujemy się w oczekiwania naszej społeczności. "
+"Udokumentowaliśmy obecne problemy i zaczęliśmy wdrażać pierwsze rozwiązania. Prace te są ściśle powiązane z przebudową architektury."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
-msgstr ""
+msgstr "Obsługa kalendarza"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr ""
+msgstr "Wspólnie z zespołem projektowym rozpoczęliśmy prace nad obsługą kalendarza, przyjmując podejście niezależne od platformy, które przyniesie korzyści również użytkownikom iOS."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -177,7 +189,7 @@ msgstr "Wydane"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "HTML Signatures"
-msgstr ""
+msgstr "Sygnaturki w formacie HTML"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
