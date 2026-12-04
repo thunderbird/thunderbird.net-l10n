@@ -15,7 +15,7 @@ msgstr ""
 
 #: sites/common/includes/base/moz-footer-block.html:13 sites/common/includes/base/moz-footer.html:8
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Политика конфиденциальности"
 
 #: sites/common/includes/base/moz-footer-block.html:14 sites/common/includes/base/moz-footer.html:9 sites/updates.thunderbird.net/includes/base/footer.html:13
 #: sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428
@@ -57,6 +57,11 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"Корпорация Thunderbird Technologies.\n"
+"      Гордится тем, что является частью семьи Mozilla.\n"
+"      Части этого содержимого созданы ©1998–%(current_year)s отдельными\n"
+"      участниками. Содержимое доступно на условиях\n"
+"      <a href=\"%(url)s\" class=\"inline-link\">лицензии Creative Commons</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -73,6 +78,11 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>Мы с гордостью являемся частью семьи Mozilla.</em>\n"
+"        Части этого содержимого созданы ©1998–%(current_year)s отдельными\n"
+"        участниками. Содержимое доступно на условиях\n"
+"        <a href=\"%(url)s\" class=\"inline-link\">лицензии Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -93,7 +103,7 @@ msgstr "Thunderbird для Android. Следите за планом перех�
 #: sites/roadmaps.thunderbird.net/android/index.html:6 sites/roadmaps.thunderbird.net/desktop/index.html:6 sites/roadmaps.thunderbird.net/ios/index.html:6
 #: sites/roadmaps.thunderbird.net/services/index.html:6
 msgid "Last updated October 22, 2026"
-msgstr ""
+msgstr "Последнее обновление 22 октября 2026 г."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:7
 msgid "Download Thunderbird for Android"
@@ -122,14 +132,16 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
+"Эту задачу выделили из программы переработки архитектуры, чтобы уделить ей первоочередное внимание: именно с ней связано множество низких оценок, и мы прислушиваемся к пожеланиям нашего сообщества. "
+"Мы задокументировали текущие проблемы и приступили к внедрению первых решений. Эта работа тесно связана с переработкой архитектуры."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
-msgstr ""
+msgstr "Обзор календаря"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr ""
+msgstr "Совместно с командой дизайнеров мы приступили к проработке поддержки календаря, выбрав независимый от платформы подход, который будет полезен и для iOS."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -145,6 +157,8 @@ msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
 "improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
+"Большую часть времени пользователи проводят в списке сообщений: ждут их загрузки, прокручивают список в поисках нужных и быстро выполняют действия с помощью свайпов. Эта работа призвана улучшить "
+"основной экран и устранить все ключевые проблемы. Теперь реализация запланирована на 2027 год."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
@@ -153,6 +167,7 @@ msgstr "Изучение поддержки JMAP"
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
 msgstr ""
+"Исследование интеграции JMAP, особенностей добавления нового протокола в Android и способов обеспечить устойчивость к появлению проприетарных протоколов в будущем. Теперь запланировано на 2027 год."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
@@ -163,6 +178,8 @@ msgid ""
 "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
 "planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
 msgstr ""
+"Модернизировать просмотр сообщений, устранив наиболее заметные проблемы с обработкой вложений, загрузкой сообщений, масштабированием, удалением изображений и другими функциями. Это позволит "
+"приблизить удобство использования к уровню конкурентов. Теперь работы запланированы на 2027 год: переработка архитектуры и обслуживание ядра помогут ускорить их выполнение."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
@@ -171,18 +188,18 @@ msgstr "Поставлено"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "HTML Signatures"
-msgstr ""
+msgstr "HTML-подписи"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
-msgstr ""
+msgstr "Добавлена поддержка HTML-подписей. Благодарим участников сообщества за помощь!"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/desktop/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:27
 #: sites/roadmaps.thunderbird.net/ios/index.html:26 sites/roadmaps.thunderbird.net/services/index.html:21 sites/roadmaps.thunderbird.net/services/index.html:22
 #: sites/roadmaps.thunderbird.net/services/index.html:23 sites/roadmaps.thunderbird.net/services/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:25
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "September 2026"
-msgstr ""
+msgstr "Сентябрь 2026"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "CASA Approval"
@@ -245,6 +262,8 @@ msgid ""
 "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
 "calendar discovery and event sync have been implemented."
 msgstr ""
+"Завершить доработку протокола Exchange, чтобы обеспечить поддержку всех версий Exchange и Microsoft 365, включая календари и адресные книги. Поддержка электронной почты через Graph API уже "
+"реализована, как и обнаружение календарей и синхронизация событий."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
@@ -271,14 +290,17 @@ msgid ""
 "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
 "vulnerabilities, upstream changes, AI-powered sec reports and regressions. Post-quantum encryption has also come a long way, see the"
 msgstr ""
+"Улучшить поддержку и обнаружение OpenPGP и S/MIME, усилить защиту электронной почты от отслеживания и повысить эффективность предотвращения фишинговых писем. Эта работа будет продолжаться весь год "
+"по мере устранения критически важных уязвимостей, адаптации к изменениям в вышестоящих проектах, обработки отчётов о безопасности, подготовленных с помощью ИИ, и исправления регрессий. Постквантовое"
+" шифрование также значительно продвинулось вперёд — см."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid "PQC testing page"
-msgstr ""
+msgstr "Страница тестирования PQC"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid ". (Ongoing maintenance)"
-msgstr ""
+msgstr ". (Текущее техническое обслуживание)"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
 msgid "Settings Interface Improvements"
@@ -289,6 +311,8 @@ msgid ""
 "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result. We are aiming to have all the strings, content "
 "navigation, and a first round of UI refresh completed by the end of 2026."
 msgstr ""
+"Упорядочить параметры, распределив их по более понятным разделам, и улучшить поиск. Результаты опроса пользователей во многом определят итоговый вариант. К концу 2026 года мы планируем завершить "
+"работу над всеми строками, навигацией по содержимому и первым этапом обновления интерфейса."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Calendar Dialogs UI/UX"
@@ -297,26 +321,28 @@ msgstr "Пользовательский интерфейс диалоговых
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
 msgstr ""
+"Завершить обновление интерфейса календаря и улучшение взаимодействия с ним. Возможно, потребуется внести изменения в обработку некоторых протоколов. В рамках этой работы также будет реализована "
+"значительная часть обновления окна создания сообщения."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "System Add-on Integration - Remote Updates"
-msgstr ""
+msgstr "Интеграция системных дополнений — удалённые обновления"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
-msgstr ""
+msgstr "Развивая интеграцию системных дополнений, реализованную в выпуске 153, включить возможность их удалённого обновления вне обычного цикла выпусков."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Conversation View"
-msgstr ""
+msgstr "Просмотр беседы"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Display related messages together as a single conversation. This work depends on the new Global Database (Panorama)."
-msgstr ""
+msgstr "Объединять связанные сообщения в одну беседу. Для работы этой функции требуется новая глобальная база данных (Panorama)."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "JMAP"
-msgstr ""
+msgstr "JMAP"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."

@@ -697,19 +697,19 @@ msgstr "Darbvirsmas attīstības plāns"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
 msgid "Desktop"
-msgstr ""
+msgstr "Darbvirsma"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
 msgid "Android roadmap"
-msgstr ""
+msgstr "Android attīstības plāns"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
 msgid "iOS roadmap"
-msgstr ""
+msgstr "iOS attīstības plāns"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
 msgid "Services roadmap"
-msgstr ""
+msgstr "Pakalpojumu attīstības plāns"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:4
 msgid "iOS Roadmap"
@@ -729,11 +729,11 @@ msgstr "Pilnīga e-pasta rakstīšanas un lasīšanas pieredze"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
-msgstr ""
+msgstr "Nodrošiniet pilnvērtīgu epasta lasīšanu un rakstīšanu mobilajās ierīcēs. Vēstuļu izveide, lasīšana un rakstīšana jau darbojas; atlicis attēlot iesūtni."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
-msgstr ""
+msgstr "Kalendāra atbalsta izpēte ar no platformas neatkarīgu pieeju līdztekus Android risinājumam, vienlaikus meklējot ātri īstenojamus uzlabojumus iOS vidē."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
@@ -744,19 +744,23 @@ msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
 msgstr ""
+"Nodrošināt JMAP protokola atbalstu kā vienam no pirmajiem papildu protokoliem, kas līdztekus IMAP būs iekļauts pēc noklusējuma. Pašlaik prioritāte ir IMAP, lai pirmais laidiens būtu piemērots visiem"
+" epasta lietotājiem. Tagad ieplānots 2027. gadā."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
-msgstr ""
+msgstr "Datubāze — 2. posms"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
 msgstr ""
+"Nodalīt no protokola un ietvara izstrādes, lai nodrošinātu plašākas datubāzes darbības. Lietotnes pirmo versiju var izlaist ar operatīvajā atmiņā glabātu kešatmiņu un minimālu datubāzes "
+"funkcionalitāti."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Epasta šifrēšanas nodrošinājums"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -764,6 +768,9 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Sākotnējais atbalsts šifrētiem ziņojumiem (OpenPGP un S/MIME, izmantojot esošās bibliotēkas). Iepriekš tas ietilpa iniciatīvā pilnvērtīgai epasta ziņojumu rakstīšanai un lasīšanai, bet tagad to "
+"plānots ieviest 2027. gadā. Vispirms pievēršamies lietotnes pamatfunkcijām: šifrēšanai nepieciešama lietotne, kas uzticami ielādē epasta ziņojumus lasīšanai un rakstīšanai, un, tā kā katrs "
+"pakalpojumu sniedzējs pasta standartus (IMAP/SMTP/MIME) īsteno nedaudz atšķirīgi, pirms turpmāku funkciju izstrādes gādājam, lai visi iespējamie gadījumi būtu aptverti un darbotos uzticami."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -813,7 +820,7 @@ msgstr "JMAP atbalsts — izpēte"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "JMAP protokola sākotnējā izpēte ir pabeigta. Pilna pamatstruktūra tiks izveidota pilnīgas ieviešanas gaitā."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -837,24 +844,29 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Kas gan būtu epasta pakalpojums bez tīmekļa pasta? Mēs veltīsim laiku, lai koncepcijas prototipu padarītu ērtāk lietojamu, un iespējosim to kā eksperimentālu funkciju lietotājiem, kuri vēlas vieni "
+"no pirmajiem izmēģināt jaunumus. Sākotnēji funkcionalitāte aprobežosies ar mapju pamatstruktūras skatīšanu un ziņojumu attēlošanu. Alfa versija jau ir pieejama lietotājiem, un mēs turpinām darbu pie"
+" sākotnējiem mērķiem, tostarp tīmekļa pasta integrēšanas galvenā produkta galvenēs. Darbs pie tīmekļa pasta turpināsies arī 2027. gadā."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Konta noņēmšana"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
+"Ir sākts darbs pie kontu noņemšanas procesa. Tas ir sarežģīts projekts ar daudziem savstarpēji saistītiem elementiem, tāpēc tas tiek īstenots pa posmiem, vispirms pievēršoties būtiskākajām daļām. "
+"Darbs turpināsies Q4 un 2027. gada sākumā."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
-msgstr ""
+msgstr "Pieejamības uzlabojumi"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "Nepārtraukts darbs pie visiem mūsu produktiem. Pašlaik veicam Thundermail tīmekļa pasta lietotāja pieredzes auditu un lietojamības izpēti."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
