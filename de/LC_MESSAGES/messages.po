@@ -630,11 +630,11 @@ msgstr "Roadmap der Dienste ansehen"
 
 #: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:152
 msgid "Fund the work behind these roadmaps."
-msgstr ""
+msgstr "Unterstützen Sie die Arbeit hinter diesen Entwicklungsplänen."
 
 #: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:153
 msgid "Donate Now"
-msgstr ""
+msgstr "Jetzt spenden"
 
 #: sites/roadmaps.thunderbird.net/includes/base/nav.html:24 sites/www.thunderbird.net/includes/base/nav.html:24
 msgid "Meet the powerful email, calendar, and contacts app for Windows, Linux, and macOS."
@@ -698,27 +698,27 @@ msgstr "Seitennavigation öffnen oder schließen"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:14
 msgid "Project roadmaps"
-msgstr ""
+msgstr "Projekt-Entwicklungspläne"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
 msgid "Desktop roadmap"
-msgstr ""
+msgstr "Desktop-Entwicklungsplan"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
 msgid "Android roadmap"
-msgstr ""
+msgstr "Android-Entwicklungsplan"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
 msgid "iOS roadmap"
-msgstr ""
+msgstr "iOS-Entwicklungsplan"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
 msgid "Services roadmap"
-msgstr ""
+msgstr "Entwicklungsplan für Dienste"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:4
 msgid "iOS Roadmap"
@@ -739,10 +739,12 @@ msgstr "Umfassende Erfahrung im Verfassen und Lesen von E-Mails"
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
 msgstr ""
+"Die vollständige Funktion zum Lesen und Verfassen von E-Mails soll auf Mobilgeräten implementiert werden. Das Verfassen, Lesen und Schreiben funktionieren bereits; als letzter Schritt muss nun die "
+"Darstellung des Posteingangs umgesetzt werden."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
-msgstr ""
+msgstr "Wir prüfen die Kalenderunterstützung mit einem plattformübergreifenden Ansatz parallel zu Android und suchen zugleich nach kurzfristig umsetzbaren Verbesserungen für iOS."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
@@ -753,19 +755,23 @@ msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
 msgstr ""
+"JMAP soll als eines der ersten zusätzlichen Protokolle neben IMAP standardmäßig unterstützt werden. Derzeit hat IMAP Vorrang, damit die erste Version allen E-Mail-Nutzern zur Verfügung steht. Nun "
+"für 2027 geplant."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
-msgstr ""
+msgstr "Datenbank – Phase 2"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
 msgstr ""
+"Die Arbeit am Protokoll und am Framework sollte ausgegliedert werden, um umfassendere Datenbankfunktionen bereitzustellen. Die erste Version der App kann mit einem In-Memory-Cache und minimalen "
+"Datenbankfunktionen veröffentlicht werden."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Unterstützung von E-Mail-Verschlüsselung"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -773,6 +779,9 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Erste Unterstützung für verschlüsselte Nachrichten (OpenPGP und S/MIME unter Verwendung vorhandener Bibliotheken). Dies war ursprünglich Teil der Initiative \"vollständiges E-Mail-Schreiben und "
+"Lesen\" und ist nun für 2027 vorgesehen. Zunächst konzentrieren wir uns auf die grundlegende Nutzung der App: Verschlüsselung setzt eine App voraus, die E-Mails zum Lesen und Schreiben zuverlässig "
+"lädt. Da jeder Anbieter die E-Mail-Standards (IMAP/SMTP/MIME) etwas anders umsetzt, stellen wir sicher, dass alle Anwendungsfälle zuverlässig abgedeckt sind, bevor wir darauf aufbauen."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -822,7 +831,7 @@ msgstr "JMAP-Unterstützung – Entdecken"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "Die erste Analyse des JMAP-Protokolls ist abgeschlossen. Die vollständige Grundstruktur wird im Zuge der umfassenden Implementierung erstellt."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -848,24 +857,29 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Was wäre ein E-Mail-Dienst ohne Webmail? Wir werden den Machbarkeitsnachweis benutzerfreundlicher gestalten und Webmail als experimentelle Funktion für Nutzer aktivieren, die neue Funktionen gerne "
+"frühzeitig ausprobieren. Der Funktionsumfang wird zunächst auf die grundlegende Anzeige von Ordnern und Nachrichten beschränkt sein. Eine Alpha-Version wurde bereits für Nutzer veröffentlicht, und "
+"wir arbeiten weiter an den ersten Meilensteinen, darunter die Integration von Webmail in die Kopfzeilen des Hauptprodukts. Die Arbeit an Webmail wird 2027 fortgesetzt."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Kontoauflösung"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
+"Die Arbeiten am Prozess zur Auflösung von Konten haben begonnen. Da es sich um ein komplexes Projekt mit vielen ineinandergreifenden Komponenten handelt, gehen wir schrittweise vor und konzentrieren"
+" uns zunächst auf die Bereiche mit der größten Wirkung. Die Arbeiten werden im vierten Quartal und bis Anfang 2027 fortgesetzt."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
-msgstr ""
+msgstr "Verbesserte Barrierefreiheit"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "Ein fortlaufendes Vorhaben, das sich auf alle unsere Produkte erstreckt. Wir führen derzeit ein UX-Audit und eine Nutzbarkeitsstudie zu Thundermail-Webmail durch."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
@@ -876,6 +890,8 @@ msgid ""
 "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
 "users’ primary inbox. Now planned for 2027."
 msgstr ""
+"Als eine der beliebtesten Ideen auf ideas.tb.pro haben wir den Vorschlag von https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature aufgegriffen, da er zu unserem Ziel passt, Thundermail "
+"zum zentralen Posteingang unserer Nutzer zu machen. Die Umsetzung ist nun für 2027 geplant."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:21
 msgid "Improve Thundermail Add-on Integration"
@@ -886,6 +902,8 @@ msgid ""
 "The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
 "Thunderbird."
 msgstr ""
+"Das Add-on, das Thundermail-Funktionen in Thunderbird für Desktop aktiviert, wird nun als System-Add-on ausgeliefert. Dadurch bleibt die Einstiegshürde niedrig und die Funktionen lassen sich in "
+"Thunderbird leichter finden und nutzen."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Active Sessions"
@@ -897,35 +915,35 @@ msgstr "Gibt dem Benutzer eine Ansicht seiner aktiven Sitzungen und erlaubt ihm,
 
 #: sites/roadmaps.thunderbird.net/services/index.html:23
 msgid "Observability and Alerting"
-msgstr ""
+msgstr "Überwachung und Benachrichtigungen"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:23
 msgid "Improved monitoring and alerting across our services."
-msgstr ""
+msgstr "Optimierte Überwachung und Benachrichtigungen für alle unsere Dienste."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:24
 msgid "Services Logging"
-msgstr ""
+msgstr "Dienstprotokollierung"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:24
 msgid "Centralized logging for our services."
-msgstr ""
+msgstr "Zentralisierte Protokollierung für unsere Dienste."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:25
 msgid "ArgoCD and CI/CD Improvements"
-msgstr ""
+msgstr "Verbesserungen an ArgoCD und CI/CD"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:25
 msgid "Improved our deployment pipelines and continuous delivery tooling."
-msgstr ""
+msgstr "Wir haben unsere Deployment-Pipelines und Tools für Continuous Delivery optimiert."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "Staff OIDC Instance"
-msgstr ""
+msgstr "OIDC-Instanz für Mitarbeitende"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "Set up a staff OpenID Connect (OIDC) instance for MZLA services."
-msgstr ""
+msgstr "Richten Sie für MZLA-Dienste eine OpenID-Connect-Instanz (OIDC) für Mitarbeitende ein."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "MFA Support"
@@ -3724,12 +3742,12 @@ msgstr "F-Droid"
 
 #: sites/www.thunderbird.net/includes/download/macros/product-all.html:21
 msgid "No matching languages found."
-msgstr ""
+msgstr "Keine passenden Sprachen gefunden."
 
 #: sites/www.thunderbird.net/includes/download/macros/product-all.html:37
 #, python-format
 msgid "Download for %(platform)s in %(locale)s"
-msgstr ""
+msgstr "Für %(platform)s auf %(locale)s herunterladen"
 
 #: sites/www.thunderbird.net/mobile/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:161 sites/www.thunderbird.net/thunderbird/all/index.html:227
 msgid "Thunderbird Mobile."
@@ -5448,7 +5466,7 @@ msgstr "Die Versionshinweise zu Thunderbird betreffen immer eine bestimmte Versi
 #: sites/www.thunderbird.net/thunderbird/releases/index.html:34 sites/www.thunderbird.net/thunderbird/releases/index.html:49
 #, python-format
 msgid "Stability releases for version %(version)s"
-msgstr ""
+msgstr "Stabilitätsupdates für Version %(version)s"
 
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:8
 msgid "Wallpaper"
