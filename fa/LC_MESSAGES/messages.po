@@ -719,38 +719,40 @@ msgstr "بارگیری برنامهٔ TestFlight"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Full Email Writing and Reading Experience"
-msgstr ""
+msgstr "تجربهٔ کامل نوشتن و خواندن رایانامه"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
-msgstr ""
+msgstr "پیاده‌سازی تجربهٔ کامل خواندن و نوشتن رایانامه در تلفن همراه. نوشتن و خواندن آماده است و بخش باقی‌مانده نمایش صندوق ورودی است."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
-msgstr ""
+msgstr "بررسی پشتیبانی از تقویم با رویکردی مستقل از سکو در کنار اندروید، و در همین حال جست‌وجوی دستاوردهای سریع در iOS."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
-msgstr ""
+msgstr "پشتیبانی از JMAP - پیاده‌سازی کامل"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
 msgstr ""
+"پشتیبانی از پروتکل JMAP به‌عنوان یکی از نخستین پروتکل‌های اضافه‌ای که به‌طور پیش‌گزیده، جدا از IMAP، عرضه می‌کنیم. در حال حاضر IMAP در اولویت است تا نخستین انتشار همهٔ کاربران رایانامه را پوشش دهد. "
+"اکنون برای ۲۰۲۷ برنامه‌ریزی شده است."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
-msgstr ""
+msgstr "پایگاه داده - مرحلهٔ ۲"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
-msgstr ""
+msgstr "از کار پروتکل و چارچوب جدا شد تا عملیات کامل‌تری برای پایگاه داده فراهم شود. نخستین نگارش برنامه می‌تواند با یک حافظهٔ نهان درون‌حافظه‌ای و حداقل کارکرد پایگاه داده عرضه شود."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "پشتیبانی از رمزگذاری رایانامه"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -758,36 +760,40 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"پشتیبانی اولیه از پیام‌های رمزگذاری‌شده (OpenPGP و S/MIME با کتابخانه‌های موجود). این کار پیش‌تر بخشی از برنامهٔ «تجربهٔ کامل نوشتن و خواندن رایانامه» بود و اکنون برای ۲۰۲۷ برنامه‌ریزی شده است. نخست"
+" روی تجربهٔ اصلی برنامه تمرکز می‌کنیم: رمزگذاری به برنامه‌ای نیاز دارد که رایانامه‌ها را برای خواندن و نوشتن به‌طور قابل‌اعتماد بارگذاری کند، و چون هر فراهم‌کننده استانداردهای رایانامه "
+"(IMAP/SMTP/MIME) را کمی متفاوت پیاده می‌کند، پیش از ساختن بر روی آن مطمئن می‌شویم که همهٔ حالت‌ها پوشش داده شده و قابل‌اعتماد هستند."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
-msgstr ""
+msgstr "معماری"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid ""
 "Establish a robust and scalable architecture to begin the Thunderbird for iOS project and create the backend. This architecture will include strategies for code sharing across platforms, taking into"
 " account the Android and Desktop clients."
 msgstr ""
+"ایجاد معماری محکم و مقیاس‌پذیر برای آغاز پروژهٔ Thunderbird برای iOS و ساختن بخش پشتیبان. این معماری راهبردهایی برای هم‌رسانی کد میان سکوها، با در نظر گرفتن کارخواه‌های اندروید و رومیزی، خواهد داشت."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Autoconfiguration"
-msgstr ""
+msgstr "پیکربندی خودکار"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "Add DNS MX lookup to autoconfig feature library and move SRV record lookup into autoconfig feature library and delete Autodiscover core library"
-msgstr ""
+msgstr "افزودن جست‌وجوی DNS MX به کتابخانهٔ ویژگی پیکربندی خودکار، انتقال جست‌وجوی رکورد SRV به همین کتابخانه و حذف کتابخانهٔ هستهٔ Autodiscover"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:23
 msgid "September 2025"
-msgstr ""
+msgstr "سپتامبر ۲۰۲۵"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Account Creation Flow"
-msgstr ""
+msgstr "فرایند ساختن حساب"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:24
 msgid "Implement a full automated and manual setup, including autodiscovery and OAuth."
-msgstr ""
+msgstr "پیاده‌سازی راه‌اندازی تمام‌خودکار و دستی، از جمله کشف خودکار و OAuth."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:25
 msgid "iOS Create Protocol &amp; Framework"
