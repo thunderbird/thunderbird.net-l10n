@@ -742,6 +742,8 @@ msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
 msgstr ""
+"Obsługa protokołu JMAP jako jednego z pierwszych dodatkowych protokołów domyślnie dostarczanych obok IMAP. Obecnie skupiamy się przede wszystkim na IMAP-ie, aby pierwsze wydanie było dostępne dla "
+"wszystkich użytkowników poczty e-mail. Realizacja jest obecnie planowana na 2027 rok."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
@@ -754,7 +756,7 @@ msgstr ""
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Obsługa szyfrowania wiadomości e-mail"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -762,6 +764,10 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Wstępna obsługa szyfrowanych wiadomości (OpenPGP i S/MIME z wykorzystaniem istniejących bibliotek). Funkcja ta była wcześniej częścią inicjatywy Full Email Writing and Reading Experience, a obecnie "
+"jej wdrożenie zaplanowano na 2027 rok. Najpierw skupiamy się na podstawowym działaniu aplikacji: szyfrowanie wymaga aplikacji, która niezawodnie wczytuje wiadomości e-mail do odczytu i tworzenia, a "
+"ponieważ każdy dostawca nieco inaczej wdraża standardy pocztowe (IMAP/SMTP/MIME), przed dodaniem kolejnych funkcji chcemy mieć pewność, że wszystkie przypadki są prawidłowo i niezawodnie "
+"obsługiwane."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -811,7 +817,7 @@ msgstr "Analiza wsparcia dla JMAP"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "Wstępne rozpoznanie protokołu JMAP zostało zakończone. Pełna struktura zostanie przygotowana w ramach kompletnej implementacji."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -837,10 +843,13 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Czym byłaby usługa poczty elektronicznej bez webmaila? Poświęcimy czas na uczynienie prototypu bardziej przyjaznym w użyciu i udostępnimy tę funkcję w trybie eksperymentalnym dla użytkowników "
+"chętnych do wczesnego testowania nowych rozwiązań. Zakres funkcji będzie początkowo ograniczony do podstawowej widoczności folderów i wyświetlania wiadomości. Wersja alfa trafiła już do "
+"użytkowników, a my nadal realizujemy początkowe cele, w tym integrację poczty internetowej z głównymi nagłówkami produktu. Prace nad webmailem będą kontynuowane w 2027 roku."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Dezaktywacja konta"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
