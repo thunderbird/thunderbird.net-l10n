@@ -15,7 +15,7 @@ msgstr ""
 
 #: sites/common/includes/base/moz-footer-block.html:13 sites/common/includes/base/moz-footer.html:8
 msgid "Privacy Policy"
-msgstr ""
+msgstr "Zásady ochrany osobných údajov"
 
 #: sites/common/includes/base/moz-footer-block.html:14 sites/common/includes/base/moz-footer.html:9 sites/updates.thunderbird.net/includes/base/footer.html:13
 #: sites/www.thunderbird.net/includes/appeal-footer.html:9 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:352 sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:428
@@ -57,6 +57,11 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"Thunderbird Technologies Corporation.\n"
+"      Sme hrdou súčasťou rodiny Mozilla.\n"
+"      Časti tohto obsahu sú ©1998 – %(current_year)s dielom jednotlivých\n"
+"      prispievateľov. Obsah je dostupný na základe\n"
+"      <a href=\"%(url)s\" class=\"inline-link\">licencie Creative Commons</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -73,6 +78,11 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>Sme hrdou súčasťou rodiny Mozilla.</em>\n"
+"        Autorské práva na časti tohto obsahu vlastnia v rokoch ©1998–%(current_year)s jednotliví\n"
+"        prispievatelia. Obsah je dostupný na základe\n"
+"        <a href=\"%(url)s\" class=\"inline-link\">licencie Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -93,7 +103,7 @@ msgstr "Thunderbird pre Android. Sledujte plán vývoja od aktuálnych prác až
 #: sites/roadmaps.thunderbird.net/android/index.html:6 sites/roadmaps.thunderbird.net/desktop/index.html:6 sites/roadmaps.thunderbird.net/ios/index.html:6
 #: sites/roadmaps.thunderbird.net/services/index.html:6
 msgid "Last updated October 22, 2026"
-msgstr ""
+msgstr "Naposledy aktualizované 22. októbra 2026"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:7
 msgid "Download Thunderbird for Android"
@@ -121,6 +131,8 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
+"Túto konkrétnu iniciatívu sme vyčlenili z programu zmeny architektúry, aby sme jej dali vyššiu prioritu, keďže práve s ňou súvisí mnoho nízkych hodnotení a my načúvame potrebám našej komunity. "
+"Zdokumentovali sme súčasné problémy a začali zavádzať prvé riešenia. Táto práca úzko súvisí so zmenou architektúry."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
@@ -144,6 +156,8 @@ msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
 "improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
+"Používatelia trávia väčšinu času v zozname správ – čakajú na ich načítanie, posúvaním vyhľadávajú správy a rýchlo s nimi pracujú pomocou gest potiahnutia. Cieľom je vylepšiť toto hlavné zobrazenie a"
+" vyriešiť všetky zásadné nedostatky. Realizácia je teraz naplánovaná na rok 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
@@ -151,7 +165,7 @@ msgstr "Prieskum podpory JMAP"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
-msgstr ""
+msgstr "Preskúmanie integrácie JMAP, zistenie, čo znamená pridať nový protokol v systéme Android a zabezpečenie budúcej ochrany pred proprietárnymi protokolmi. Aktuálne naplánované na rok 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
@@ -162,6 +176,8 @@ msgid ""
 "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
 "planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
 msgstr ""
+"Modernizácia zobrazenia správ a odstránenie najvýraznejších nedostatkov, napríklad pri práci s prílohami, načítavaní správ, približovaní či odstraňovaní obrázkov. Dosiahne sa tak používateľský "
+"zážitok porovnateľný s konkurenciou. Realizácia je teraz naplánovaná na rok 2027, keďže zmena architektúry a údržba jadra pomôžu práce urýchliť."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
@@ -170,18 +186,18 @@ msgstr "Dokončené"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "HTML Signatures"
-msgstr ""
+msgstr "Podpisy vo formáte HTML"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
-msgstr ""
+msgstr "Pridali sme podporu podpisov vo formáte HTML. Ďakujeme členom komunity, ktorí sa na tom podieľali!"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/desktop/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:27
 #: sites/roadmaps.thunderbird.net/ios/index.html:26 sites/roadmaps.thunderbird.net/services/index.html:21 sites/roadmaps.thunderbird.net/services/index.html:22
 #: sites/roadmaps.thunderbird.net/services/index.html:23 sites/roadmaps.thunderbird.net/services/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:25
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "September 2026"
-msgstr ""
+msgstr "September 2026"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "CASA Approval"
@@ -243,6 +259,8 @@ msgid ""
 "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
 "calendar discovery and event sync have been implemented."
 msgstr ""
+"Dokončenie prác na protokole Exchange tak, aby podporoval všetky verzie služieb Exchange a Microsoft 365 vrátane kalendára a adresára. Podpora e‑mailov cez rozhranie Graph API je dokončená a "
+"implementované je aj zisťovanie kalendárov a synchronizácia udalostí."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
@@ -314,11 +332,11 @@ msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "JMAP"
-msgstr ""
+msgstr "JMAP"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."
-msgstr ""
+msgstr "Pridanie podpory protokolu JMAP. V roku 2027 to bude prioritou, keďže Thundermail bude sprístupnený verejnosti a začne využívať JMAP."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid "OAuth2 Enhancements"
@@ -329,10 +347,12 @@ msgid ""
 "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
 "Thundermail sign-in experience. Delivery began in 154."
 msgstr ""
+"OAuth sa stal významnou iniciatívou v dôsledku meniacich sa požiadaviek poskytovateľov na overovanie (vrátane zavedenia PKCE), zdokonalenia overovania cez prehliadač a potreby zabezpečiť plynulé "
+"prihlásenie do Thundermailu. Implementácia sa začala vo verzii 154."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise"
-msgstr ""
+msgstr "Thunderbird Enterprise"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
