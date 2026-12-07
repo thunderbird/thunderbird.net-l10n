@@ -759,10 +759,12 @@ msgstr "Baza de date - Etapa 2"
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
 msgstr ""
+"Desprins din lucrările la protocoale și cadru, pentru a oferi operații mai avansate cu baza de date. Prima versiune a aplicației poate fi livrată cu un cache în memorie și funcționalități minime "
+"pentru baza de date."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Suport pentru criptarea e-mailurilor"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -770,6 +772,10 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Suport inițial pentru mesaje criptate (OpenPGP și S/MIME, folosind bibliotecile existente). Făcea anterior parte din inițiativa „Experiență completă de scriere și citire a corespondenței "
+"electronice”, iar acum este planificat pentru 2027. Ne concentrăm mai întâi pe experiența de bază oferită de aplicație: criptarea necesită o aplicație care să încarce în mod fiabil mesajele "
+"electronice pentru citire și scriere și, întrucât fiecare furnizor implementează ușor diferit standardele de e-mail (IMAP/SMTP/MIME), ne asigurăm că toate situațiile sunt gestionate corect și fiabil"
+" înainte de a adăuga funcționalități suplimentare."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -819,7 +825,7 @@ msgstr "Suport JMAP - Explorare"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "Explorarea inițială a protocolului JMAP este finalizată. Eșafodajul complet va fi realizat ca parte a implementării complete."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -843,24 +849,29 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Ce ar fi un serviciu de poștă electronică fără webmail? Vom îmbunătăți prototipul pentru a-l face mai ușor de utilizat și îl vom activa ca funcționalitate experimentală pentru utilizatorii dornici "
+"să testeze noutățile din timp. Inițial, va fi limitat la vizualizarea de bază a dosarelor și afișarea mesajelor. A fost deja pusă la dispoziția utilizatorilor o versiune alfa, iar noi continuăm să "
+"lucrăm la obiectivele inițiale, inclusiv la integrarea webmail în anteturile principale ale produsului. Dezvoltarea webmail va continua și în 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Dezactivarea contului"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
+"Am început lucrul la procesul de dezactivare a conturilor. Fiind un proiect complex, cu numeroase componente interdependente, îl abordăm etapizat, acordând prioritate aspectelor cu cel mai mare "
+"impact. Va continua în Q4 și la începutul anului 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
-msgstr ""
+msgstr "Optimizări pentru accesibilitate"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "Un efort continuu pentru toate produsele noastre. În prezent, derulăm un audit UX și un studiu de utilizabilitate pentru webmail-ul Thundermail."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
