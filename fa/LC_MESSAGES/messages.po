@@ -3218,7 +3218,7 @@ msgstr "برای اینکه ببینید چگونه صفحهٔ آغاز خود �
 
 #: sites/www.thunderbird.net/includes/faq.html:114
 msgid "How can I get a business receipt?"
-msgstr ""
+msgstr "چگونه رسید سازمانی بگیرم؟"
 
 #: sites/www.thunderbird.net/includes/faq.html:117
 #, python-format
@@ -3226,10 +3226,12 @@ msgid ""
 "When you donate via our <a href=\"%(donate)s\">online form</a>, simply check the box <strong>'Donate as an Organization'</strong> and include your company name. Your transaction receipt will include"
 " your company name. If you need a copy of your receipt, download from our <strong><a href=\"%(modify)s\">Donor Portal</a></strong>."
 msgstr ""
+"وقتی از طریق <a href=\"%(donate)s\">فرم برخط</a> ما اعانه می‌دهید، کافی است کادر <strong>«Donate as an Organization»</strong> را علامت بزنید و نام شرکت خود را وارد کنید. رسید تراکنش شما نام شرکتتان "
+"را خواهد داشت. اگر به رونوشتی از رسید نیاز دارید، آن را از <strong><a href=\"%(modify)s\">درگاه اعانه‌دهندگان</a></strong> ما بارگیری کنید."
 
 #: sites/www.thunderbird.net/includes/faq.html:127
 msgid "Is my donation secure?"
-msgstr ""
+msgstr "آیا اعانهٔ من امن است؟"
 
 #: sites/www.thunderbird.net/includes/faq.html:130
 #, python-format
@@ -3238,6 +3240,9 @@ msgid ""
 "Your sensitive financial information never touches our servers. We send all data directly to Stripe's PCI-compliant servers through SSL. We understand that your privacy is very important. For "
 "complete information please refer to the <a href=\"%(privacy)s\">Mozilla Privacy Policy</a>."
 msgstr ""
+"بله، ما از فناوری استاندارد SSL برای امن نگه داشتن اطلاعات شما استفاده می‌کنیم. ما با Stripe همکاری می‌کنیم؛ پردازشگر پرداخت شناخته‌شده‌ای که برخی از بزرگ‌ترین شرکت‌های جهان به آن اعتماد دارند. "
+"اطلاعات مالی حساس شما هرگز به کارسازهای ما نمی‌رسد. همهٔ داده‌ها را از طریق SSL به‌طور مستقیم به کارسازهای سازگار با PCI متعلق به Stripe می‌فرستیم. می‌دانیم که حریم خصوصی شما بسیار مهم است. برای "
+"اطلاعات کامل، به <a href=\"%(privacy)s\">سیاست حفظ محرمانگی Mozilla</a> مراجعه کنید."
 
 #: sites/www.thunderbird.net/includes/faq.html:142
 msgid "Can I request a refund?"
@@ -3461,26 +3466,26 @@ msgstr ""
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:138 sites/www.thunderbird.net/includes/donor-contact/fa-body.html:144
 msgid "Add a screenshot to help us with your request (optional)"
-msgstr ""
+msgstr "یک نماگرفت بیفزایید تا در رسیدگی به درخواستتان به ما کمک کند (اختیاری)"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:144
 msgid "JPG, PNG, and WebP files up to 1 MB"
-msgstr ""
+msgstr "پرونده‌های JPG، PNG و WebP تا ۱ مگابایت"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:151 sites/www.thunderbird.net/includes/donor-contact/fa-body.html:156
 msgid "Name"
-msgstr ""
+msgstr "نام"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:161 sites/www.thunderbird.net/includes/donor-contact/fa-body.html:166
 msgid "Email"
-msgstr ""
+msgstr "رایانامه"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:172
 #, python-format
 msgid ""
 "Thunderbird will only use your submitted information for purposes of communicating with you about your request. See our <a href=\"%(url)s\" target=\"_blank\">privacy policy</a> for further "
 "information."
-msgstr ""
+msgstr "Thunderbird از اطلاعاتی که فرستاده‌اید فقط برای ارتباط با شما دربارهٔ درخواستتان استفاده می‌کند. برای اطلاعات بیشتر <a href=\"%(url)s\" target=\"_blank\">سیاست حفظ محرمانگی</a> ما را ببینید."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:184
 #, python-format
@@ -3488,6 +3493,8 @@ msgid ""
 "Our Donor Support Team is unable to respond to any technical support questions. We do not provide technical support in exchange for financial gifts. To ensure that you get the help that you need, "
 "please <a target=\"_blank\" href=\"%(url)s\">visit our technical support page</a>."
 msgstr ""
+"تیم پشتیبانی اعانه‌دهندگان ما نمی‌تواند به پرسش‌های پشتیبانی فنی پاسخ دهد. ما در برابر کمک‌های مالی پشتیبانی فنی ارائه نمی‌کنیم. برای اینکه کمک مورد نیازتان را دریافت کنید، <a target=\"_blank\" "
+"href=\"%(url)s\">به صفحهٔ پشتیبانی فنی ما بروید</a>."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:189
 #, python-format
@@ -3495,6 +3502,8 @@ msgid ""
 "Thunderbird <b>technical support is community-based </b>and available to everyone. Our technical support page <b>includes knowledge base articles and a community of volunteers ready to "
 "help</b>!<br><br><a target=\"_blank\" href=\"%(url)s\"><b>Visit our technical support site to get more help</b></a>."
 msgstr ""
+"<b>پشتیبانی فنی Thunderbird بر پایهٔ اجتماع است </b>و برای همه در دسترس است. صفحهٔ پشتیبانی فنی ما <b>مقاله‌های پایگاه دانش و اجتماعی از داوطلبان آمادهٔ کمک را در بر دارد</b>!<br><br><a "
+"target=\"_blank\" href=\"%(url)s\"><b>برای دریافت کمک بیشتر به وبگاه پشتیبانی فنی ما بروید</b></a>."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:209
 #, python-format
@@ -3502,6 +3511,8 @@ msgid ""
 "Our Donor Support Team is unable to respond to your Thunderbird product feedback and feature requests. But, we want to hear from you! Please visit<b> <a target=\"_blank\" href=\"%(url)s\">Mozilla "
 "Connect</a></b>."
 msgstr ""
+"تیم پشتیبانی اعانه‌دهندگان ما نمی‌تواند به بازخوردها و درخواست‌های ویژگی شما دربارهٔ Thunderbird پاسخ دهد. اما دوست داریم نظرتان را بشنویم! به<b> <a target=\"_blank\" href=\"%(url)s\">Mozilla "
+"Connect</a></b> بروید."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:214
 #, python-format
@@ -3510,103 +3521,110 @@ msgid ""
 "target=\"_blank\" href=\"%(url2)s\"><b>Submit your ideas</b></a> and be sure to tag Thunderbird so others can find and vote on your suggestions.<br><br> For Thunderbird technical support, please "
 "visit our <a target=\"_blank\" href=\"%(url3)s\"><b>support page</b></a>"
 msgstr ""
+"<a target=\"_blank\" href=\"%(url)s\"><b>Mozilla Connect</b></a> فضایی مشارکتی برای ایده‌ها، بازخوردها و گفت‌وگوهایی است که به شکل‌گیری انتشارهای آیندهٔ Thunderbird کمک می‌کنند. <a target=\"_blank\""
+" href=\"%(url2)s\"><b>ایده‌هایتان را بفرستید</b></a> و فراموش نکنید برچسب Thunderbird را بزنید تا دیگران بتوانند پیشنهادهایتان را پیدا کنند و به آن‌ها رأی دهند.<br><br> برای پشتیبانی فنی "
+"Thunderbird، به <a target=\"_blank\" href=\"%(url3)s\"><b>صفحهٔ پشتیبانی</b></a> ما بروید"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:227
 msgid "Visit Mozilla Connect to submit your ideas for Thunderbird."
-msgstr ""
+msgstr "برای فرستادن ایده‌هایتان دربارهٔ Thunderbird به Mozilla Connect بروید."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:243
 msgid "Chinese Simplified"
-msgstr ""
+msgstr "چینی ساده‌شده"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:244
 msgid "Czech"
-msgstr ""
+msgstr "چکی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:245
 msgid "Danish"
-msgstr ""
+msgstr "دانمارکی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:246
 msgid "Dutch"
-msgstr ""
+msgstr "هلندی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:247
 msgid "English"
-msgstr ""
+msgstr "انگلیسی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:248
 msgid "French"
-msgstr ""
+msgstr "فرانسوی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:249
 msgid "German"
-msgstr ""
+msgstr "آلمانی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:250
 msgid "Italian"
-msgstr ""
+msgstr "ایتالیایی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:251
 msgid "Japanese"
-msgstr ""
+msgstr "ژاپنی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:252
 msgid "Other"
-msgstr ""
+msgstr "سایر موارد"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:253
 msgid "Polish"
-msgstr ""
+msgstr "لهستانی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:254
 msgid "Portuguese"
-msgstr ""
+msgstr "پرتغالی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:255
 msgid "Russian"
-msgstr ""
+msgstr "روسی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:256
 msgid "Spanish"
-msgstr ""
+msgstr "اسپانیایی"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:270
 #, python-format
 msgid "To update the email that you are using to make and manage your donations, please <b>visit our <a target=\"_blank\" href=\"%(url)s\">Donor Portal</a></b>."
-msgstr ""
+msgstr "برای به‌روزرسانی رایانامه‌ای که با آن اعانه می‌دهید و اعانه‌هایتان را مدیریت می‌کنید، <b>به <a target=\"_blank\" href=\"%(url)s\">درگاه اعانه‌دهندگان</a> ما بروید</b>."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:274
 msgid "To sign in to your donor portal, please use the email that you used to make your donation."
-msgstr ""
+msgstr "برای ورود به درگاه اعانه‌دهندگان، از همان رایانامه‌ای استفاده کنید که با آن اعانه داده‌اید."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:285
 #, python-format
 msgid "We currently <b>accept over 100 currencies through our <a target=\"_blank\" href=\"%(url)s\">donation form</a>!</b>"
-msgstr ""
+msgstr "در حال حاضر <b>بیش از ۱۰۰ واحد پول را از طریق <a target=\"_blank\" href=\"%(url)s\">فرم اعانهٔ</a> خود می‌پذیریم!</b>"
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:290
 msgid "If you do not see your preferred currency listed, we unfortunately cannot accept that currency at this time."
-msgstr ""
+msgstr "اگر واحد پول دلخواهتان در فهرست نیست، متأسفانه در حال حاضر نمی‌توانیم آن را بپذیریم."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:294
 msgid ""
 "We <b>also accept a number of payment methods</b> which, depending upon your location, include by Credit Card, PayPal, SEPA Direct Debit, iDEAL, Google Pay, Apple Pay, and ACH. If you do not see "
 "your preferred payment method listed, we unfortunately do not accept that method at this time."
 msgstr ""
+"ما <b>روش‌های پرداخت گوناگونی را هم می‌پذیریم</b> که بسته به محل زندگی شما شامل کارت اعتباری، PayPal، برداشت مستقیم SEPA، iDEAL، Google Pay، Apple Pay و ACH است. اگر روش پرداخت دلخواهتان در فهرست "
+"نیست، متأسفانه در حال حاضر آن را نمی‌پذیریم."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:299
 msgid "We do not accept donations in crypto."
-msgstr ""
+msgstr "ما اعانه با رمزارز نمی‌پذیریم."
 
 #: sites/www.thunderbird.net/includes/donor-contact/fa-body.html:303
 #, python-format
 msgid "If you are in the US (or using a US bank account), you can donate via check. Detailed instructions are available on our <a target=\"_blank\" href=\"%(url)s\"><b>Donation FAQ</b></a> page."
 msgstr ""
+"اگر در ایالات متحده هستید (یا از حساب بانکی آمریکایی استفاده می‌کنید)، می‌توانید با چک اعانه دهید. دستورالعمل کامل در صفحهٔ <a target=\"_blank\" href=\"%(url)s\"><b>پرسش‌های متداول اعانه</b></a> ما "
+"آمده است."
 
 #: sites/www.thunderbird.net/includes/download/download-and-options.html:3 sites/www.thunderbird.net/includes/download/download-button.html:36
 msgid "Available on Windows, Linux, Mac, and Android."
-msgstr ""
+msgstr "در دسترس برای ویندوز، گنو/لینوکس، مک و اندروید."
 
 #: sites/www.thunderbird.net/includes/download/download-and-options.html:23 sites/www.thunderbird.net/includes/download/download-button.html:56
 msgid "Download and languages options"
