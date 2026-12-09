@@ -5443,7 +5443,7 @@ msgstr "通訊協定"
 msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
-msgstr ""
+msgstr "支援以 TLS 使用 IMAP4rev1/rev2、驗證身分後的 SMTP 寄件，以及透過 HTTPS 使用 JMAP for Mail（RFC 8621）。JMAP 可批次處理操作並支援推播更新，減少高延遲連線的往返次數。"
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
@@ -5529,15 +5529,15 @@ msgstr "別名是同一個信箱的額外收件地址，並非獨立帳號。系
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr "通用別名與 + 號信箱"
+msgstr "Catch-all 別名與 + 號信箱"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
-msgstr ""
+msgstr "可針對每個驗證過的自訂網域建立 catch-all 信箱，用來接收寄往該網域中，所有其他未建立帳號的郵件。共用的 @thundermail.com 或 @tb.pro 網域不支援 catch-all 信箱功能。"
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "連結外部行事曆"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
@@ -5547,19 +5547,19 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "開放時間規則"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
-msgstr ""
+msgstr "每週循環規則支援為週間工作日設定多個時段，並可選擇時區。目前尚不支援單次日期覆蓋與不可預約日期。"
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "可預約期間"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
-msgstr ""
+msgstr "可選擇立即、至少提前 12 小時或 1-5 天通知，並設定 1-4 週的可預約期間。時間範圍以實際經過時間計算，而非按工作日計算。"
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
@@ -5571,7 +5571,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
-msgstr ""
+msgstr "整合檢視畫面"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
@@ -5579,7 +5579,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "預約管理"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
@@ -5587,7 +5587,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "預約鏈結"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
@@ -5603,11 +5603,11 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
-msgstr ""
+msgstr "儲存空間"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr ""
+msgstr "郵件儲存空間"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
@@ -5615,7 +5615,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
-msgstr ""
+msgstr "Send 儲存空間"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
@@ -5623,7 +5623,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
-msgstr ""
+msgstr "套裝服務"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
@@ -5637,11 +5637,11 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
-msgstr ""
+msgstr "隱私權與安全性"
 
 #: sites/tb.pro/technical/index.html:105
 msgid "Data hosting"
-msgstr ""
+msgstr "資料託管"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
@@ -5649,7 +5649,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
-msgstr ""
+msgstr "應用程式密碼"
 
 #: sites/tb.pro/technical/index.html:108
 msgid ""
@@ -5659,7 +5659,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
-msgstr ""
+msgstr "兩階段驗證"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
@@ -5671,7 +5671,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:117
 msgid "Thunderbird desktop"
-msgstr ""
+msgstr "Thunderbird 桌面版"
 
 #: sites/tb.pro/technical/index.html:118
 msgid ""
@@ -5681,7 +5681,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
-msgstr ""
+msgstr "行動應用程式"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
