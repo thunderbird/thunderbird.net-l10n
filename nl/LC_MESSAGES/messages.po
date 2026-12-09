@@ -5936,93 +5936,107 @@ msgstr "Filteren aan serverzijde"
 #: sites/tb.pro/technical/index.html:40
 msgid "Supports ManageSieve (RFC 5804) for uploading and activating server-side Sieve scripts from a compatible client. Rules execute at delivery time, even while your mail clients are offline."
 msgstr ""
+"Ondersteunt ManageSieve (RFC 5804) voor het uploaden en activeren van Sieve-scripts aan de serverzijde vanaf een compatibele client. Regels worden uitgevoerd bij aflevering, zelfs als uw "
+"e-mailclients offline zijn."
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
-msgstr ""
+msgstr "Onbeperkt aantal agenda’s"
 
 #: sites/tb.pro/technical/index.html:42
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
 msgstr ""
+"Geen limiet op het aantal agenda’s op abonnementsniveau. Synchroniseren via CalDAV (RFC 4791) of JMAP for Calendars, waarvan het gebeurtenismodel JSCalendar is; de JMAP-agenda-extensie is momenteel "
+"een IETF Internet-Draft."
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
-msgstr ""
+msgstr "Onbeperkt aantal contacten"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
 msgstr ""
+"Geen limiet op het aantal contacten op abonnementsniveau. Synchroniseren via CardDAV (RFC 6352) of JMAP for Contacts (RFC 9610), waarvan ContactCard-objecten de JSContact-indeling (RFC 9553) "
+"gebruiken."
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
-msgstr ""
+msgstr "Adressen en domeinen"
 
 #: sites/tb.pro/technical/index.html:51
 msgid "Custom domains"
-msgstr ""
+msgstr "Aangepaste domeinen"
 
 #: sites/tb.pro/technical/index.html:52
 msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
+"Voeg maximaal drie domeinen toe. De configuratie wordt begeleid, maar het DNS-beheer blijft bij de klant: voor activering zijn een MX-record en drie CNAME-records voor gehoste DKIM vereist; de "
+"wizard verstrekt ook records voor SPF, DMARC, service-discovery via SRV, MTA-STS en TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
-msgstr ""
+msgstr "Aliassen"
 
 #: sites/tb.pro/technical/index.html:54
 msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
+"Aliassen zijn extra afleveradressen in hetzelfde postvak, geen aparte accounts. Een overeenkomend @tb.pro-adres wordt automatisch aangemaakt met uw primaire @thundermail.com-adres; aangepast-"
+"domeinadressen worden apart beheerd."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr ""
+msgstr "Catch-all-aliassen en +-adressering"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
+"Stel per geverifieerd eigen domein één catch-alladres in om e-mail te ontvangen voor adressen die niet afzonderlijk zijn gedefinieerd. Catch-all is niet beschikbaar voor de gedeelde domeinen "
+"@thundermail.com en @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "Externe agendaverbinding"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
+"Maak verbinding met een CalDAV-account via de knop ‘Verbinden met Thundermail’ in één klik of via de server-URL en referenties. Appointment voert servicedetectie uit, leest de tijd bezet en schrijft"
+" bevestigde boekingen terug naar de bronagenda; het plant integratie, geen volledige agendareplicatie."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "Beschikbaarheidsregels"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
-msgstr ""
+msgstr "Terugkerende wekelijkse regels ondersteunen meerdere tijdsperioden per weekdag en een geselecteerde tijdzone. Eenmalige datumaanpassingen en black-outdatums worden momenteel niet ondersteund."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "Boekingsvenster"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
-msgstr ""
+msgstr "Kies directe melding, melding 12 uur of minimaal 1-5 dagen van tevoren en een boekingshorizon van 1-4 weken. Begrenzingen gebruiken verstreken kloktijd, geen berekeningen voor werkdagen."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr ""
+msgstr "Vergaderduur"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "Elk schema gebruikt één vaste tijdsduur: 15, 30, 45, 60, 75 of 90 minuten. Tijdvakken worden na conflictfiltering direct achter elkaar aangemaakt."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
-msgstr ""
+msgstr "Samengevoegde weergave"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
