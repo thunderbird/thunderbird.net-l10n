@@ -5965,174 +5965,193 @@ msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
+"Псевдонимы — это дополнительные адреса для получения почты в одном и том же почтовом ящике, а не отдельные аккаунты. Соответствующий адрес @tb.pro создаётся автоматически вместе с вашим основным "
+"адресом @thundermail.com; адреса в собственных доменах настраиваются отдельно."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr ""
+msgstr "Универсальные псевдонимы и адресация с помощью «+»"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
+"Создайте по одному универсальному адресу для каждого подтверждённого пользовательского домена, чтобы получать письма, отправленные на несуществующие адреса в этом домене. Эта функция недоступна для "
+"общих доменов @thundermail.com и @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "Подключение внешнего календаря"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
+"Подключите аккаунт CalDAV одним нажатием кнопки «Подключиться через Thundermail» либо укажите URL сервера и учётные данные. Appointment автоматически обнаруживает сервис, получает сведения о "
+"занятости и добавляет подтверждённые записи в исходный календарь; это интеграция для планирования, а не полная синхронизация календаря."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "Правила доступности"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
 msgstr ""
+"Еженедельные повторяющиеся правила позволяют задать несколько временных интервалов для каждого дня недели и выбрать часовой пояс. Разовые переопределения для отдельных дат и даты исключений пока не "
+"поддерживаются."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "Окно бронирования"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
 msgstr ""
+"Выберите минимальный срок предварительного уведомления: без задержки, 12 часов или 1–5 дней, а также период доступного бронирования от 1 до 4 недель. Ограничения рассчитываются по фактически "
+"прошедшему времени, а не по рабочим дням."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr ""
+msgstr "Продолжительность встречи"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "Для каждого расписания задаётся единая фиксированная длительность: 15, 30, 45, 60, 75 или 90 минут. После исключения конфликтов временные интервалы формируются последовательно, без перерывов."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
-msgstr ""
+msgstr "Общий вид"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
+"В режиме просмотра недели одновременно отображаются события из подключённого календаря, ожидающие подтверждения запросы на бронирование и рассчитанные свободные интервалы. Управляйте "
+"запланированными бронированиями, не рискуя случайно изменить события календаря."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "Управление бронированиями"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
+msgstr "Владельцы могут одобрять или отклонять запросы, включать автоматическое подтверждение и отменять бронирования. Перепланирование и изменение пока не поддерживаются."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "Ссылка для бронирования"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr ""
+msgstr "Для публичных страниц бронирования посетителю не нужен аккаунт; они используют настраиваемый идентификатор apt.mt, который можно менять, при этом прежний URL становится недействительным."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr ""
+msgstr "Видеовстречи"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
 msgstr ""
+"Zoom подключается через OAuth; для каждого подтверждённого бронирования можно создать отдельную конференцию Zoom с уникальным URL для подключения. Также поддерживается постоянный URL конференции."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
-msgstr ""
+msgstr "Хранилище"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr ""
+msgstr "Хранилище почты"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
-msgstr ""
+msgstr "Тариф Early Bird включает 30 ГБ на каждый почтовый ящик; фактически это квота Stalwart в 30 ГиБ, а данные об использовании предоставляет почтовый сервер."
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
-msgstr ""
+msgstr "Хранилище Send"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
-msgstr ""
+msgstr "Тариф Early Bird включает 60 ГБ хранилища Send (60 000 000 000 байт), при этом максимальный размер одного файла составляет 20 ГБ."
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
-msgstr ""
+msgstr "Связанные службы"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
-msgstr ""
+msgstr "Appointment входит в подписку и позволяет делиться информацией о доступном времени и самостоятельно выбирать удобный слот, сокращая необходимость согласовывать запись по электронной почте."
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
 msgstr ""
+"Send входит в комплект и обеспечивает сквозное шифрование при обмене файлами. Перед загрузкой каждый файл шифруется уникальным 256-битным ключом AES-GCM; этот ключ оборачивается отдельным для каждой"
+" папки 256-битным ключом AES-KW, и ни один из ключей не хранится на сервере в открытом виде."
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
-msgstr ""
+msgstr "Приватность и защита"
 
 #: sites/tb.pro/technical/index.html:105
 msgid "Data hosting"
-msgstr ""
+msgstr "Размещение данных"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
-msgstr ""
+msgstr "Все ваши данные Thundermail, включая сообщения, календари, контакты, записи на встречи и отправленные файлы, хранятся на серверах в Германии (eu-central-1)."
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
-msgstr ""
+msgstr "Пароли приложений"
 
 #: sites/tb.pro/technical/index.html:108
 msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
+"Управление осуществляется через панель аккаунта. Клиенты с поддержкой OAuth2 используют вход через аккаунт Thunderbird. Устаревшие клиенты используют общий заменяемый пароль приложения, который "
+"хранится только в виде хеша Argon2; после его замены все использующие его клиенты теряют доступ, а восстановить пароль в открытом виде невозможно."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
-msgstr ""
+msgstr "Двухфакторная аутентификация"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
-msgstr ""
+msgstr "Защитите свой аккаунт с помощью TOTP-кодов (RFC 6238) из приложения-аутентификатора и одноразовых кодов восстановления. Восстановление через SMS или электронную почту не поддерживается."
 
 #: sites/tb.pro/technical/index.html:115
 msgid "Access & setup"
-msgstr ""
+msgstr "Доступ и настройка"
 
 #: sites/tb.pro/technical/index.html:117
 msgid "Thunderbird desktop"
-msgstr ""
+msgstr "Thunderbird для ПК"
 
 #: sites/tb.pro/technical/index.html:118
 msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
 msgstr ""
+"Начиная с Thunderbird 153 ESR, Центр аккаунтов позволяет настроить OAuth2 одним нажатием. Эта интеграция поставляется в составе приложения как системное расширение, поэтому устанавливать отдельное "
+"дополнение не требуется; для работы с почтой по-прежнему используются IMAP и SMTP через TLS."
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
-msgstr ""
+msgstr "Мобильные приложения"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr ""
+msgstr "Thunderbird для Android подключается через IMAP и SMTP с TLS и OAuth2. Поддержка JMAP на Android ещё не поставлена."
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr ""
+msgstr "Открывайте веб-почту с панели управления учётными записями через Thunderbird Accounts/OIDC — настраивать клиент или создавать пароль приложения не требуется."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
-msgstr ""
+msgstr "Сторонние клиенты"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
