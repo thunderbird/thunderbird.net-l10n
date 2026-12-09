@@ -5707,30 +5707,32 @@ msgstr ""
 
 #: sites/tb.pro/appointment/index.html:98 sites/tb.pro/send/index.html:98
 msgid "Subscribe to Thundermail"
-msgstr ""
+msgstr "Подписаться на Thundermail"
 
 #: sites/tb.pro/includes/base/base.html:11
 msgid ""
 "Elevate your Thunderbird email experience with Thundermail: secure email hosting, effortless meeting scheduling with Appointment, and encrypted file sharing through Send. Support free, open-source "
 "development."
 msgstr ""
+"Повысьте качество работы с почтой Thunderbird с помощью Thundermail: безопасный хостинг, легкое планирование встреч с помощью Apppointment и зашифрованный обмен файлами через Send. Поддержите "
+"свободную разработку с открытым исходным кодом."
 
 #: sites/tb.pro/includes/base/footer.html:13
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 #: sites/tb.pro/includes/base/footer.html:15
 msgid "Need help? Visit Support"
-msgstr ""
+msgstr "Нужна помощь? Обратитесь в службу поддержки"
 
 #: sites/tb.pro/includes/base/footer.html:17
 msgid "Ideas?"
-msgstr ""
+msgstr "Идеи?"
 
 #: sites/tb.pro/includes/base/footer.html:24
 #, python-format
 msgid "Page language: %(language)s"
-msgstr ""
+msgstr "Язык страницы: %(language)s"
 
 #: sites/tb.pro/includes/base/page.html:77
 msgid "Menu"
@@ -5738,124 +5740,132 @@ msgstr "Меню"
 
 #: sites/tb.pro/includes/base/page.html:89
 msgid "Sign in"
-msgstr ""
+msgstr "Войти"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:4
 msgid "Early Bird Plan"
-msgstr ""
+msgstr "Тариф Early Bird"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:5
 msgid "Our initial offering, ideal for most users"
-msgstr ""
+msgstr "Наш базовый вариант, подходящий большинству пользователей"
 
 #. The price is in US dollars. Keep the price placeholder and superscript
 #. markup.
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 #, python-format
 msgid "<sup>$</sup>%(price)s"
-msgstr ""
+msgstr "<sup>$</sup>%(price)s"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 msgid "per month,<br>paid annually"
-msgstr ""
+msgstr "в месяц,<br>при ежегодной оплате"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:23
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Mail Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s ГБ</span> <span class=\"info-desc\">хранилища для почты</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:28
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Send Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s ГБ</span> <span class=\"info-desc\">в хранилище Send</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:33
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inbox,</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inboxes,</span>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Входящие,</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Входящие,</span>"
+msgstr[2] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Входящие,</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:34
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Address</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Addresses</span>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Адрес электронной почты</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Адреса электронной почты</span>"
+msgstr[2] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Адресов электронной почты</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:39
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Пользовательский домен</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Пользовательских домена</span>"
+msgstr[2] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Пользовательских доменов</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
-msgstr ""
+msgstr "Thunderbird Send"
 
 #: sites/tb.pro/send/index.html:13 sites/tb.pro/send/index.html:20
 msgid "Thunderbird Send makes sending large files safe and easy, with end-to-end encryption that keeps them secure in any recipient’s inbox."
-msgstr ""
+msgstr "Thunderbird Send делает отправку больших файлов безопасной и простой, а сквозное шифрование обеспечивает их безопасность в почтовом ящике любого получателя."
 
 #: sites/tb.pro/send/index.html:18
 msgid "Secure Files. Send Securely."
-msgstr ""
+msgstr "Защищённые файлы. Безопасная отправка."
 
 #: sites/tb.pro/send/index.html:32
 msgid "Meet Send"
-msgstr ""
+msgstr "Встречайте Send"
 
 #: sites/tb.pro/send/index.html:34
 msgid ""
 "Share large files with end-to-end encryption and fewer limits. Send provides a natural file attachment experience in Thunderbird Desktop and is compatible with any recipient’s inbox. Know your "
 "attachments will arrive safe and secure."
 msgstr ""
+"Делитесь большими файлами со сквозным шифрованием и меньшими ограничениями. Send обеспечивает естественную работу вложения файлов в Thunderbird для компьютера и совместим с почтовым ящиком любого "
+"получателя. Будьте уверены, что ваши вложения будут доставлены в целости и сохранности."
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "Сквозное шифрование"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
 msgstr ""
+"Ваши файлы защищены с того момента, когда они покинут ваше устройство, и до того, как они попадут в пункт назначения. Благодаря шифрованию как при передаче, так и при хранении, а также "
+"дополнительной защите паролем, важные документы остаются приватными, поэтому даже мы не сможем увидеть, чем вы делитесь."
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
-msgstr ""
+msgstr "Поддержка массивных файлов"
 
 #: sites/tb.pro/send/index.html:47
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
 msgstr ""
+"Делитесь файлами размером до 20ГБ, не беспокоясь об ограничениях на вложения. Будь то фотографии высокого разрешения, файлы дизайна или архивы проектов, Send обрабатывает то, что не может сделать "
+"традиционная электронная почта, сохраняя при этом знакомый опыт работы с вложениями в Thunderbird для ПК."
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
-msgstr ""
+msgstr "Интегрированное настольное приложение"
 
 #: sites/tb.pro/send/index.html:54
 msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
 msgstr ""
+"Отправляйте большие файлы прямо из Thunderbird для ПК, как и любые другие вложения. Получатели Thunderbird видят ваши файлы как естественные вложения электронной почты, другие могут получить к ним "
+"безопасный доступ через ссылку."
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
-msgstr ""
+msgstr "Технические спецификации"
 
 #: sites/tb.pro/technical/index.html:8
 msgid "Technical specifications for the Thundermail subscription."
-msgstr ""
+msgstr "Технические характеристики подписки Thundermail."
 
 #: sites/tb.pro/technical/index.html:17
 msgid "Subscription Technical Specs"
-msgstr ""
+msgstr "Технические спецификации подписки"
 
 #: sites/tb.pro/technical/index.html:20
 #, python-format
@@ -5863,65 +5873,77 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
+"Здесь простыми словами рассказано, как устроен Thundermail: как он подключается, что входит в его состав, где хранятся ваши данные и как обеспечивается их защита. Если ниже вы не найдёте ответа на "
+"свой вопрос, наша <a href=\"%(url)s\">служба поддержки</a> с радостью поможет."
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
-msgstr ""
+msgstr "Возможности Thundermail"
 
 #: sites/tb.pro/technical/index.html:29
 msgid "Protocols"
-msgstr ""
+msgstr "Протоколы"
 
 #: sites/tb.pro/technical/index.html:30
 msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
+"Поддерживает IMAP4rev1/rev2 через TLS, аутентифицированную отправку по SMTP и JMAP для почты (RFC 8621) через HTTPS. JMAP объединяет операции в пакеты и поддерживает push-обновления, сокращая число "
+"циклов обмена данными при соединениях с высокой задержкой."
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
-msgstr ""
+msgstr "Модель папки «Входящие»"
 
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
+"Псевдонимы и адреса в собственных доменах привязаны к одному почтовому ящику, а не к отдельным учётным записям. Для сортировки сообщений по адресу получателя используйте серверные правила Sieve или "
+"клиентские фильтры."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
-msgstr ""
+msgstr "Обнаружение спама"
 
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
 msgstr ""
+"Работает на базе Stalwart и классифицирует входящую почту на стороне сервера с помощью правил, репутационных сигналов и статистического анализа. Thundermail корректирует систему оценки, чтобы "
+"сократить число ложных срабатываний."
 
 #: sites/tb.pro/technical/index.html:35 sites/tb.pro/technical/index.html:121
 msgid "Webmail"
-msgstr ""
+msgstr "Веб-почта"
 
 #: sites/tb.pro/technical/index.html:36
 msgid "Open-source (MPL 2.0) JMAP web client with a browser-local SQLite cache backed by IndexedDB. Early alpha became available in July 2026."
-msgstr ""
+msgstr "Веб-клиент JMAP с открытым исходным кодом (MPL 2.0) и локальным кешем SQLite в браузере на базе IndexedDB. Ранняя альфа-версия стала доступна в июле 2026 года."
 
 #: sites/tb.pro/technical/index.html:37
 msgid "SMTP Mail Relay"
-msgstr ""
+msgstr "Ретранслятор почты SMTP"
 
 #: sites/tb.pro/technical/index.html:38
 msgid ""
 "Authenticated SMTP submission is available on port 465 with implicit TLS and port 587 with STARTTLS. App passwords let clients, devices, and services send without using the main account password."
 msgstr ""
+"Аутентифицированная отправка по SMTP доступна на порту 465 с неявным TLS и на порту 587 с STARTTLS. Пароли приложений позволяют клиентам, устройствам и сервисам отправлять сообщения без "
+"использования основного пароля аккаунта."
 
 #: sites/tb.pro/technical/index.html:39
 msgid "Server-side Filtering"
-msgstr ""
+msgstr "Фильтрация на стороне сервера"
 
 #: sites/tb.pro/technical/index.html:40
 msgid "Supports ManageSieve (RFC 5804) for uploading and activating server-side Sieve scripts from a compatible client. Rules execute at delivery time, even while your mail clients are offline."
 msgstr ""
+"Поддерживает ManageSieve (RFC 5804), позволяя загружать и активировать серверные скрипты Sieve из совместимого клиента. Правила применяются при доставке писем, даже если ваши почтовые клиенты не "
+"подключены к сети."
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
-msgstr ""
+msgstr "Неограниченное число календарей"
 
 #: sites/tb.pro/technical/index.html:42
 msgid ""
@@ -6156,10 +6178,12 @@ msgstr "Сторонние клиенты"
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
 msgstr ""
+"Используйте IMAP на порту 993 и SMTP на порту 465 с TLS либо JMAP Mail/Submission через HTTPS на порту 443. Рекомендуется OAuth2; для устаревших клиентов предусмотрены пароли приложений. POP не "
+"поддерживается."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr ""
+msgstr "Начало работы"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
