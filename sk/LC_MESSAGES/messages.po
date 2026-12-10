@@ -5708,9 +5708,9 @@ msgstr[2] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">vlastná doména</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">vlastné domény</span>"
+msgstr[2] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">vlastných domén</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
@@ -5722,59 +5722,67 @@ msgstr "Thunderbird Send umožňuje bezpečne a jednoducho odosielať veľké s�
 
 #: sites/tb.pro/send/index.html:18
 msgid "Secure Files. Send Securely."
-msgstr ""
+msgstr "Chráňte súbory. Odosielajte ich bezpečne."
 
 #: sites/tb.pro/send/index.html:32
 msgid "Meet Send"
-msgstr ""
+msgstr "Predstavujeme Send"
 
 #: sites/tb.pro/send/index.html:34
 msgid ""
 "Share large files with end-to-end encryption and fewer limits. Send provides a natural file attachment experience in Thunderbird Desktop and is compatible with any recipient’s inbox. Know your "
 "attachments will arrive safe and secure."
 msgstr ""
+"Zdieľajte veľké súbory s obojstranným šifrovaním a menším počtom obmedzení. Send umožňuje v aplikácii Thunderbird pre počítače pripájať súbory prirodzeným spôsobom a funguje s e‑mailovou schránkou "
+"každého príjemcu. Môžete si byť istí, že vaše prílohy dorazia bezpečne a chránené."
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "Obojstranne šifrované"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
 msgstr ""
+"Vaše súbory sú chránené od chvíle, keď opustia vaše zariadenie, až po doručenie do cieľa. Vďaka šifrovaniu počas prenosu aj pri uložení a voliteľnej ochrane heslom zostávajú citlivé dokumenty "
+"dôverné, takže ani my nevidíme, čo zdieľate."
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
-msgstr ""
+msgstr "Podpora veľkých súborov"
 
 #: sites/tb.pro/send/index.html:47
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
 msgstr ""
+"Zdieľajte súbory s veľkosťou až 20 GB bez obáv z limitov pre prílohy. Či už posielate fotografie vo vysokom rozlíšení, dizajnové súbory alebo archívy projektov, Send zvládne aj to, na čo bežný "
+"e‑mail nestačí, pričom v aplikácii Thunderbird pre počítače zachováva známy spôsob práce s prílohami."
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
-msgstr ""
+msgstr "Integrácia s počítačovou aplikáciou"
 
 #: sites/tb.pro/send/index.html:54
 msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
 msgstr ""
+"Odosielajte veľké súbory priamo z aplikácie Thunderbird pre počítače rovnako ako bežné prílohy. Príjemcom používajúcim Thunderbird sa zobrazia ako štandardné e‑mailové prílohy, zatiaľ čo ostatní k "
+"nim môžu bezpečne pristupovať cez odkaz."
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
-msgstr ""
+msgstr "Technické parametre"
 
 #: sites/tb.pro/technical/index.html:8
 msgid "Technical specifications for the Thundermail subscription."
-msgstr ""
+msgstr "Technické parametre predplatného Thundermail."
 
 #: sites/tb.pro/technical/index.html:17
 msgid "Subscription Technical Specs"
-msgstr ""
+msgstr "Technické parametre predplatného"
 
 #: sites/tb.pro/technical/index.html:20
 #, python-format
@@ -5782,10 +5790,12 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
+"Tu je zrozumiteľný prehľad fungovania služby Thundermail: ako sa pripája, čo zahŕňa, kde sú uložené vaše údaje a ako sú chránené. Ak nižšie nenájdete odpoveď na svoju otázku, náš <a "
+"href=\"%(url)s\">tím podpory</a> vám rád pomôže."
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
-msgstr ""
+msgstr "Funkcie Thundermailu"
 
 #: sites/tb.pro/technical/index.html:29
 msgid "Protocols"
@@ -5846,74 +5856,87 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
-msgstr ""
+msgstr "Kalendáre bez obmedzenia"
 
 #: sites/tb.pro/technical/index.html:42
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
 msgstr ""
+"Počet kalendárov nie je na úrovni plánu obmedzený. Synchronizujte ich cez CalDAV (RFC 4791) alebo JMAP for Calendars, ktorého model udalostí je JSCalendar. Kalendárové rozšírenie JMAP je v "
+"súčasnosti internetovým návrhom IETF."
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
-msgstr ""
+msgstr "Neobmedzený počet kontaktov"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
 msgstr ""
+"Počet kontaktov nie je v rámci plánu obmedzený. Synchronizujte ich cez CardDAV (RFC 6352) alebo JMAP for Contacts (RFC 9610), ktorého objekty ContactCard používajú formát JSContact (RFC 9553)."
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
-msgstr ""
+msgstr "Adresy a doménové názvy"
 
 #: sites/tb.pro/technical/index.html:51
 msgid "Custom domains"
-msgstr ""
+msgstr "Vlastné domény"
 
 #: sites/tb.pro/technical/index.html:52
 msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
+"Pridajte až tri domény. Nastavením vás prevedie sprievodca, no správu DNS naďalej zabezpečuje zákazník: na aktiváciu je potrebný záznam MX a tri záznamy CNAME pre hosťovaný DKIM. Sprievodca poskytne"
+" aj záznamy SPF, DMARC, SRV na zisťovanie služieb, MTA-STS a TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
-msgstr ""
+msgstr "Aliasy"
 
 #: sites/tb.pro/technical/index.html:54
 msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
+"Aliasy sú ďalšie adresy na doručovanie do tej istej poštovej schránky, nie samostatné účty. Zodpovedajúca adresa @tb.pro sa vytvorí automaticky spolu s vašou hlavnou adresou @thundermail.com. Adresy"
+" s vlastnou doménou sa spravujú samostatne."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr ""
+msgstr "Univerzálne aliasy a adresovanie pomocou +"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
+"Pre každú overenú vlastnú doménu vytvorte jednu univerzálnu adresu na prijímanie pošty určenej pre neexistujúce lokálne časti adries. Univerzálne adresy nie sú dostupné v zdieľaných doménach "
+"@thundermail.com ani @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "Prepojenie s externým kalendárom"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
+"Pripojte účet CalDAV jediným kliknutím na tlačidlo \"Pripojiť cez Thundermai\" alebo zadaním adresy URL servera a prihlasovacích údajov. Appointment automaticky vyhľadá službu, načíta informácie o "
+"zaneprázdnenosti a zapíše potvrdené rezervácie späť do zdrojového kalendára. Ide o integráciu plánovania, nie o úplnú replikáciu kalendára."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "Pravidlá dostupnosti"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
 msgstr ""
+"Opakované týždenné pravidlá umožňujú nastaviť viacero časových rozsahov pre každý deň v týždni a zvoliť časové pásmo. Jednorazové výnimky pre konkrétne dátumy ani dátumy úplného zablokovania "
+"momentálne nie sú podporované."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "Obdobie na rezerváciu"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
@@ -5921,43 +5944,47 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr ""
+msgstr "Dĺžka stretnutia"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "Každý rozvrh má jednu pevnú dĺžku: 15, 30, 45, 60, 75 alebo 90 minút. Po odfiltrovaní konfliktov sa časové úseky vytvárajú bezprostredne za sebou."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
-msgstr ""
+msgstr "Zjednotené zobrazenie"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
+"V týždennom zobrazení sa zobrazujú udalosti z prepojeného kalendára, čakajúce žiadosti o rezerváciu aj vypočítané voľné termíny. Naplánované rezervácie tak môžete spravovať bez rizika, že omylom "
+"upravíte položky v kalendári."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "Spravovanie rezervácií"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
+msgstr "Vlastníci môžu žiadosti schváliť alebo zamietnuť, zapnúť automatické potvrdzovanie a rušiť rezervácie. Zmena termínu ani úprava rezervácie zatiaľ nie sú podporované."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "Odkaz na rezerváciu"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr ""
+msgstr "Verejné rezervačné stránky nevyžadujú od návštevníkov účet a používajú prispôsobiteľný, obmieňateľný identifikátor apt.mt. Po jeho zmene prestane predchádzajúca adresa URL platiť."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr ""
+msgstr "Videokonferencie"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
 msgstr ""
+"Zoom sa pripája prostredníctvom protokolu OAuth. Pri každej potvrdenej rezervácii možno vytvoriť samostatné stretnutie v službe Zoom a jedinečnú adresu URL na pripojenie. Podporovaná je aj statická "
+"adresa URL stretnutia."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
@@ -6043,29 +6070,33 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr ""
+msgstr "Thunderbird pre Android sa pripája prostredníctvom protokolov IMAP a SMTP s využitím TLS a OAuth2. Podpora protokolu JMAP zatiaľ vo verzii pre Android nie je dostupná."
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr ""
+msgstr "K webmailu môžete pristupovať z ovládacieho panela účtu cez Thunderbird Accounts/OIDC. Nie je potrebné konfigurovať klienta ani používať heslo aplikácie."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
-msgstr ""
+msgstr "Klienti tretích strán"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
 msgstr ""
+"Použite IMAP na porte 993 spolu so SMTP na porte 465 cez TLS alebo JMAP Mail/Submission cez HTTPS na porte 443. Odporúča sa OAuth2. Podpora hesiel umožňuje používať starších klientov. POP sa "
+"neposkytuje."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr ""
+msgstr "Úvodné nastavenie"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
 "The dashboard QR code imports TLS, OAuth2, server, username, and identity settings into Thunderbird for Android; it embeds no password or token. Thunderbird 153+ uses Account Hub for one-click "
 "desktop setup; custom-domain DNS remains guided and manual."
 msgstr ""
+"QR kód z ovládacieho panela importuje do Thunderbirdu pre Android nastavenia TLS, OAuth2, servera, používateľského mena a identity. Neobsahuje žiadne heslo ani token. Thunderbird 153+ používa "
+"Centrum účtov na nastavenie počítačovej verzie jediným kliknutím. Konfigurácia DNS pre vlastnú doménu zostáva manuálna s pomocou sprievodcu."
 
 #: sites/tb.pro/waitlist/index.html:8 sites/tb.pro/waitlist/index.html:63 sites/tb.pro/waitlist/index.html:69
 msgid "Join the Waitlist"
