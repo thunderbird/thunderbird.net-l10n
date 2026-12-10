@@ -6116,15 +6116,16 @@ msgstr "Services inclus"
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
 msgstr ""
-"L’option Rendez-vous est incluse dans l’abonnement, ce qui permet un partage de la disponibilité et une planification en libre-service afin de réduire la synchronisation des réservations par e-mail."
+"La fonctionnalité Appointment est incluse dans l’abonnement et permet de partager ses disponibilités et de planifier en libre-service, afin de limiter les échanges par e-mail liés à la prise de "
+"rendez-vous."
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
 msgstr ""
-"L’envoi est inclus pour le partage de fichiers chiffrés de bout en bout. Avant l’envoi, chaque fichier est chiffré avec une clé AES-GCM unique de 256 bits. cette clé est inclue dans une clé AES-kw "
-"de 256 bits par dossier, et aucune de ces clés n’est stockée en texte brut sur le serveur."
+"Send est inclus et permet de partager des fichiers chiffrés de bout en bout. Avant l’envoi, chaque fichier est chiffré à l’aide d’une clé AES-GCM unique de 256 bits, elle-même encapsulée avec une "
+"clé AES-KW de 256 bits propre à chaque dossier, et aucune de ces clés n’est stockée en clair sur le serveur."
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
@@ -6132,13 +6133,12 @@ msgstr "Vie privée et sécurité"
 
 #: sites/tb.pro/technical/index.html:105
 msgid "Data hosting"
-msgstr "Hébergement de données"
+msgstr "Hébergement des données"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
 msgstr ""
-"Toutes vos données Thundermail, y compris les messages, les agendas, les contacts, les prises de rendez-vous et l’envoi de fichiers, sont stockées sur une infrastructure située en Allemagne (eu-"
-"central-1)"
+"L’ensemble de vos données Thundermail, notamment vos messages, agendas, contacts, rendez-vous Appointment et fichiers Send, est stocké sur une infrastructure située en Allemagne (eu-central-1)."
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
@@ -6149,8 +6149,8 @@ msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
-"Géré depuis le tableau de bord du compte. Les clients OAuth2-capables utilisent la connexion à un compte Thunderbird. Les clients obsolètes partagent un mot de passe d’application remplaçable, "
-"stocké uniquement sous forme d’empreinte Argon2 ; son remplacement invalide tous les clients qui l’utilisent et le texte brut ne peut pas être récupéré."
+"Gestion depuis le tableau de bord du compte. Les clients compatibles avec OAuth2 utilisent la connexion aux comptes Thunderbird. Les anciens clients partagent un même mot de passe d’application "
+"remplaçable, stocké uniquement sous forme de hachage Argon2 ; son remplacement invalide tous les clients qui l’utilisent, et sa valeur en clair ne peut pas être récupérée."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
@@ -6173,8 +6173,8 @@ msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
 msgstr ""
-"À partir de Thunderbird 153 ESR, Account Hub permet de configurer OAuth2 en un clic. L’intégration est fournie sous la forme d’une extension système, aucune installation de module complémentaire "
-"n’est donc nécessaire. le courrier utilise toujours IMAP et SMTP sur TLS."
+"À partir de Thunderbird 153 ESR, le Centre de comptes permet de configurer OAuth2 en un clic. L’intégration est incluse sous forme d’extension système, sans nécessiter l’installation d’un module "
+"complémentaire distinct ; la messagerie continue d’utiliser IMAP et SMTP via TLS."
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
@@ -6186,7 +6186,7 @@ msgstr "Thunderbird pour Android se connecte via IMAP et SMTP avec TLS et OAuth2
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr "accéder à la messagerie web depuis le tableau de bord du compte en utilisant Thunderbird Accounts/OIDC ; aucun mot de passe de configuration client ou d’application n’est nécessaire."
+msgstr "Accédez à la messagerie web depuis le tableau de bord du compte avec les comptes Thunderbird/OIDC, sans configuration du client ni mot de passe d’application."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
@@ -6195,20 +6195,21 @@ msgstr "Clients tiers"
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
 msgstr ""
-"Utilisez IMAP sur le port 993 plus SMTP sur le port 465 via TLS, ou JMAP Mail/Submission via HTTPS sur le port 443. OAuth2 est préféré ; les mots de passe d’application prennent en charge les "
-"clients obsolètes. POP n’est pas proposé."
+"Utilisez IMAP sur le port 993 et SMTP sur le port 465 avec TLS, ou JMAP Mail/Submission via HTTPS sur le port 443. OAuth2 est recommandé ; les mots de passe d’application assurent la compatibilité "
+"avec les anciens clients. POP n’est pas disponible."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr "Accueil"
+msgstr "Prise en main"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
 "The dashboard QR code imports TLS, OAuth2, server, username, and identity settings into Thunderbird for Android; it embeds no password or token. Thunderbird 153+ uses Account Hub for one-click "
 "desktop setup; custom-domain DNS remains guided and manual."
 msgstr ""
-"Le code QR du tableau de bord importe les paramètres TLS, OAuth2, le serveur, le nom d’utilisateur et l’identité dans Thunderbird pour Android. il n’inclut ni mot de passe ni jeton. Thunderbird 153 "
-"et plus utilise Account Hub pour la configuration sur ordinateur en un clic. Le DNS de custom-domain reste guide et manuel."
+"Le code QR du tableau de bord permet d’importer dans Thunderbird pour Android les paramètres TLS et OAuth2, ainsi que ceux du serveur, du nom d’utilisateur et de l’identité ; il ne contient aucun "
+"mot de passe ni jeton. À partir de la version 153, Thunderbird utilise le Centre de comptes pour configurer l’application de bureau en un clic ; la configuration DNS des domaines personnalisés reste"
+" manuelle et guidée."
 
 #: sites/tb.pro/waitlist/index.html:8 sites/tb.pro/waitlist/index.html:63 sites/tb.pro/waitlist/index.html:69
 msgid "Join the Waitlist"
@@ -6220,15 +6221,17 @@ msgstr "Rejoignez la liste d’attente pour obtenir un accès anticipé à Thund
 
 #: sites/tb.pro/waitlist/index.html:73
 msgid "Thundermail is currently available by invitation only. Join the waitlist to follow our progress and get early access as availability expands."
-msgstr "Thundermail est actuellement disponible sur invitation uniquement. Rejoignez la liste d’attente pour suivre nos progrès et obtenir un accès anticipé au fur et à mesure de la disponibilité."
+msgstr ""
+"Thundermail est actuellement accessible uniquement sur invitation. Inscrivez-vous sur la liste d’attente pour suivre notre évolution et bénéficier d’un accès anticipé à mesure que le service se "
+"déploie."
 
 #: sites/tb.pro/waitlist/index.html:96
 msgid "This email will be used for account verification when setup is available."
-msgstr "Cette adresse e-mail sera utilisée pour la vérification du compte lorsque la configuration sera disponible."
+msgstr "Cette adresse e-mail servira à vérifier le compte lorsque la configuration sera disponible."
 
 #: sites/tb.pro/waitlist/index.html:99
 msgid "Verification email cannot use @thundermail.com or @tb.pro."
-msgstr "L’adresse e-mail de vérification ne peut pas utiliser @thundermail.com ou @tb.pro."
+msgstr "L’adresse e-mail de vérification ne peut pas se terminer par @thundermail.com ni @tb.pro."
 
 #: sites/tb.pro/waitlist/index.html:104
 msgid "First name"
