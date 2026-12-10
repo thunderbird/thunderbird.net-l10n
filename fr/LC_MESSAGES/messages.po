@@ -5886,8 +5886,8 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
-"Voici un aperçu du fonctionnement de Thundermail : comment il se connecte, ce qui est inclus, où stockent vos données et comment elles sont protégées. Si un des éléments ci-dessous ne répond pas à "
-"votre question, notre <a href=\"%(url)s\">équipe d'assistance</a> se fera un plaisir de vous aider."
+"Voici un aperçu clair des coulisses de Thundermail : son mode de connexion, les fonctionnalités incluses, l’emplacement de vos données et la manière dont elles sont protégées. Si les informations "
+"ci-dessous ne répondent pas à votre question, notre <a href=\"%(url)s\">équipe d’assistance</a> se fera un plaisir de vous aider."
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
@@ -5902,7 +5902,7 @@ msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
-"Prise en charge d’IMAP4rev1/rev2 via TLS, de la soumission SMTP authentifiée et de JMAP pour le courrier (RFC 8621) via HTTPS. JMAP traite les opérations par lots et prend en charge les mises à jour"
+"Prise en charge d’IMAP4rev1/rev2 via TLS, de la soumission SMTP authentifiée et de JMAP pour les e-mails (RFC 8621) via HTTPS. JMAP traite les opérations par lots et prend en charge les mises à jour"
 " push, réduisant ainsi les allers-retours sur les connexions à forte latence."
 
 #: sites/tb.pro/technical/index.html:31
@@ -5912,12 +5912,12 @@ msgstr "Modèle de boîte de réception"
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
-"Les alias et les adresses de domaines personnalisés sont mappés sur une seule boîte aux lettres plutôt que sur des comptes séparés. Utiliser des règles Sieve côté serveur ou des filtres client pour "
-"trier les messages par adresse des destinataires."
+"Les alias et les adresses associées à un domaine personnalisé renvoient vers une même boîte de réception, et non vers des comptes distincts. Utilisez des règles Sieve côté serveur ou des filtres "
+"dans votre client de messagerie pour trier les messages selon l’adresse du destinataire."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
-msgstr "Détection de contenu indésirable"
+msgstr "Détection des messages indésirables"
 
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
