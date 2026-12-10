@@ -5972,7 +5972,7 @@ msgstr "Nombre illimité de contacts"
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
 msgstr ""
-"Aucune limite du nombre de contacts au niveau du forfait. Synchroniser via CardDAV (RFC 6352) ou JMAP pour les contacts (RFC 9610), dont les objets ContactCard utilisent le format JSContact "
+"Aucune limite du nombre de contacts au niveau du forfait. Synchronisation via CardDAV (RFC 6352) ou JMAP for Contacts (RFC 9610), dont les objets ContactCard utilisent le format JSContact "
 "(RFC 9553)."
 
 #: sites/tb.pro/technical/index.html:49
@@ -5988,8 +5988,8 @@ msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
-"Apportez jusqu’à trois domaines. La configuration est guidée, mais le DNS reste géré par le client : l’activation nécessite MX plus trois CNAME DKIM hébergés ; l’assistant fournit également les "
-"enregistrements SPF, DMARC, service-discovery SRV, MTA-STS et TLS-RPT."
+"Ajoutez jusqu’à trois domaines. La configuration est guidée, mais la gestion du DNS reste à votre charge : l’activation nécessite un enregistrement MX ainsi que trois CNAME DKIM hébergés ; "
+"l’assistant fournit également les enregistrements SPF, DMARC, SRV de découverte de services, MTA-STS et TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
@@ -6000,17 +6000,18 @@ msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
-"Les alias sont des adresses de livraison supplémentaires sur la même boîte aux lettres, ne sont pas des comptes séparés. Une adresse @tb.pro correspondante est automatiquement configurée avec votre "
-"adresse principale @thundermail.com. Les adresses custom-domain sont gérées séparément."
+"Les alias sont des adresses de réception supplémentaires associées à une même boîte de réception, et non des comptes distincts. Une adresse @tb.pro correspondante est créée automatiquement avec "
+"votre adresse principale @thundermail.com ; les adresses utilisant un domaine personnalisé sont gérées séparément."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr "Alias collecteurs et adressages +"
+msgstr "Alias « catch-all » et adressage avec +"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
-"Créez un domaine personnalisé pour recevoir du courrier pour les parties locales non définies par ailleurs. Fourre-tout n’est pas disponible sur les domaines partagés @thundermail.com ou @tb.pro."
+"Créez une adresse catch-all par domaine personnalisé vérifié afin de recevoir les e-mails destinés à des parties locales qui ne sont pas définies. Cette fonctionnalité n’est pas disponible sur les "
+"domaines partagés @thundermail.com ou @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
@@ -6031,12 +6032,12 @@ msgstr "Règles de disponibilité"
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
 msgstr ""
-"Les règles hebdomadaires récurrentes prennent en charge plusieurs plages horaires par jour ouvré et un fuseau horaire sélectionné. Les remplacements de dates ponctuels et les dates d’interdiction ne"
-" sont actuellement pas pris en charge."
+"Les règles hebdomadaires récurrentes permettent de définir plusieurs plages horaires pour chaque jour de la semaine ainsi qu’un fuseau horaire. Les exceptions ponctuelles à une date donnée et les "
+"dates d’indisponibilité ne sont pas encore prises en charge."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr "Période de réservation"
+msgstr "Période de prise de rendez-vous"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
