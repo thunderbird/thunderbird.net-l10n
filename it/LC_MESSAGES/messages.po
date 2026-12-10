@@ -57,6 +57,8 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"Thunderbird Technologies Corporation. Orgogliosamente parte della famiglia Mozilla. Parte di questi contenuti sono ©1998–%(current_year)s di singoli collaboratori. I contenuti sono disponibili "
+"secondo la <a href=\"%(url)s\" class=\"inline-link\">licenza Creative Commons</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -73,6 +75,8 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>. <em>Orgogliosamente parte della famiglia Mozilla.</em> Parte di questi contenuti sono ©1998–%(current_year)s di"
+" singoli collaboratori. I contenuti sono disponibili secondo la <a href=\"%(url)s\" class=\"inline-link\">licenza Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -125,14 +129,17 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
+"Attività separata dal programma di riprogettazione dell’architettura per dare priorità a questo intervento specifico, dal momento che molte delle valutazioni negative dipendono proprio da questo "
+"aspetto e vogliamo dare ascolto alle richieste della nostra comunità. Abbiamo documentato i problemi attuali e iniziato a introdurre le prime soluzioni. Questo lavoro è strettamente legato alla "
+"riprogettazione dell’architettura."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
-msgstr ""
+msgstr "Valutazione del supporto per il calendario"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr ""
+msgstr "Abbiamo iniziato a valutare il supporto per il calendario insieme al team di design, con un approccio indipendente dalla piattaforma che porterà vantaggi anche alla versione per iOS."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -148,6 +155,8 @@ msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
 "improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
+"Gli utenti trascorrono la maggior parte del tempo nell’elenco messaggi, attendendone il caricamento, scorrendo per trovarli e interagendo rapidamente tramite le azioni di scorrimento. L’obiettivo è "
+"quello di migliorare questa vista principale e risolvere le principali criticità. Ora previsto per il 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
@@ -155,7 +164,7 @@ msgstr "Valutazione del supporto per JMAP"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
-msgstr ""
+msgstr "Esplorazione dell’integrazione con JMAP, analisi dell’introduzione di un nuovo protocollo su Android e compatibilità futura con protocolli proprietari. Ora previsto per il 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
@@ -166,6 +175,9 @@ msgid ""
 "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
 "planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
 msgstr ""
+"Modernizzazione della vista messaggi per risolvere i problemi più evidenti, come la gestione degli allegati, il caricamento dei messaggi, lo zoom, la rimozione delle immagini e così via, per offrire"
+" un’esperienza paragonabile a quella della concorrenza. Ora previsto per il 2027, dato che il lavoro di riprogettazione e manutenzione dell’architettura centrale contribuirà ad accelerarne lo "
+"sviluppo."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
@@ -174,18 +186,18 @@ msgstr "Completati"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "HTML Signatures"
-msgstr ""
+msgstr "Firme HTML"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23
 msgid "Added support for HTML signatures. This was a community contributor effort, thank you!"
-msgstr ""
+msgstr "Aggiunto il supporto per le firme HTML. Questo lavoro è stato realizzato da un collaboratore della comunità: grazie!"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:23 sites/roadmaps.thunderbird.net/desktop/index.html:26 sites/roadmaps.thunderbird.net/desktop/index.html:27
 #: sites/roadmaps.thunderbird.net/ios/index.html:26 sites/roadmaps.thunderbird.net/services/index.html:21 sites/roadmaps.thunderbird.net/services/index.html:22
 #: sites/roadmaps.thunderbird.net/services/index.html:23 sites/roadmaps.thunderbird.net/services/index.html:24 sites/roadmaps.thunderbird.net/services/index.html:25
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "September 2026"
-msgstr ""
+msgstr "Settembre 2026"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:24
 msgid "CASA Approval"
@@ -250,6 +262,8 @@ msgid ""
 "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
 "calendar discovery and event sync have been implemented."
 msgstr ""
+"Completamento del lavoro sul protocollo Exchange per supportare tutte le versioni di Exchange e Microsoft 365, incluso il supporto per calendario e rubrica. Il supporto alle API Graph per la posta "
+"elettronica è stato completato e sono stati implementati il rilevamento dei calendari e la sincronizzazione degli eventi."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
@@ -276,14 +290,17 @@ msgid ""
 "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
 "vulnerabilities, upstream changes, AI-powered sec reports and regressions. Post-quantum encryption has also come a long way, see the"
 msgstr ""
+"Miglioramento del supporto e del rilevamento di OpenPGP e S/MIME, della protezione dal tracciamento delle email e delle misure di prevenzione contro il phishing. Queste attività proseguiranno per "
+"tutto l’anno in risposta a vulnerabilità ad alta priorità, modifiche a monte dei servizi, segnalazioni di sicurezza basate sull’IA e regressioni. Anche la crittografia post-quantistica ha fatto "
+"notevoli progressi, consulta la"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid "PQC testing page"
-msgstr ""
+msgstr "pagina di test PQC"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid ". (Ongoing maintenance)"
-msgstr ""
+msgstr ". (Manutenzione continua)"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
 msgid "Settings Interface Improvements"
@@ -294,6 +311,8 @@ msgid ""
 "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result. We are aiming to have all the strings, content "
 "navigation, and a first round of UI refresh completed by the end of 2026."
 msgstr ""
+"Riorganizzazione delle impostazioni in sezioni più facili da individuare e miglioramento della relativa funzione di ricerca. Il risultato finale sarà fortemente influenzato da un sondaggio tra gli "
+"utenti. L’obiettivo è completare tutte le stringhe, la navigazione dei contenuti e una prima fase di rinnovamento dell’interfaccia entro la fine del 2026."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Calendar Dialogs UI/UX"
@@ -302,30 +321,34 @@ msgstr "UI/UX delle finestre di dialogo del calendario"
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
 msgstr ""
+"Completamento del rinnovamento dell’interfaccia e dell’esperienza utente del calendario. Potrebbero essere necessarie alcune modifiche alla gestione dei protocolli. Questo lavoro includerà anche una"
+" parte importante del rinnovamento della finestra di composizione."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "System Add-on Integration - Remote Updates"
-msgstr ""
+msgstr "Integrazione con i componenti aggiuntivi di sistema - Aggiornamenti da remoto"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
 msgstr ""
+"Sulla base dell’integrazione con i componenti aggiuntivi di sistema introdotta nella versione 153, possibilità di aggiornare i componenti aggiuntivi di sistema da remoto, al di fuori del normale "
+"piano di rilascio."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Conversation View"
-msgstr ""
+msgstr "Vista conversazione"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Display related messages together as a single conversation. This work depends on the new Global Database (Panorama)."
-msgstr ""
+msgstr "Visualizzazione dei messaggi correlati raggruppati in un’unica conversazione. Questo lavoro dipende dal nuovo database globale (Panorama)."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "JMAP"
-msgstr ""
+msgstr "JMAP"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."
-msgstr ""
+msgstr "Aggiunta del supporto per il protocollo JMAP. Sarà una priorità nel 2027, con l’apertura al pubblico di Thundermail, che utilizza JMAP."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid "OAuth2 Enhancements"
@@ -336,14 +359,16 @@ msgid ""
 "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
 "Thundermail sign-in experience. Delivery began in 154."
 msgstr ""
+"Il lavoro su OAuth è diventato un’iniziativa importante a causa dell’evoluzione dei requisiti di autenticazione dei provider (inclusa l’adozione di PKCE), dei miglioramenti all’autenticazione basata"
+" su browser e della necessità di offrire un’esperienza di accesso a Thundermail più semplice e fluida. Il rilascio è iniziato con la versione 154."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise"
-msgstr ""
+msgstr "Thunderbird Enterprise"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
-msgstr ""
+msgstr "Il lavoro su Thunderbird Enterprise è stato completato, inclusa l’estensione dell’API Account per i componenti aggiuntivi in modo da soddisfare i requisiti delle aziende."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "First Time User Experience: Account Hub"
@@ -437,7 +462,7 @@ msgstr "Permette di rilasciare più rapidamente funzionalità ad hoc per obietti
 
 #: sites/roadmaps.thunderbird.net/includes/base/base.html:11
 msgid "Thunderbird's Public Roadmaps"
-msgstr ""
+msgstr "Roadmap pubbliche di Thunderbird"
 
 #: sites/roadmaps.thunderbird.net/includes/base/base.html:12 sites/updates.thunderbird.net/includes/base/base.html:1 sites/www.thunderbird.net/includes/base/base.html:15
 msgid "Thunderbird is a free email application that’s easy to set up and customize - and it’s loaded with great features!"
@@ -603,11 +628,11 @@ msgstr "Visualizza la roadmap per i servizi"
 
 #: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:152
 msgid "Fund the work behind these roadmaps."
-msgstr ""
+msgstr "Finanzia il lavoro alla base di queste roadmap."
 
 #: sites/roadmaps.thunderbird.net/includes/base/landing-page.html:153
 msgid "Donate Now"
-msgstr ""
+msgstr "Fai subito una donazione"
 
 #: sites/roadmaps.thunderbird.net/includes/base/nav.html:24 sites/www.thunderbird.net/includes/base/nav.html:24
 msgid "Meet the powerful email, calendar, and contacts app for Windows, Linux, and macOS."
@@ -671,27 +696,27 @@ msgstr "Apri o chiudi la navigazione nel sito"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:14
 msgid "Project roadmaps"
-msgstr ""
+msgstr "Roadmap dei progetti"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
 msgid "Desktop roadmap"
-msgstr ""
+msgstr "Roadmap per desktop"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:16
 msgid "Desktop"
-msgstr ""
+msgstr "Desktop"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:17
 msgid "Android roadmap"
-msgstr ""
+msgstr "Roadmap per Android"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:18
 msgid "iOS roadmap"
-msgstr ""
+msgstr "Roadmap per iOS"
 
 #: sites/roadmaps.thunderbird.net/includes/base/product-or-service.html:19
 msgid "Services roadmap"
-msgstr ""
+msgstr "Roadmap per i servizi"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:4
 msgid "iOS Roadmap"
@@ -714,10 +739,14 @@ msgstr "Esperienza completa di scrittura e lettura email"
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
 msgstr ""
+"Implementazione dell’esperienza completa di lettura e scrittura delle email su dispositivi mobili. Composizione, lettura e scrittura sono già disponibili; manca solo la visualizzazione della posta "
+"in arrivo."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
 msgstr ""
+"Valutazione del supporto per il calendario con un approccio indipendente dalla piattaforma, in collaborazione con il team Android, cercando allo stesso tempo di ottenere alcuni risultati rapidi su "
+"iOS."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
@@ -728,19 +757,23 @@ msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
 msgstr ""
+"Implementazione del supporto a JMAP come uno dei primi protocolli aggiuntivi inclusi per impostazione predefinita oltre a IMAP. Attualmente la priorità è il supporto a IMAP, in modo che la prima "
+"versione sia utilizzabile da tutti gli utenti di posta elettronica. Ora previsto per il 2027."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
-msgstr ""
+msgstr "Database - Fase 2"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
 msgstr ""
+"Attività separata dal lavoro su protocollo e framework per offrire operazioni di database più complete. La prima versione dell’app potrà essere rilasciata utilizzando una cache in memoria con "
+"funzionalità di database minime."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Supporto per la crittografia delle email"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -748,6 +781,10 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Supporto iniziale per i messaggi crittati (OpenPGP e S/MIME con librerie esistenti). In precedenza questo lavoro faceva parte dell’iniziativa “Esperienza completa di scrittura e lettura email” ed è "
+"ora previsto per il 2027. Ci stiamo concentrando prima sull’esperienza di base dell’app: la crittografia richiede un’app in grado di caricare in modo affidabile le email per la lettura e la "
+"scrittura e, dato che ogni provider implementa gli standard di posta (IMAP/SMTP/MIME) in modo leggermente diverso, vogliamo assicurarci che ogni caso sia gestito in modo affidabile prima di "
+"costruire su queste basi."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -797,7 +834,7 @@ msgstr "Supporto a JMAP - Fase esplorativa"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "La fase esplorativa del protocollo JMAP è stata completata. L’infrastruttura di base verrà realizzata nel corso dell’implementazione completa."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -823,24 +860,29 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Che cos’è un servizio di posta elettronica senza webmail? Dedicheremo del tempo a rendere più utilizzabile il prototipo e a renderlo disponibile come funzionalità sperimentale per gli utenti "
+"disposti a provare le novità in anteprima. Inizialmente l’ambito sarà limitato alla visualizzazione di base delle cartelle e dei messaggi. Una versione alfa è già stata rilasciata agli utenti e "
+"stiamo continuando a lavorare sulle prime fasi, inclusa l’integrazione della webmail nelle intestazioni principali del prodotto. Il lavoro sulla webmail proseguirà nel 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Procedura di chiusura dell’account"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
+"Sono iniziati i lavori sulla procedura di chiusura dell’account. Si tratta di un progetto complesso con molte componenti, quindi lo stiamo suddividendo per concentrarci prima sugli aspetti di "
+"maggiore impatto. Il lavoro proseguirà per tutto il quarto trimestre e fino all’inizio del 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
-msgstr ""
+msgstr "Miglioramenti all’accessibilità"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "Un impegno costante in tutti i nostri prodotti. Attualmente stiamo conducendo un audit dell’esperienza utente e uno studio di usabilità sulla webmail di Thundermail."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
@@ -851,6 +893,8 @@ msgid ""
 "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
 "users’ primary inbox. Now planned for 2027."
 msgstr ""
+"Essendo una delle idee più votate su ideas.tb.pro, abbiamo deciso di aggiungere questo suggerimento proveniente da https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature in quanto rientra"
+" perfettamente nel nostro obiettivo di rendere Thundermail la casella di posta principale degli utenti. Ora previsto per il 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:21
 msgid "Improve Thundermail Add-on Integration"
@@ -861,6 +905,8 @@ msgid ""
 "The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
 "Thunderbird."
 msgstr ""
+"Il componente aggiuntivo che attiva le funzionalità di Thundermail in Thunderbird desktop ora viene distribuito come componente aggiuntivo di sistema, per facilitarne l’accesso e rendere queste "
+"funzionalità più facili da individuare e utilizzare all’interno di Thunderbird."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Active Sessions"
@@ -872,35 +918,35 @@ msgstr "Implementazione di una vista per le sessioni utente attive, con possibil
 
 #: sites/roadmaps.thunderbird.net/services/index.html:23
 msgid "Observability and Alerting"
-msgstr ""
+msgstr "Osservabilità e sistemi di allerta"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:23
 msgid "Improved monitoring and alerting across our services."
-msgstr ""
+msgstr "Migliorati il monitoraggio e i sistemi di allerta per tutti i nostri servizi."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:24
 msgid "Services Logging"
-msgstr ""
+msgstr "Log dei servizi"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:24
 msgid "Centralized logging for our services."
-msgstr ""
+msgstr "Introdotta la registrazione centralizzata dei log per i nostri servizi."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:25
 msgid "ArgoCD and CI/CD Improvements"
-msgstr ""
+msgstr "Miglioramenti ad ArgoCD e CI/CD"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:25
 msgid "Improved our deployment pipelines and continuous delivery tooling."
-msgstr ""
+msgstr "Migliorate le pipeline di deployment e gli strumenti di distribuzione continua."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "Staff OIDC Instance"
-msgstr ""
+msgstr "Istanza OIDC per il personale"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:26
 msgid "Set up a staff OpenID Connect (OIDC) instance for MZLA services."
-msgstr ""
+msgstr "Configurata un’istanza OpenID Connect (OIDC) per il personale, dedicata ai servizi MZLA."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:27
 msgid "MFA Support"
@@ -3699,12 +3745,12 @@ msgstr "F-Droid"
 
 #: sites/www.thunderbird.net/includes/download/macros/product-all.html:21
 msgid "No matching languages found."
-msgstr ""
+msgstr "Nessuna lingua corrispondente trovata."
 
 #: sites/www.thunderbird.net/includes/download/macros/product-all.html:37
 #, python-format
 msgid "Download for %(platform)s in %(locale)s"
-msgstr ""
+msgstr "Scarica per %(platform)s in %(locale)s"
 
 #: sites/www.thunderbird.net/mobile/index.html:24 sites/www.thunderbird.net/thunderbird/all/index.html:161 sites/www.thunderbird.net/thunderbird/all/index.html:227
 msgid "Thunderbird Mobile."
@@ -5424,7 +5470,7 @@ msgstr "Le note di versione variano a seconda della versione di Thunderbird. Sel
 #: sites/www.thunderbird.net/thunderbird/releases/index.html:34 sites/www.thunderbird.net/thunderbird/releases/index.html:49
 #, python-format
 msgid "Stability releases for version %(version)s"
-msgstr ""
+msgstr "Aggiornamenti di stabilità per la versione %(version)s"
 
 #: sites/www.thunderbird.net/thunderbird/wallpaper/index.html:8
 msgid "Wallpaper"
@@ -5440,190 +5486,199 @@ msgstr "Sfondo di Thunderbird per computer desktop"
 
 #: sites/tb.pro/index.html:12
 msgid "Thundermail Email Hosting"
-msgstr ""
+msgstr "Thundermail: hosting di posta elettronica"
 
 #: sites/tb.pro/index.html:13
 msgid "Thundermail offers you email hosting with the same values as Thunderbird. Enjoy privacy, security, and freedom from client to inbox."
-msgstr ""
+msgstr "Thundermail ti offre un servizio di hosting di posta elettronica basato sugli stessi valori di Thunderbird. Privacy, sicurezza e libertà, dal client alla casella di posta."
 
 #: sites/tb.pro/index.html:23
 msgid "Email that works for you"
-msgstr ""
+msgstr "Un’email che lavora per te"
 
 #: sites/tb.pro/index.html:25
 msgid "Ad free, privacy-first email from Thunderbird that puts you in control."
-msgstr ""
+msgstr "Email senza pubblicità e attenta alla privacy, firmata Thunderbird, che ti lascia il pieno controllo."
 
 #: sites/tb.pro/appointment/index.html:23 sites/tb.pro/includes/macros/subscription-plan.html:10 sites/tb.pro/index.html:28 sites/tb.pro/send/index.html:23
 msgid "Join Waitlist"
-msgstr ""
+msgstr "Iscriviti alla lista d’attesa"
 
 #: sites/tb.pro/index.html:39
 msgid "Meet Thundermail"
-msgstr ""
+msgstr "Scopri Thundermail"
 
 #: sites/tb.pro/index.html:50
 msgid "Contacts"
-msgstr ""
+msgstr "Contatti"
 
 #: sites/tb.pro/index.html:55
 msgid "No ads"
-msgstr ""
+msgstr "Nessuna pubblicità"
 
 #: sites/tb.pro/index.html:57
 msgid "You’ll never see ads in Thundermail. Stay focused on what matters, not on what advertisers want to sell you."
-msgstr ""
+msgstr "In Thundermail non vedrai mai pubblicità. Concentrati su ciò che conta, non su quello che gli inserzionisti vogliono venderti."
 
 #: sites/tb.pro/index.html:61
 msgid "Your data, not ours"
-msgstr ""
+msgstr "I tuoi dati, non i nostri"
 
 #: sites/tb.pro/index.html:63
 msgid "Many email services rely on selling your data. Thundermail doesn’t. Your data stays yours, and we don’t share it."
-msgstr ""
+msgstr "Molti servizi di posta elettronica si basano sulla vendita dei tuoi dati. Thundermail no. I tuoi dati restano tuoi e non li condividiamo con nessuno."
 
 #: sites/tb.pro/index.html:67
 msgid "You are in control"
-msgstr ""
+msgstr "Il controllo è nelle tue mani"
 
 #: sites/tb.pro/index.html:69
 msgid "Use it in Thunderbird or your favorite apps. Thundermail is built on open standards, so you’re never locked in."
-msgstr ""
+msgstr "Usalo in Thunderbird o nelle tue app preferite. Thundermail è basato su standard aperti, quindi non sarai mai vincolato a un unico fornitore."
 
 #: sites/tb.pro/index.html:80
 msgctxt "paid subscription"
 msgid "Subscribe"
-msgstr ""
+msgstr "Abbonati"
 
 #: sites/tb.pro/appointment/index.html:101 sites/tb.pro/index.html:83 sites/tb.pro/send/index.html:101
 msgid "Get Thundermail, Appointment, and Send in one simple subscription. You’ll love the confidence, ease, and security these services add to Thunderbird. Thank you for supporting freedom."
 msgstr ""
+"Thundermail, Appointment e Send in un unico, semplice abbonamento. Apprezzerai la tranquillità, la facilità d’uso e la sicurezza che questi servizi aggiungono a Thunderbird. Grazie per sostenere la "
+"libertà."
 
 #: sites/tb.pro/index.html:93
 msgid "For the nerds:"
-msgstr ""
+msgstr "Per i più esperti:"
 
 #: sites/tb.pro/index.html:98
 msgid "When will Thundermail be available?"
-msgstr ""
+msgstr "Quando sarà disponibile Thundermail?"
 
 #: sites/tb.pro/index.html:103
 msgid "Thundermail is currently in Beta and is being made available in waves to those that have joined the waitlist. Full launch is expected in 2027."
-msgstr ""
+msgstr "Thundermail è attualmente in fase Beta e viene reso disponibile gradualmente a chi si è iscritto alla lista d’attesa. Il lancio definitivo è previsto per il 2027."
 
 #: sites/tb.pro/index.html:111
 msgid "What email protocols does Thundermail support?"
-msgstr ""
+msgstr "Quali protocolli di posta elettronica supporta Thundermail?"
 
 #: sites/tb.pro/index.html:115
 msgid ""
 "Based on modern standards, Thundermail supports faster, more efficient email with JMAP support alongside traditional IMAP and SMTP protocols. Built on Stalwart’s modern, modular mail server "
 "architecture, Thundermail delivers performance and reliability without the bloat."
 msgstr ""
+"Basato su standard moderni, Thundermail offre un servizio di posta più veloce ed efficiente grazie al supporto per JMAP, oltre ai tradizionali protocolli IMAP e SMTP. Realizzato sull’architettura "
+"moderna e modulare del server di posta di Stalwart, Thundermail garantisce prestazioni e affidabilità senza appesantimenti."
 
 #: sites/tb.pro/index.html:122
 msgid "Where will my data be hosted?"
-msgstr ""
+msgstr "Dove verranno ospitati i miei dati?"
 
 #: sites/tb.pro/index.html:126
 msgid "Thundermail data is hosted on infrastructure located in Germany, supporting reliable delivery worldwide and prioritizing privacy."
-msgstr ""
+msgstr "I dati di Thundermail sono ospitati su un’infrastruttura situata in Germania, che garantisce un recapito affidabile in tutto il mondo e mette al primo posto la privacy."
 
 #: sites/tb.pro/index.html:133
 msgid "Will I be able to use my own domain?"
-msgstr ""
+msgstr "Potrò utilizzare il mio dominio?"
 
 #: sites/tb.pro/index.html:137
 msgid ""
 "Choose from @thundermail.com or @tb.pro addresses, or bring your own custom domain for a professional touch. Your email, your identity, your way to have full control over how you present yourself "
 "online."
 msgstr ""
+"Scegli tra indirizzi @thundermail.com o @tb.pro, oppure utilizza il tuo dominio personalizzato per un tocco professionale. La tua email, la tua identità, il tuo modo di avere il pieno controllo su "
+"come ti presenti online."
 
 #: sites/tb.pro/index.html:144
 msgid "Can Thundermail only be used with Thunderbird?"
-msgstr ""
+msgstr "Thundermail può essere utilizzato solo con Thunderbird?"
 
 #: sites/tb.pro/index.html:148
 msgid "While we recommend using Thunderbird, you can use your new Thundermail email account on any device or mail program."
-msgstr ""
+msgstr "Anche se consigliamo di utilizzare Thunderbird, puoi usare il tuo nuovo account email Thundermail su qualsiasi dispositivo o programma di posta."
 
 #: sites/tb.pro/index.html:159
 msgid "Email Power Tools"
-msgstr ""
+msgstr "Strumenti avanzati per la posta elettronica"
 
 #: sites/tb.pro/index.html:169 sites/tb.pro/technical/index.html:61 sites/tb.pro/technical/index.html:95
 msgid "Appointment"
-msgstr ""
+msgstr "Appointment"
 
 #: sites/tb.pro/index.html:170
 msgid "Schedule Easily"
-msgstr ""
+msgstr "Pianifica con facilità"
 
 #: sites/tb.pro/index.html:175
 msgid "Stop exchanging multiple messages to schedule a meeting. Share a link and let others book time on your calendar."
-msgstr ""
+msgstr "Basta scambiarsi decine di messaggi per fissare una riunione. Condividi un link e lascia che gli altri prenotino un orario nel tuo calendario."
 
 #: sites/tb.pro/index.html:190 sites/tb.pro/technical/index.html:97
 msgid "Send"
-msgstr ""
+msgstr "Send"
 
 #: sites/tb.pro/index.html:191
 msgid "Attach Securely"
-msgstr ""
+msgstr "Allega in sicurezza"
 
 #: sites/tb.pro/index.html:196
 msgid "Send large, end to end encrypted files directly from your email. From personal videos to sensitive documents, it’s simple and secure."
-msgstr ""
+msgstr "Invia file di grandi dimensioni con crittografia end-to-end direttamente dalla tua email. Dai video personali ai documenti riservati, è semplice e sicuro."
 
 #: sites/tb.pro/appointment/index.html:12
 msgid "Thunderbird Appointment"
-msgstr ""
+msgstr "Thunderbird Appointment"
 
 #: sites/tb.pro/appointment/index.html:13 sites/tb.pro/appointment/index.html:20
 msgid "Thunderbird Appointment makes it easy to find a time to meet. So you can ditch the admin and streamline your day."
-msgstr ""
+msgstr "Thunderbird Appointment semplifica la ricerca di un orario per incontrarsi. Così puoi lasciarti alle spalle le incombenze organizzative e semplificare la tua giornata."
 
 #: sites/tb.pro/appointment/index.html:18
 msgid "Plan Less. Do more."
-msgstr ""
+msgstr "Pianifica meno. Fai di più."
 
 #: sites/tb.pro/appointment/index.html:32
 msgid "Meet Appointment"
-msgstr ""
+msgstr "Scopri Appointment"
 
 #: sites/tb.pro/appointment/index.html:34
 msgid ""
 "Instead of exchanging multiple messages to schedule a meeting, select your availability and let Appointment handle the rest. Appointment is powered by open standards and compatible with Google "
 "Calendar. You can now schedule like a pro."
 msgstr ""
+"Invece di scambiare decine di messaggi per fissare una riunione, seleziona la tua disponibilità e lascia che Appointment pensi al resto. Appointment si basa su standard aperti ed è compatibile con "
+"Google Calendar. Ora puoi pianificare come un professionista."
 
 #: sites/tb.pro/appointment/index.html:39
 msgid "Simply Powerful"
-msgstr ""
+msgstr "Semplice e potente"
 
 #: sites/tb.pro/appointment/index.html:41
 msgid "An intuitive interface unlocks powerful capabilities. Select available times, send a customizable link, and track RSVPs real-time."
-msgstr ""
+msgstr "Un’interfaccia intuitiva che offre funzionalità avanzate. Seleziona gli orari disponibili, invia un link personalizzabile e monitora le conferme di partecipazione in tempo reale."
 
 #: sites/tb.pro/appointment/index.html:45
 msgid "Broadly Compatible"
-msgstr ""
+msgstr "Ampiamente compatibile"
 
 #: sites/tb.pro/appointment/index.html:47
 msgid "Coordinate with contacts using Thunderbird, Google, Microsoft, and more. With unique CalDAV support, syncing is easy and everyone is invited."
 msgstr ""
+"Coordinati con i tuoi contatti che utilizzano Thunderbird, Google, Microsoft e altro ancora. Grazie all’esclusivo supporto per CalDAV, la sincronizzazione è semplice e tutti possono partecipare."
 
 #: sites/tb.pro/appointment/index.html:52
 msgid "Private, Open, Practical"
-msgstr ""
+msgstr "Privato, aperto, pratico"
 
 #: sites/tb.pro/appointment/index.html:54
 msgid "Appointment is private, open source, and integrates with third-party tools like Zoom to align with the needs of your work and personal life."
-msgstr ""
+msgstr "Appointment rispetta la privacy, è open source e si integra con strumenti di terze parti come Zoom per adattarsi alle esigenze della tua vita lavorativa e personale."
 
 #: sites/tb.pro/appointment/index.html:66 sites/tb.pro/send/index.html:66
 msgid "Made for You"
-msgstr ""
+msgstr "Creato per te"
 
 #: sites/tb.pro/appointment/index.html:69 sites/tb.pro/send/index.html:69
 msgid "Open Source"
@@ -5634,53 +5689,61 @@ msgid ""
 "The technology powering Thundermail is freely licensed and open source, offering you transparency, security, and freedom. By subscribing you fund the development of our other open source tools which"
 " remain free-of-charge, free-of-ads, and free-of-data-harvesting."
 msgstr ""
+"La tecnologia alla base di Thundermail è distribuita con licenza libera e open source, per offrirti trasparenza, sicurezza e libertà. Con il tuo abbonamento finanzi lo sviluppo degli altri nostri "
+"strumenti open source, che restano gratuiti, senza pubblicità e senza raccolta di dati."
 
 #: sites/tb.pro/appointment/index.html:77 sites/tb.pro/send/index.html:77
 msgid "User Focused"
-msgstr ""
+msgstr "Incentrato sull’utente"
 
 #: sites/tb.pro/appointment/index.html:79 sites/tb.pro/send/index.html:79
 msgid ""
 "Thundermail is part of our mission to help you communicate, collaborate, and connect freely. The Thunderbird Desktop and Mobile apps remain the core of how we offer these benefits and your "
 "subscription helps us make them even better."
 msgstr ""
+"Thundermail fa parte della nostra missione di aiutarti a comunicare, collaborare e connetterti liberamente. Le app Thunderbird per desktop e per dispositivi mobili restano il cuore di questi "
+"vantaggi e il tuo abbonamento ci aiuta a renderle ancora migliori."
 
 #: sites/tb.pro/appointment/index.html:85 sites/tb.pro/send/index.html:85
 msgid "Freedom Driven"
-msgstr ""
+msgstr "Guidato dalla libertà"
 
 #: sites/tb.pro/appointment/index.html:87 sites/tb.pro/send/index.html:87
 msgid ""
 "Money isn’t our mission, it is the means to bring freedom and productivity to as many people as possible. Freely licensed software, open source code, and open standards liberate you and remain at "
 "the heart of Thunderbird."
 msgstr ""
+"Il denaro non è la nostra missione, ma il mezzo per portare libertà e produttività al maggior numero possibile di persone. Software con licenza libera, codice open source e standard aperti ti "
+"rendono libero e restano il cuore di Thunderbird."
 
 #: sites/tb.pro/appointment/index.html:98 sites/tb.pro/send/index.html:98
 msgid "Subscribe to Thundermail"
-msgstr ""
+msgstr "Abbonati a Thundermail"
 
 #: sites/tb.pro/includes/base/base.html:11
 msgid ""
 "Elevate your Thunderbird email experience with Thundermail: secure email hosting, effortless meeting scheduling with Appointment, and encrypted file sharing through Send. Support free, open-source "
 "development."
 msgstr ""
+"Migliora la tua esperienza di posta elettronica con Thunderbird grazie a Thundermail: hosting di posta sicuro, pianificazione delle riunioni senza sforzo con Appointment e condivisione di file "
+"crittati tramite Send. Sostieni lo sviluppo libero e open source."
 
 #: sites/tb.pro/includes/base/footer.html:13
 msgid "Status"
-msgstr ""
+msgstr "Stato"
 
 #: sites/tb.pro/includes/base/footer.html:15
 msgid "Need help? Visit Support"
-msgstr ""
+msgstr "Hai bisogno di aiuto? Visita il sito di supporto"
 
 #: sites/tb.pro/includes/base/footer.html:17
 msgid "Ideas?"
-msgstr ""
+msgstr "Hai qualche idea?"
 
 #: sites/tb.pro/includes/base/footer.html:24
 #, python-format
 msgid "Page language: %(language)s"
-msgstr ""
+msgstr "Lingua della pagina: %(language)s"
 
 #: sites/tb.pro/includes/base/page.html:77
 msgid "Menu"
@@ -5688,121 +5751,129 @@ msgstr "Menu"
 
 #: sites/tb.pro/includes/base/page.html:89
 msgid "Sign in"
-msgstr ""
+msgstr "Accedi"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:4
 msgid "Early Bird Plan"
-msgstr ""
+msgstr "Piano Early Bird"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:5
 msgid "Our initial offering, ideal for most users"
-msgstr ""
+msgstr "La nostra offerta iniziale, ideale per la maggior parte degli utenti"
 
 #. The price is in US dollars. Keep the price placeholder and superscript
 #. markup.
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 #, python-format
 msgid "<sup>$</sup>%(price)s"
-msgstr ""
+msgstr "<sup>$</sup>%(price)s"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 msgid "per month,<br>paid annually"
-msgstr ""
+msgstr "al mese,<br>con pagamento annuale"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:23
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Mail Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">di spazio per la posta</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:28
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Send Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">di spazio per Send</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:33
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inbox,</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inboxes,</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">casella di posta,</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">caselle di posta,</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:34
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Address</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Addresses</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">indirizzo email</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">indirizzi email</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:39
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">dominio personalizzato</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">domini personalizzati</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
-msgstr ""
+msgstr "Thunderbird Send"
 
 #: sites/tb.pro/send/index.html:13 sites/tb.pro/send/index.html:20
 msgid "Thunderbird Send makes sending large files safe and easy, with end-to-end encryption that keeps them secure in any recipient’s inbox."
-msgstr ""
+msgstr "Thunderbird Send rende semplice e sicuro l’invio di file di grandi dimensioni, grazie alla crittografia end-to-end che li protegge nella casella di posta di qualsiasi destinatario."
 
 #: sites/tb.pro/send/index.html:18
 msgid "Secure Files. Send Securely."
-msgstr ""
+msgstr "File protetti. Invii sicuri."
 
 #: sites/tb.pro/send/index.html:32
 msgid "Meet Send"
-msgstr ""
+msgstr "Scopri Send"
 
 #: sites/tb.pro/send/index.html:34
 msgid ""
 "Share large files with end-to-end encryption and fewer limits. Send provides a natural file attachment experience in Thunderbird Desktop and is compatible with any recipient’s inbox. Know your "
 "attachments will arrive safe and secure."
 msgstr ""
+"Condividi file di grandi dimensioni con la crittografia end-to-end e meno limitazioni. Send offre un’esperienza naturale di gestione degli allegati in Thunderbird Desktop ed è compatibile con la "
+"casella di posta di qualsiasi destinatario. I tuoi allegati arriveranno a destinazione in modo sicuro e protetto."
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "Crittografia end-to-end"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
 msgstr ""
+"I tuoi file sono protetti dal momento in cui lasciano il tuo dispositivo fino a quando raggiungono la loro destinazione. Grazie alla crittografia sia durante il trasferimento sia durante "
+"l’archiviazione, oltre alla protezione facoltativa con password, i documenti riservati restano privati: nemmeno noi possiamo vedere cosa stai condividendo."
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
-msgstr ""
+msgstr "Supporto per file di grandi dimensioni"
 
 #: sites/tb.pro/send/index.html:47
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
 msgstr ""
+"Condividi file fino a 20 GB senza preoccuparti delle limitazioni sugli allegati. Che si tratti di foto ad alta risoluzione, file di progettazione o archivi di progetto, Send gestisce ciò che la "
+"posta elettronica tradizionale non è in grado di gestire, mantenendo la familiare esperienza degli allegati in Thunderbird Desktop."
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
-msgstr ""
+msgstr "Integrato nell’app desktop"
 
 #: sites/tb.pro/send/index.html:54
 msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
 msgstr ""
+"Invia file di grandi dimensioni direttamente da Thunderbird Desktop, proprio come qualsiasi altro allegato. I destinatari che utilizzano Thunderbird vedranno i tuoi file come normali allegati email,"
+" mentre gli altri potranno accedervi in modo sicuro tramite un link."
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
-msgstr ""
+msgstr "Specifiche tecniche"
 
 #: sites/tb.pro/technical/index.html:8
 msgid "Technical specifications for the Thundermail subscription."
-msgstr ""
+msgstr "Specifiche tecniche dell’abbonamento Thundermail."
 
 #: sites/tb.pro/technical/index.html:17
 msgid "Subscription Technical Specs"
-msgstr ""
+msgstr "Specifiche tecniche dell’abbonamento"
 
 #: sites/tb.pro/technical/index.html:20
 #, python-format
@@ -5810,312 +5881,351 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
+"Ecco una panoramica semplice di cosa c’è dietro Thundermail: come si connette, cosa è incluso, dove si trovano i tuoi dati e come vengono protetti. Se le informazioni qui sotto non rispondono alla "
+"tua domanda, il nostro <a href=\"%(url)s\">team di supporto</a> sarà felice di aiutarti."
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
-msgstr ""
+msgstr "Funzionalità di Thundermail"
 
 #: sites/tb.pro/technical/index.html:29
 msgid "Protocols"
-msgstr ""
+msgstr "Protocolli"
 
 #: sites/tb.pro/technical/index.html:30
 msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
+"Supporta IMAP4rev1/rev2 su TLS, invio SMTP autenticato e JMAP for Mail (RFC 8621) su HTTPS. JMAP raggruppa le operazioni e supporta gli aggiornamenti push, riducendo il numero di scambi con il "
+"server sulle connessioni ad alta latenza."
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
-msgstr ""
+msgstr "Modello della casella di posta"
 
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
+"Gli alias e gli indirizzi su domini personalizzati fanno riferimento a un’unica casella di posta anziché ad account separati. Utilizza regole Sieve lato server o i filtri del client per smistare i "
+"messaggi in base all’indirizzo del destinatario."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
-msgstr ""
+msgstr "Rilevamento dello spam"
 
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
 msgstr ""
+"Basato su Stalwart, classifica la posta in arrivo lato server utilizzando regole, indicatori di reputazione e analisi statistiche. Thundermail ottimizza il punteggio per ridurre i falsi positivi."
 
 #: sites/tb.pro/technical/index.html:35 sites/tb.pro/technical/index.html:121
 msgid "Webmail"
-msgstr ""
+msgstr "Webmail"
 
 #: sites/tb.pro/technical/index.html:36
 msgid "Open-source (MPL 2.0) JMAP web client with a browser-local SQLite cache backed by IndexedDB. Early alpha became available in July 2026."
-msgstr ""
+msgstr "Client web JMAP open source (MPL 2.0) con una cache SQLite locale nel browser basata su IndexedDB. Una prima versione alfa è disponibile da luglio 2026."
 
 #: sites/tb.pro/technical/index.html:37
 msgid "SMTP Mail Relay"
-msgstr ""
+msgstr "Relay di posta SMTP"
 
 #: sites/tb.pro/technical/index.html:38
 msgid ""
 "Authenticated SMTP submission is available on port 465 with implicit TLS and port 587 with STARTTLS. App passwords let clients, devices, and services send without using the main account password."
 msgstr ""
+"L’invio SMTP autenticato è disponibile sulla porta 465 con TLS implicito e sulla porta 587 con STARTTLS. Le password per app consentono a client, dispositivi e servizi di inviare messaggi senza "
+"utilizzare la password principale dell’account."
 
 #: sites/tb.pro/technical/index.html:39
 msgid "Server-side Filtering"
-msgstr ""
+msgstr "Filtri lato server"
 
 #: sites/tb.pro/technical/index.html:40
 msgid "Supports ManageSieve (RFC 5804) for uploading and activating server-side Sieve scripts from a compatible client. Rules execute at delivery time, even while your mail clients are offline."
 msgstr ""
+"Supporta ManageSieve (RFC 5804) per caricare e attivare script Sieve lato server da un client compatibile. Le regole vengono eseguite al momento della consegna, anche quando i tuoi client di posta "
+"sono offline."
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
-msgstr ""
+msgstr "Calendari illimitati"
 
 #: sites/tb.pro/technical/index.html:42
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
 msgstr ""
+"Nessun limite al numero di calendari a livello di piano. Sincronizzazione tramite CalDAV (RFC 4791) o JMAP for Calendars, il cui modello di eventi è JSCalendar; l’estensione JMAP per i calendari è "
+"attualmente un Internet-Draft IETF."
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
-msgstr ""
+msgstr "Contatti illimitati"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
 msgstr ""
+"Nessun limite al numero di contatti a livello di piano. Sincronizzazione tramite CardDAV (RFC 6352) o JMAP for Contacts (RFC 9610), i cui oggetti ContactCard utilizzano il formato JSContact (RFC "
+"9553)."
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
-msgstr ""
+msgstr "Indirizzi e domini"
 
 #: sites/tb.pro/technical/index.html:51
 msgid "Custom domains"
-msgstr ""
+msgstr "Domini personalizzati"
 
 #: sites/tb.pro/technical/index.html:52
 msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
+"Puoi utilizzare fino a tre domini. La configurazione è guidata, ma la gestione del DNS resta a carico del cliente: l’attivazione richiede un record MX e tre record CNAME per DKIM ospitato; la "
+"procedura guidata fornisce anche i record SPF, DMARC, SRV per il rilevamento dei servizi, MTA-STS e TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
-msgstr ""
+msgstr "Alias"
 
 #: sites/tb.pro/technical/index.html:54
 msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
+"Gli alias sono indirizzi di consegna aggiuntivi associati alla stessa casella di posta, non account separati. Un indirizzo @tb.pro corrispondente viene creato automaticamente insieme al tuo "
+"indirizzo principale @thundermail.com; gli indirizzi su domini personalizzati vengono gestiti separatamente."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr ""
+msgstr "Alias catch-all e indirizzi con +"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
+"Crea un alias catch-all per ogni dominio personalizzato verificato per ricevere la posta destinata a nomi utente (la parte locale dell’indirizzo) non altrimenti definiti. Il catch-all non è "
+"disponibile sui domini condivisi @thundermail.com o @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "Connessione a calendari esterni"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
+"Connetti un account CalDAV con un clic sul pulsante “Connetti con Thundermail” oppure tramite URL del server e credenziali. Appointment esegue il rilevamento del servizio, legge gli orari occupati e"
+" riporta le prenotazioni confermate nel calendario di origine; si tratta di un’integrazione per la pianificazione, non di una replica completa del calendario."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "Regole di disponibilità"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
 msgstr ""
+"Le regole settimanali ricorrenti supportano più fasce orarie per ogni giorno della settimana e un fuso orario selezionato. Al momento non sono supportate eccezioni per date specifiche né date di "
+"indisponibilità."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "Finestra di prenotazione"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
 msgstr ""
+"Scegli un preavviso minimo immediato, di 12 ore o da 1 a 5 giorni e un orizzonte di prenotazione da 1 a 4 settimane. I limiti si basano sul tempo effettivamente trascorso, non sul calcolo dei giorni"
+" lavorativi."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr ""
+msgstr "Durata della riunione"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "Ogni programmazione utilizza una durata fissa: 15, 30, 45, 60, 75 o 90 minuti. Le fasce orarie vengono generate una dopo l’altra dopo aver escluso i conflitti."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
-msgstr ""
+msgstr "Vista unificata"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
+"La vista settimanale sovrappone gli eventi dei calendari connessi, le richieste di prenotazione in attesa e le fasce libere calcolate. Gestisci le prenotazioni programmate senza modificare per "
+"errore gli elementi del tuo calendario."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "Gestione delle prenotazioni"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
+msgstr "I proprietari possono approvare o rifiutare le richieste, attivare la conferma automatica e annullare le prenotazioni. La riprogrammazione e la modifica non sono ancora supportate."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "Link di prenotazione"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr ""
+msgstr "Le pagine di prenotazione pubbliche non richiedono un account per i visitatori e utilizzano uno slug apt.mt personalizzabile e rigenerabile; rigenerarlo invalida l’URL precedente."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr ""
+msgstr "Videoriunioni"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
-msgstr ""
+msgstr "Zoom si connette tramite OAuth; ogni prenotazione confermata può creare una riunione Zoom distinta con il relativo URL di partecipazione. È supportato anche un URL di riunione statico."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
-msgstr ""
+msgstr "Spazio di archiviazione"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr ""
+msgstr "Spazio per la posta"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
-msgstr ""
+msgstr "Il piano Early Bird include 30 GB per casella di posta; internamente si tratta di una quota Stalwart di 30 GiB, con l’utilizzo rilevato dal server di posta."
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
-msgstr ""
+msgstr "Spazio per Send"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
-msgstr ""
+msgstr "Il piano Early Bird include 60 GB di spazio di archiviazione per Send (60.000.000.000 byte), con un massimo di 20 GB per file."
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
-msgstr ""
+msgstr "Servizi inclusi"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
-msgstr ""
+msgstr "Appointment è incluso nell’abbonamento e offre la condivisione della disponibilità e la prenotazione in autonomia, riducendo gli scambi di email necessari per coordinare gli appuntamenti."
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
 msgstr ""
+"Send è incluso per la condivisione di file con crittografia end-to-end. Prima del caricamento, ogni file viene crittato con una chiave AES-GCM univoca a 256 bit; tale chiave viene a sua volta "
+"cifrata con una chiave AES-KW a 256 bit specifica per ogni cartella e nessuna delle due viene memorizzata in chiaro sul server."
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
-msgstr ""
+msgstr "Privacy e sicurezza"
 
 #: sites/tb.pro/technical/index.html:105
 msgid "Data hosting"
-msgstr ""
+msgstr "Hosting dei dati"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
-msgstr ""
+msgstr "Tutti i tuoi dati Thundermail, inclusi messaggi, calendari, contatti, prenotazioni di Appointment e file di Send, sono archiviati su un’infrastruttura situata in Germania (eu-central-1)."
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
-msgstr ""
+msgstr "Password per app"
 
 #: sites/tb.pro/technical/index.html:108
 msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
+"Gestite dalla dashboard dell’account. I client compatibili con OAuth2 utilizzano l’accesso con Thunderbird Accounts. I client meno recenti condividono un’unica password per app sostituibile, "
+"memorizzata solo come hash Argon2; sostituirla invalida tutti i client che la utilizzano e non è possibile recuperarla in chiaro."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
-msgstr ""
+msgstr "Autenticazione a due fattori"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
-msgstr ""
+msgstr "Proteggi il tuo account con codici TOTP generati da un’app di autenticazione (RFC 6238) e codici di recupero monouso. Il recupero tramite SMS o email non è supportato."
 
 #: sites/tb.pro/technical/index.html:115
 msgid "Access & setup"
-msgstr ""
+msgstr "Accesso e configurazione"
 
 #: sites/tb.pro/technical/index.html:117
 msgid "Thunderbird desktop"
-msgstr ""
+msgstr "Thunderbird desktop"
 
 #: sites/tb.pro/technical/index.html:118
 msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
 msgstr ""
+"A partire da Thunderbird 153 ESR, il Centro account consente la configurazione OAuth2 con un clic. L’integrazione viene distribuita come estensione di sistema inclusa, quindi non è necessario "
+"installare un componente aggiuntivo separato; la posta continua a utilizzare IMAP e SMTP su TLS."
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
-msgstr ""
+msgstr "App per dispositivi mobili"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr ""
+msgstr "Thunderbird per Android si connette tramite IMAP e SMTP con TLS e OAuth2. Il supporto per JMAP su Android non è ancora disponibile."
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr ""
+msgstr "Accedi alla webmail dalla dashboard dell’account utilizzando Thunderbird Accounts/OIDC; non è richiesta alcuna configurazione del client né una password per app."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
-msgstr ""
+msgstr "Client di terze parti"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
 msgstr ""
+"Utilizza IMAP sulla porta 993 e SMTP sulla porta 465 su TLS, oppure JMAP Mail/Submission su HTTPS sulla porta 443. È preferibile utilizzare OAuth2; le password per app consentono di usare i client "
+"meno recenti. POP non è disponibile."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr ""
+msgstr "Configurazione iniziale"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
 "The dashboard QR code imports TLS, OAuth2, server, username, and identity settings into Thunderbird for Android; it embeds no password or token. Thunderbird 153+ uses Account Hub for one-click "
 "desktop setup; custom-domain DNS remains guided and manual."
 msgstr ""
+"Il codice QR nella dashboard importa in Thunderbird per Android le impostazioni relative a TLS, OAuth2, server, nome utente e identità; non contiene password né token. Thunderbird 153 e versioni "
+"successive utilizzano il Centro account per la configurazione con un clic su desktop; per i domini personalizzati, la configurazione DNS resta guidata e manuale."
 
 #: sites/tb.pro/waitlist/index.html:8 sites/tb.pro/waitlist/index.html:63 sites/tb.pro/waitlist/index.html:69
 msgid "Join the Waitlist"
-msgstr ""
+msgstr "Iscriviti alla lista d’attesa"
 
 #: sites/tb.pro/waitlist/index.html:9
 msgid "Join the waitlist to get early access to Thundermail Early Bird."
-msgstr ""
+msgstr "Iscriviti alla lista d’attesa per ottenere l’accesso anticipato a Thundermail Early Bird."
 
 #: sites/tb.pro/waitlist/index.html:73
 msgid "Thundermail is currently available by invitation only. Join the waitlist to follow our progress and get early access as availability expands."
-msgstr ""
+msgstr "Thundermail è attualmente disponibile solo su invito. Iscriviti alla lista d’attesa per seguire i nostri progressi e ottenere l’accesso anticipato man mano che la disponibilità si amplia."
 
 #: sites/tb.pro/waitlist/index.html:96
 msgid "This email will be used for account verification when setup is available."
-msgstr ""
+msgstr "Questo indirizzo email verrà utilizzato per la verifica dell’account quando sarà possibile completare la configurazione."
 
 #: sites/tb.pro/waitlist/index.html:99
 msgid "Verification email cannot use @thundermail.com or @tb.pro."
-msgstr ""
+msgstr "L’indirizzo email di verifica non può essere un indirizzo @thundermail.com o @tb.pro."
 
 #: sites/tb.pro/waitlist/index.html:104
 msgid "First name"
-msgstr ""
+msgstr "Nome"
 
 #: sites/tb.pro/waitlist/index.html:110
 msgid "Last name"
-msgstr ""
+msgstr "Cognome"
 
 #: sites/tb.pro/waitlist/index.html:117
 msgid "Submit"
