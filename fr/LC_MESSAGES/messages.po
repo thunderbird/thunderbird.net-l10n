@@ -6042,7 +6042,8 @@ msgstr "Période de prise de rendez-vous"
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
 msgstr ""
-"Vous pouvez choisir parmi « Immédiat », « 12 heures », un « avis minimum » de 1 à 5 jours et un horizon de réservation de 1 à 4 semaines. Les limites utilisent le temps écoulé, non en jours ouvrés."
+"Choisissez un préavis minimal immédiat, de 12 heures ou de 1 à 5 jours, ainsi qu’une période de prise de rendez-vous de 1 à 4 semaines. Ces limites sont calculées en temps réel écoulé, et non en "
+"jours ouvrés."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
@@ -6050,7 +6051,7 @@ msgstr "Durée de la réunion"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr "Chaque programme utilise une durée fixe : 15, 30, 45, 60, 75 ou 90 minutes. Les slots sont générés dos à dos après un filtrage des conflits."
+msgstr "Chaque planning utilise une durée fixe : 15, 30, 45, 60, 75 ou 90 minutes. Les créneaux sont générés à la suite après élimination des conflits."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
@@ -6059,26 +6060,26 @@ msgstr "Vue unifiée"
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
-"La vue hebdomadaire recouvre les évènements de l’agenda connecté, les demandes de réservation en attente et les créneaux disponibles. Gérez vos réservations sans modifier accidentellement des "
-"éléments de votre agenda."
+"La vue hebdomadaire superpose les évènements des agendas connectés, les demandes de rendez-vous en attente et les créneaux libres calculés. Gérez vos rendez-vous planifiés sans risquer de modifier "
+"par inadvertance les éléments de votre agenda."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr "Gestion des réservations"
+msgstr "Gestion des rendez-vous"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
-"Les propriétaires peuvent approuver ou refuser des demandes, activer la confirmation automatique et annuler des réservations. La replanification et les modifications ne sont pas encore prises en "
-"charge."
+msgstr "Les propriétaires peuvent approuver ou refuser des demandes, activer la confirmation automatique et annuler des rendez-vous. Le report et la modification ne sont pas encore prises en charge."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr "Lien de réservation"
+msgstr "Lien pour prendre rendez-vous"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr "Les pages publiques de réservation ne nécessitent pas de compte visiteur et utilisent un identifiant apt.mt personnalisable et tournant ; sa rotation invalide l’URL précédente."
+msgstr ""
+"Les pages de prise de rendez-vous publiques sont accessibles sans compte visiteur et utilisent un identifiant apt.mt personnalisable et renouvelable ; son renouvellement invalide l’adresse web "
+"précédente."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
@@ -6086,7 +6087,7 @@ msgstr "Visioconférences"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
-msgstr "Zoom se connecte via OAuth. chaque réservation confirmée peut créer une réunion Zoom distincte et une URL de participation. Les URL de réunion statiques sont également prises en charge."
+msgstr "Zoom se connecte via OAuth. chaque rendez-vous confirmé peut créer une réunion Zoom distincte et une URL de participation. Les URL de réunion statiques sont également prises en charge."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
@@ -6094,15 +6095,15 @@ msgstr "Stockage"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr "Stockage du courrier"
+msgstr "Stockage des e-mails"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
-msgstr "Le forfait Early Bird comprend 30 Go par boîte de réception ; en interne, il s’agit d’un quota de 30 GiO, dont l’utilisation est rapportée par le serveur de courrier."
+msgstr "Le forfait Early Bird inclut 30 Go par boîte de réception ; en interne, cela correspond à un quota Stalwart de 30 Gio, dont l’utilisation est indiquée par le serveur de messagerie."
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
-msgstr "Stockage d’envoi"
+msgstr "Stockage Send"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
