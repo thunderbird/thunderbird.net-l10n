@@ -360,11 +360,11 @@ msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise"
-msgstr "Thunderbird för företag"
+msgstr "Thunderbird Enterprise"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
-msgstr ""
+msgstr "Arbetet med Thunderbird Enterprise slutfördes, bland annat genom att tilläggens konto-API utökades för att uppfylla företagskraven."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "First Time User Experience: Account Hub"
@@ -757,10 +757,12 @@ msgstr "Databas - Fas 2"
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
 msgstr ""
+"Bryt ut detta från arbetet med protokollet och ramverket för att möjliggöra mer avancerade databasåtgärder. Den första versionen av appen kan lanseras med en minnesbaserad cache och minimal "
+"databasfunktionalitet."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
-msgstr ""
+msgstr "Stöd för e-postkryptering"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid ""
@@ -768,6 +770,9 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"Grundläggande stöd för krypterade meddelanden (OpenPGP och S/MIME med befintliga bibliotek). Detta ingick tidigare i initiativet Full Email Writing and Reading Experience och planeras nu till 2027. "
+"Vi prioriterar först appens grundläggande funktioner: kryptering förutsätter en app som tillförlitligt kan läsa in e-postmeddelanden för läsning och skrivning, och eftersom alla leverantörer "
+"tillämpar e-poststandarderna (IMAP/SMTP/MIME) på lite olika sätt ser vi till att samtliga fall hanteras tillförlitligt innan vi bygger vidare på denna grund."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -815,7 +820,7 @@ msgstr "JMAP-support - Utforskning"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "Den inledande utvärderingen av JMAP-protokollet är klar. Den fullständiga grundstrukturen kommer att byggas i samband med den kompletta implementeringen."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -831,7 +836,7 @@ msgstr "Skicka in dina idéer för Thundermail"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:11
 msgid "Thundermail: Webmail"
-msgstr "Thundermail: Webbmail"
+msgstr "Thundermail: Webbmejl"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:11
 msgid ""
@@ -839,24 +844,29 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
+"Vad vore en e-posttjänst utan webbmejl? Vi kommer att vidareutveckla konceptversionen för att göra den mer användbar och aktivera den som en experimentell funktion för användare som gärna testar "
+"nyheter i ett tidigt skede. Till en början begränsas omfattningen till grundläggande visning av mappar och meddelanden. En alfaversion har lanserats för användarna, och vi fortsätter att arbeta mot "
+"de första milstolparna, bland annat genom att integrera webbmejl i huvudproduktens sidhuvud. Arbetet med webbmejl fortsätter under 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "Avslut av konto"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
+"Arbetet med processen för att avsluta konton har inletts. Det är ett komplext projekt med många delar, så vi delar upp det och prioriterar de delar som ger störst effekt. Arbetet fortsätter under "
+"fjärde kvartalet och in i början av 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
-msgstr ""
+msgstr "Förbättrad tillgänglighet"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "Ett fortlöpande arbete som omfattar alla våra produkter. Just nu genomför vi en UX-granskning och en användbarhetsstudie av Thundermails webbmejl."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
