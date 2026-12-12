@@ -58,6 +58,11 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"Thunderbird Technologies Corporation.\n"
+"      En stolt del av Mozilla-familjen.\n"
+"      Delar av detta innehåll är ©1998–%(current_year)s av enskilda\n"
+"      bidragsgivare. Innehållet är tillgängligt under\n"
+"      en <a href=\"%(url)s\" class=\"inline-link\">Creative Commons-licens</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -74,6 +79,11 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>En stolt del av Mozilla-familjen.</em>\n"
+"        Delar av detta innehåll är ©1998–%(current_year)s av enskilda\n"
+"        bidragsgivare. Innehållet är tillgängligt under\n"
+"        en <a href=\"%(url)s\" class=\"inline-link\">Creative Commons-licens</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -107,7 +117,7 @@ msgstr "Aktiv"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:11
 msgid "Rearchitecture and Core Maintenance"
-msgstr "Rearkitektur och kärnunderhåll"
+msgstr "Omstrukturering av arkitekturen och underhåll av kärnan"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:11
 msgid "Modernize the source code that we inherited from K9, tackle the most glaring maintenance and stability issues, and restructure the core architecture for faster and easier development."
@@ -122,14 +132,16 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
+"Detta har brutits ut ur programmet för omarbetning av arkitekturen för att den här specifika insatsen ska kunna prioriteras, eftersom detta ligger bakom många av de låga betygen och vi lyssnar på "
+"vad vår gemenskap efterfrågar. Vi har dokumenterat de aktuella problemen och börjat införa inledande lösningar. Arbetet är nära kopplat till omarbetningen av arkitekturen."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
-msgstr ""
+msgstr "Utforska kalendern"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr ""
+msgstr "Tillsammans med designteamet har vi börjat undersöka stöd för kalendrar utifrån ett plattformsoberoende perspektiv som även kommer iOS till godo."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -145,6 +157,8 @@ msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
 "improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
+"Användarna tillbringar större delen av tiden i meddelandelistan, där de väntar på att meddelanden ska läsas in, bläddrar för att hitta dem och snabbt hanterar dem med svepgester. Arbetet syftar till"
+" att förbättra denna centrala vy och åtgärda alla större problem. Planeras nu till 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
@@ -152,7 +166,7 @@ msgstr "Utforskning av JMAP-stöd"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
-msgstr ""
+msgstr "Vi utforskar JMAP-integrering, undersöker vad det innebär att lägga till ett nytt protokoll i Android och framtidssäkrar lösningen mot proprietära protokoll. Planeras nu till 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
@@ -163,6 +177,8 @@ msgid ""
 "Modernize the message view to address the most glaring issues like attachment handling, message loading, zoom, remove images, and so on. Making the experience comparable to the competition. Now "
 "planned for 2027, as the rearchitecture and core maintenance work will help speed this up."
 msgstr ""
+"Modernisera meddelandevyn för att åtgärda de mest uppenbara problemen, exempelvis hantering av bilagor, inläsning av meddelanden, zoomning och borttagning av bilder. Målet är en upplevelse i nivå "
+"med konkurrenternas. Arbetet är nu planerat till 2027, eftersom den nya arkitekturen och underhållet av kärnfunktionerna kommer att bidra till att påskynda utvecklingen."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:21 sites/roadmaps.thunderbird.net/desktop/index.html:24 sites/roadmaps.thunderbird.net/ios/index.html:20
 #: sites/roadmaps.thunderbird.net/services/index.html:19
@@ -245,6 +261,8 @@ msgid ""
 "Finalize the work on the Exchange protocol in order to support all versions of Exchange and Microsoft 365, including calendar and address book support. Graph API support for email is finished, and "
 "calendar discovery and event sync have been implemented."
 msgstr ""
+"Slutför arbetet med Exchange-protokollet för att stödja samtliga versioner av Exchange och Microsoft 365, inklusive kalendrar och adressböcker. Stödet för e-post via Graph API är färdigställt, och "
+"kalenderidentifiering samt synkronisering av händelser har implementerats."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:12
 msgid "Global Database"
@@ -271,14 +289,16 @@ msgid ""
 "Improve the support and discovery of OpenPGP and S/MIME, improve email tracking protection, and harden phishing email prevention. These will continue all year as we respond to high priority "
 "vulnerabilities, upstream changes, AI-powered sec reports and regressions. Post-quantum encryption has also come a long way, see the"
 msgstr ""
+"Förbättra stödet för och identifieringen av OpenPGP och S/MIME, stärka spårningsskyddet för e-post och förebygga nätfiske via e-post mer effektivt. Arbetet fortsätter under hela året i takt med att "
+"vi hanterar högprioriterade sårbarheter, ändringar i uppströmsprojekt, AI-baserade säkerhetsrapporter och regressioner. Även postkvantkryptering har gjort stora framsteg, se"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid "PQC testing page"
-msgstr ""
+msgstr "PQC-testsida"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid ". (Ongoing maintenance)"
-msgstr ""
+msgstr ". (Kontinuerligt underhåll)"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:15
 msgid "Settings Interface Improvements"
@@ -289,6 +309,8 @@ msgid ""
 "Clean up and reorganize the settings into more discoverable sections and improve its search. User survey will heavily influence the end result. We are aiming to have all the strings, content "
 "navigation, and a first round of UI refresh completed by the end of 2026."
 msgstr ""
+"Rensa upp och strukturera om inställningarna i avsnitt som är lättare att hitta samt förbättra sökfunktionen. Resultatet av användarundersökningen kommer att ha stor inverkan på slutresultatet. "
+"Målet är att alla texter, innehållsnavigeringen och en första uppdatering av användargränssnittet ska vara klara i slutet av 2026."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Calendar Dialogs UI/UX"
@@ -297,14 +319,16 @@ msgstr "Kalenderdialoger UI/UX"
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
 msgstr ""
+"Slutför moderniseringen av kalendergränssnittet och användarupplevelsen. Vissa ändringar i protokollhanteringen kan behövas. Arbetet kommer även att omfatta en stor del av moderniseringen av "
+"skrivfönstret."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "System Add-on Integration - Remote Updates"
-msgstr ""
+msgstr "Integrering av systemtillägg – fjärruppdateringar"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
-msgstr ""
+msgstr "Bygg vidare på integreringen av systemtillägg som lanserades i version 153 genom att aktivera fjärruppdatering av systemtillägg utanför den ordinarie versionscykeln."
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Conversation View"
