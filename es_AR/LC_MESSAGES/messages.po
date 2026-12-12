@@ -1235,14 +1235,16 @@ msgid ""
 "Choose from @thundermail.com or @tb.pro addresses, or bring your own custom domain for a professional touch. Your email, your identity, your way to have full control over how you present yourself "
 "online."
 msgstr ""
+"Elegí una dirección @thundermail.com o @tb.pro, o usá tu propio dominio personalizado para darle un toque profesional. Tu correo electrónico, tu identidad y tu manera de tener control total sobre "
+"cómo te mostrás en Internet."
 
 #: sites/tb.pro/index.html:144
 msgid "Can Thundermail only be used with Thunderbird?"
-msgstr ""
+msgstr "¿Thundermail solo se puede usar con Thunderbird?"
 
 #: sites/tb.pro/index.html:148
 msgid "While we recommend using Thunderbird, you can use your new Thundermail email account on any device or mail program."
-msgstr ""
+msgstr "Si bien recomendamos usar Thunderbird, podés usar tu nueva cuenta de correo electrónico de Thundermail en cualquier dispositivo o programa de correo."
 
 #: sites/tb.pro/index.html:159
 msgid "Email Power Tools"
@@ -1368,11 +1370,11 @@ msgstr ""
 
 #: sites/tb.pro/includes/base/footer.html:15
 msgid "Need help? Visit Support"
-msgstr ""
+msgstr "¿Necesitás ayuda? Visitá Soporte"
 
 #: sites/tb.pro/includes/base/footer.html:17
 msgid "Ideas?"
-msgstr ""
+msgstr "¿Ideas?"
 
 #: sites/tb.pro/includes/base/footer.html:22 sites/www.thunderbird.net/includes/lang_switcher.html:10
 msgid "Page language"
@@ -1381,7 +1383,7 @@ msgstr "Idioma de la página"
 #: sites/tb.pro/includes/base/footer.html:24
 #, python-format
 msgid "Page language: %(language)s"
-msgstr ""
+msgstr "Idioma de la página: %(language)s"
 
 #: sites/tb.pro/includes/base/page.html:77
 msgid "Menu"
@@ -1389,31 +1391,31 @@ msgstr "Menú"
 
 #: sites/tb.pro/includes/base/page.html:89
 msgid "Sign in"
-msgstr ""
+msgstr "Iniciar sesión"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:4
 msgid "Early Bird Plan"
-msgstr ""
+msgstr "Plan de reserva anticipada"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:5
 msgid "Our initial offering, ideal for most users"
-msgstr ""
+msgstr "Nuestra oferta inicial, ideal para la mayoría de los usuarios"
 
 #. The price is in US dollars. Keep the price placeholder and superscript
 #. markup.
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 #, python-format
 msgid "<sup>$</sup>%(price)s"
-msgstr ""
+msgstr "<sup>$</sup>%(price)s"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:7
 msgid "per month,<br>paid annually"
-msgstr ""
+msgstr "por mes,<br>pagado anualmente"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:23
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Mail Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">de almacenamiento de correo</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:28
 #, python-format
@@ -1424,30 +1426,30 @@ msgstr ""
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inbox,</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inboxes,</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Bandeja de entrada,</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Bandejas de entrada,</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:34
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Address</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Addresses</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Dirección de correo electrónico</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Direcciones de correo electrónico</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:39
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Dominio personalizado</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Dominios personalizados</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
-msgstr ""
+msgstr "Thunderbird Send"
 
 #: sites/tb.pro/send/index.html:13 sites/tb.pro/send/index.html:20
 msgid "Thunderbird Send makes sending large files safe and easy, with end-to-end encryption that keeps them secure in any recipient’s inbox."
-msgstr ""
+msgstr "Thunderbird Send hace que el envío de archivos grandes sea seguro y fácil, con cifrado de extremo a extremo que los mantiene seguros en la bandeja de entrada de cualquier destinatario."
 
 #: sites/tb.pro/send/index.html:18
 msgid "Secure Files. Send Securely."
@@ -1455,37 +1457,43 @@ msgstr ""
 
 #: sites/tb.pro/send/index.html:32
 msgid "Meet Send"
-msgstr ""
+msgstr "Conocé Send"
 
 #: sites/tb.pro/send/index.html:34
 msgid ""
 "Share large files with end-to-end encryption and fewer limits. Send provides a natural file attachment experience in Thunderbird Desktop and is compatible with any recipient’s inbox. Know your "
 "attachments will arrive safe and secure."
 msgstr ""
+"Compartí archivos grandes con cifrado de extremo a extremo y menos límites. Send proporciona una experiencia natural de adjuntar archivos en Thunderbird para escritorio y es compatible con la "
+"bandeja de entrada de cualquier destinatario. Quedate tranquilo que tus adjuntos llegarán seguros y protegidos."
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "Cifrado de extremo a extremo"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
 msgstr ""
+"Tus archivos están protegidos desde el momento en que salen de tu dispositivo hasta que llegan a su destino. Con cifrado tanto en tránsito como en almacenamiento, además de protección con contraseña"
+" opcional, los documentos sensibles se mantienen privados, por lo que ni siquiera nosotros podemos ver lo que se está compartiendo."
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
-msgstr ""
+msgstr "Soporte de archivos masivos"
 
 #: sites/tb.pro/send/index.html:47
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
 msgstr ""
+"Compartí archivos de hasta 20 GB sin preocuparte por las restricciones de los adjuntos. Ya sean fotos de alta resolución, archivos de diseño o archivos de proyectos, Send maneja lo que el correo "
+"electrónico tradicional no puede, manteniendo la experiencia familiar de adjuntos en Thunderbird para escritorio."
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
-msgstr ""
+msgstr "Aplicación de escritorio integrada"
 
 #: sites/tb.pro/send/index.html:54
 msgid ""
@@ -1495,15 +1503,15 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
-msgstr ""
+msgstr "Especificaciones técnicas"
 
 #: sites/tb.pro/technical/index.html:8
 msgid "Technical specifications for the Thundermail subscription."
-msgstr ""
+msgstr "Especificaciones técnicas para la suscripción a Thundermail."
 
 #: sites/tb.pro/technical/index.html:17
 msgid "Subscription Technical Specs"
-msgstr ""
+msgstr "Especificaciones técnicas de la suscripción"
 
 #: sites/tb.pro/technical/index.html:20
 #, python-format
@@ -1514,7 +1522,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
-msgstr ""
+msgstr "Características de Thundermail"
 
 #: sites/tb.pro/technical/index.html:29
 msgid "Protocols"
