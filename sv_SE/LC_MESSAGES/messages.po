@@ -1453,72 +1453,80 @@ msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Anpassad domän</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Anpassade domäner</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
-msgstr ""
+msgstr "Thunderbird Send"
 
 #: sites/tb.pro/send/index.html:13 sites/tb.pro/send/index.html:20
 msgid "Thunderbird Send makes sending large files safe and easy, with end-to-end encryption that keeps them secure in any recipient’s inbox."
-msgstr ""
+msgstr "Med Thunderbird Send kan du skicka stora filer säkert och enkelt, med end-to-end kryptering som skyddar dem i varje mottagares inkorg."
 
 #: sites/tb.pro/send/index.html:18
 msgid "Secure Files. Send Securely."
-msgstr ""
+msgstr "Säkra Filer. Skicka säkert."
 
 #: sites/tb.pro/send/index.html:32
 msgid "Meet Send"
-msgstr ""
+msgstr "Upptäck Send"
 
 #: sites/tb.pro/send/index.html:34
 msgid ""
 "Share large files with end-to-end encryption and fewer limits. Send provides a natural file attachment experience in Thunderbird Desktop and is compatible with any recipient’s inbox. Know your "
 "attachments will arrive safe and secure."
 msgstr ""
+"Dela stora filer med end-to-end kryptering och färre begränsningar. Send gör det smidigt att bifoga filer i Thunderbird för datorer och fungerar med alla mottagares inkorgar. Du kan vara trygg i "
+"vetskapen om att dina bilagor kommer fram säkert."
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "End-to-end krypterad"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
 msgstr ""
+"Dina filer skyddas från det ögonblick de lämnar din enhet tills de når mottagaren. Tack vare kryptering både under överföring och vid lagring, samt valfritt lösenordsskydd, förblir känsliga dokument"
+" privata, så inte ens vi kan se vad du delar."
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
-msgstr ""
+msgstr "Stöd för mycket stora filer"
 
 #: sites/tb.pro/send/index.html:47
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
 msgstr ""
+"Dela filer på upp till 20 GB utan att behöva tänka på begränsningar för bilagor. Oavsett om det gäller högupplösta foton, designfiler eller projektarkiv klarar Send det som vanlig e-post inte gör, "
+"samtidigt som du får samma välbekanta bilagehantering i Thunderbird för datorer."
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
-msgstr ""
+msgstr "Integrerad app för datorer"
 
 #: sites/tb.pro/send/index.html:54
 msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
 msgstr ""
+"Skicka stora filer direkt från Thunderbird för datorer, precis som vanliga bilagor. Mottagare som använder Thunderbird ser filerna som vanliga e-postbilagor, medan andra får säker åtkomst till dem "
+"via en länk."
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
-msgstr ""
+msgstr "Teknisk specifikation"
 
 #: sites/tb.pro/technical/index.html:8
 msgid "Technical specifications for the Thundermail subscription."
-msgstr ""
+msgstr "Tekniska specifikationer för Thundermail-prenumerationen."
 
 #: sites/tb.pro/technical/index.html:17
 msgid "Subscription Technical Specs"
-msgstr ""
+msgstr "Tekniska specifikationer för prenumerationen"
 
 #: sites/tb.pro/technical/index.html:20
 #, python-format
@@ -1526,65 +1534,76 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
+"Här får du en tydlig överblick över hur Thundermail fungerar: hur tjänsten ansluter, vad som ingår, var dina data lagras och hur de skyddas. Om du inte hittar svaret på din fråga nedan hjälper vårt "
+"<a href=\"%(url)s\">supportteam</a> dig gärna."
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
-msgstr ""
+msgstr "Thundermails funktioner"
 
 #: sites/tb.pro/technical/index.html:29
 msgid "Protocols"
-msgstr ""
+msgstr "Protokoll"
 
 #: sites/tb.pro/technical/index.html:30
 msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
+"Stöder IMAP4rev1/rev2 över TLS, autentiserad SMTP-inlämning och JMAP för e-post (RFC 8621) över HTTPS. JMAP samlar flera åtgärder i samma begäran och stöder pushuppdateringar, vilket minskar antalet"
+" tur-och-retur-anrop vid anslutningar med hög latens."
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
-msgstr ""
+msgstr "Inkorgsmodell"
 
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
+"Alias och adresser på egna domäner kopplas till en och samma brevlåda i stället för till separata konton. Använd Sieve-regler på serversidan eller filter i e-postklienten för att sortera meddelanden"
+" efter mottagaradress."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
-msgstr ""
+msgstr "Identifiering av skräppost"
 
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
 msgstr ""
+"Drivs av Stalwart och klassificerar inkommande e-post på serversidan med hjälp av regler, anseendesignaler och statistisk analys. Thundermail finjusterar poängsättningen för att minska antalet "
+"falska positiva resultat."
 
 #: sites/tb.pro/technical/index.html:35 sites/tb.pro/technical/index.html:121
 msgid "Webmail"
-msgstr ""
+msgstr "Webbmejl"
 
 #: sites/tb.pro/technical/index.html:36
 msgid "Open-source (MPL 2.0) JMAP web client with a browser-local SQLite cache backed by IndexedDB. Early alpha became available in July 2026."
-msgstr ""
+msgstr "JMAP-webbklient med öppen källkod (MPL 2.0) och en webbläsarlokal SQLite-cache som använder IndexedDB. En tidig alfaversion blev tillgänglig i juli 2026."
 
 #: sites/tb.pro/technical/index.html:37
 msgid "SMTP Mail Relay"
-msgstr ""
+msgstr "SMTP-relä för e-post"
 
 #: sites/tb.pro/technical/index.html:38
 msgid ""
 "Authenticated SMTP submission is available on port 465 with implicit TLS and port 587 with STARTTLS. App passwords let clients, devices, and services send without using the main account password."
 msgstr ""
+"Autentiserad SMTP-sändning är tillgänglig på port 465 med implicit TLS och på port 587 med STARTTLS. Med applösenord kan klienter, enheter och tjänster skicka e-post utan att använda huvudkontots "
+"lösenord."
 
 #: sites/tb.pro/technical/index.html:39
 msgid "Server-side Filtering"
-msgstr ""
+msgstr "Filtrering på serversidan"
 
 #: sites/tb.pro/technical/index.html:40
 msgid "Supports ManageSieve (RFC 5804) for uploading and activating server-side Sieve scripts from a compatible client. Rules execute at delivery time, even while your mail clients are offline."
 msgstr ""
+"Stöder ManageSieve (RFC 5804) för att överföra och aktivera Sieve-skript på servern från en kompatibel klient. Reglerna körs när meddelanden levereras, även när dina e-postklienter är frånkopplade."
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
-msgstr ""
+msgstr "Obegränsat antal kalendrar"
 
 #: sites/tb.pro/technical/index.html:42
 msgid ""
