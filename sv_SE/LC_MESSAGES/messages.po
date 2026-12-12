@@ -1609,80 +1609,92 @@ msgstr "Obegränsat antal kalendrar"
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
 msgstr ""
+"Ingen begränsning av antalet kalendrar beroende på abonnemangsnivå. Synkronisera via CalDAV (RFC 4791) eller JMAP for Calendars, vars händelsemodell är JSCalendar; JMAP-kalendertillägget är för "
+"närvarande ett IETF Internet-Draft."
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
-msgstr ""
+msgstr "Obegränsat antal kontakter"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
 msgstr ""
+"Ingen begränsning av antalet kontakter på abonnemangsnivå. Synkronisera via CardDAV (RFC 6352) eller JMAP for Contacts (RFC 9610), där ContactCard-objekten använder JSContact-formatet (RFC 9553)."
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
-msgstr ""
+msgstr "Adresser och domäner"
 
 #: sites/tb.pro/technical/index.html:51
 msgid "Custom domains"
-msgstr ""
+msgstr "Anpassade domäner"
 
 #: sites/tb.pro/technical/index.html:52
 msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
+"Lägg till upp till tre domäner. Konfigurationen är guidad, men DNS hanteras fortfarande av kunden: aktivering kräver en MX-post samt tre CNAME-poster för driftad DKIM; guiden tillhandahåller även "
+"poster för SPF, DMARC, tjänsteidentifiering via SRV, MTA-STS och TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
-msgstr ""
+msgstr "Alias"
 
 #: sites/tb.pro/technical/index.html:54
 msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
+"Alias är extra leveransadresser till samma brevlåda, inte separata konton. En motsvarande @tb.pro-adress skapas automatiskt tillsammans med din primära @thundermail.com-adress; adresser med egna "
+"domäner hanteras separat."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr ""
+msgstr "Catch-all alias och + adressering"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
+"Skapa en catch-all-adress per verifierad egen domän för att ta emot e-post som skickas till adresser som inte har definierats. Catch-all är inte tillgängligt för de delade domänerna @thundermail.com"
+" eller @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
-msgstr ""
+msgstr "Anslutning till extern kalender"
 
 #: sites/tb.pro/technical/index.html:64
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
+"Anslut ett CalDAV-konto med ett klick på knappen ”Anslut med Thundermail” eller genom att ange serverns URL och inloggningsuppgifter. Appointment identifierar tjänsten, läser av upptagna tider och "
+"skriver tillbaka bekräftade bokningar till källkalendern; det är en integrering för schemaläggning, inte en fullständig synkronisering av kalendern."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
-msgstr ""
+msgstr "Regler för tillgänglighet"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
-msgstr ""
+msgstr "Återkommande veckoregler kan ha flera tidsintervall per veckodag och en vald tidszon. Det går för närvarande inte att åsidosätta enskilda datum eller ange spärrdatum."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
-msgstr ""
+msgstr "Bokningsperiod"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
 msgstr ""
+"Välj omedelbar bokning, minst 12 timmars eller 1–5 dagars framförhållning samt en bokningshorisont på 1–4 veckor. Gränserna baseras på faktisk förfluten tid, inte på beräkningar utifrån arbetsdagar."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr ""
+msgstr "Mötets längd"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "Varje schema använder en fast längd: 15, 30, 45, 60, 75 eller 90 minuter. Tidsluckorna skapas direkt efter varandra när konflikter har filtrerats bort."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
@@ -1691,50 +1703,51 @@ msgstr "Samlad vy"
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
+"I veckovyn visas händelser från anslutna kalendrar, väntande bokningsförfrågningar och beräknade lediga tider tillsammans. Hantera dina schemalagda bokningar utan att råka ändra poster i kalendern."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "Hantera bokningar"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
+msgstr "Ägare kan godkänna eller avslå förfrågningar, aktivera automatisk bekräftelse och avboka bokningar. Det går ännu inte att boka om eller ändra bokningar."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "Länk för bokning"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr ""
+msgstr "Offentliga bokningssidor kräver inget besökarkonto och använder en anpassningsbar apt.mt-slug som kan bytas ut; när den byts ut blir den tidigare URL:en ogiltig."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr ""
+msgstr "Videokonferenser"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
-msgstr ""
+msgstr "Zoom ansluts via OAuth. Varje bekräftad bokning kan skapa ett separat Zoom-möte med en unik URL för anslutning. Det går även att använda en statisk mötes-URL."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
-msgstr ""
+msgstr "Lagring"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr "E-postlagring"
+msgstr "Lagring av e-post"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
-msgstr ""
+msgstr "Tidiga bokningen omfattar 30 GB per inkorg; internt motsvarar det en Stalwart-kvot på 30 GiB, där användningen rapporteras av e-postservern."
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
-msgstr ""
+msgstr "Lagring Send"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
-msgstr ""
+msgstr "Tidig bokning omfattar 60 GB lagring i Send (60 000 000 000 byte), med en maxgräns på 20 GB per fil."
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
@@ -1742,35 +1755,39 @@ msgstr "Paketerade tjänster"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
-msgstr ""
+msgstr "Appointment ingår i prenumerationen och gör det möjligt att dela tillgänglighet och låta andra boka tider själva, vilket minskar behovet av att samordna bokningar via e-post."
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
 msgstr ""
+"Send ingår för end-to-end krypterad fildelning. Före uppladdningen krypteras varje fil med en unik 256-bitars AES-GCM-nyckel. Den nyckeln krypteras i sin tur med en unik 256-bitars AES-KW-nyckel för"
+" varje mapp, och ingen av nycklarna lagras i klartext på servern."
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
-msgstr ""
+msgstr "Integritet och säkerhet"
 
 #: sites/tb.pro/technical/index.html:105
 msgid "Data hosting"
-msgstr ""
+msgstr "Datalagring"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
-msgstr ""
+msgstr "Alla dina data i Thundermail, inklusive meddelanden, kalendrar, kontakter, bokade möten och skickade filer, lagras på infrastruktur i Tyskland (eu-central-1)."
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
-msgstr ""
+msgstr "Applösenord"
 
 #: sites/tb.pro/technical/index.html:108
 msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
+"Hanteras via kontoöversikten. Klienter med stöd för OAuth2 använder inloggning med Thunderbird-konton. Äldre klienter delar ett utbytbart applösenord som endast lagras som en Argon2-hash; om "
+"lösenordet byts ut blir det ogiltigt för alla klienter som använder det, och klartexten kan inte återskapas."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
