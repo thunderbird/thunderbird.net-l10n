@@ -78,8 +78,10 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
-"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>. <em>Orgogliosamente parte della famiglia Mozilla.</em> Parte di questi contenuti sono ©1998–%(current_year)s di"
-" singoli collaboratori. I contenuti sono disponibili secondo la <a href=\"%(url)s\" class=\"inline-link\">licenza Creative Commons</a>."
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"      <em>Orgogliosamente parte della famiglia Mozilla.</em>\n"
+"      Alcune parti di questo contenuto sono soggette a copyright ©1998–%(current_year)s dei singoli collaboratori. I contenuti sono disponibili secondo\n"
+"      la <a href=\"%(url)s\" class=\"inline-link\">licenza Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -132,9 +134,8 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
-"Attività separata dal programma di riprogettazione dell’architettura per dare priorità a questo intervento specifico, dal momento che molte delle valutazioni negative dipendono proprio da questo "
-"aspetto e vogliamo dare ascolto alle richieste della nostra comunità. Abbiamo documentato i problemi attuali e iniziato a introdurre le prime soluzioni. Questo lavoro è strettamente legato alla "
-"riprogettazione dell’architettura."
+"Attività scorporata dal programma di riprogettazione dell’architettura, al quale è strettamente legata, per dare priorità a questo intervento specifico. Molte delle valutazioni negative dipendono "
+"infatti da questo aspetto e vogliamo dare ascolto alle richieste della nostra comunità. Abbiamo documentato i problemi attuali e iniziato a implementare le prime soluzioni."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
@@ -142,7 +143,7 @@ msgstr "Valutazione del supporto per il calendario"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr "Abbiamo iniziato a valutare il supporto per il calendario insieme al team di design, con un approccio indipendente dalla piattaforma che porterà vantaggi anche alla versione per iOS."
+msgstr "Abbiamo iniziato a valutare il supporto per il calendario insieme al team di progettazione, adottando un approccio indipendente dalla piattaforma che sarà utile anche per iOS."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -299,7 +300,7 @@ msgstr ""
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid "PQC testing page"
-msgstr "pagina di test PQC"
+msgstr "pagina dedicata ai test PQC"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:14
 msgid ". (Ongoing maintenance)"
