@@ -58,8 +58,11 @@ msgid ""
 "      contributors. Content available under\n"
 "      a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
-"Thunderbird Technologies Corporation.       Je součástí rodiny Mozilla.       Části tohoto obsahu jsou ©1998–%(current_year)s jednotlivými přispěvateli. Obsah je dostupný pod <a href=\"%(url)s\" "
-"class=\"inline-link\">licencí Creative Commons</a>."
+"Thunderbird Technologies Corporation.\n"
+"      Hrdě patří do rodiny Mozilla.\n"
+"      Části tohoto obsahu jsou ©1998–%(current_year)s dílem jednotlivých\n"
+"      přispěvatelů. Obsah je dostupný pod\n"
+"      <a href=\"%(url)s\" class=\"inline-link\">licencí Creative Commons</a>."
 
 #: sites/common/includes/base/moz-footer-block.html:32 sites/common/includes/base/moz-footer.html:26 sites/www.thunderbird.net/thunderbird/102.0/whatsnew/index.html:384
 #: sites/www.thunderbird.net/thunderbird/115.0/whatsnew/index.html:460 sites/www.thunderbird.net/thunderbird/68.0/whatsnew/index.html:307
@@ -76,8 +79,11 @@ msgid ""
 "        contributors. Content available under\n"
 "        a <a href=\"%(url)s\" class=\"inline-link\">Creative Commons license</a>."
 msgstr ""
-"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.         <em>Pyšně součást rodiny Mozilla.</em> Části tohoto obsahu jsou ©1998–%(current_year)s jednotlivými "
-"přispěvateli. Obsah je dostupný pod <a href=\"%(url)s\" class=\"inline-link\">licencí Creative Commons</a>."
+"<a href=\"%(tb_url)s\" class=\"inline-link\">Thunderbird Technologies Corporation</a>.\n"
+"        <em>Jsme hrdou součástí rodiny Mozilla.</em>\n"
+"        Autorská práva k částem tohoto obsahu náleží v letech ©1998–%(current_year)s jednotlivým\n"
+"        přispěvatelům. Obsah je dostupný pod\n"
+"        <a href=\"%(url)s\" class=\"inline-link\">licencí Creative Commons</a>."
 
 #: sites/roadmaps.thunderbird.net/includes/base/footer.html:28 sites/roadmaps.thunderbird.net/index.html:3 sites/www.thunderbird.net/includes/base/footer.html:28
 msgid "Roadmaps"
@@ -126,16 +132,16 @@ msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
 msgstr ""
-"Vyřazení z programu rearchitecture, aby bylo upřednostněno toto konkrétní úsilí, protože mnoho z nízkých hodnocení je právě proto, a my nasloucháme tomu, co naše komunita chce. Zdokumentovali jsme "
-"současné problémy a začali představovat první řešení. Tato práce je úzce spjata s rearchitekturou."
+"Tuto konkrétní iniciativu jsme vyčlenili z programu změny architektury, abychom jí dali přednost, protože je příčinou mnoha nízkých hodnocení a my nasloucháme přáním naší komunity. Zdokumentovali "
+"jsme stávající problémy a začali zavádět první řešení. Tato práce úzce souvisí se změnou architektury."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
-msgstr "Průzkum kalendáře"
+msgstr "Zkoumání možností podpory kalendáře"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13
 msgid "We have begun exploring calendar support together with the design team, taking a platform-agnostic approach that will also benefit iOS."
-msgstr "Spolu s vývojovým týmem jsme začali zjišťovat podporu pro kalendáře s ohledem na platformu nezávislého přístupu, který bude užitečný i pro iOS."
+msgstr "Společně s designérským týmem jsme začali zkoumat možnosti podpory kalendáře, přičemž volíme přístup nezávislý na platformě, který bude přínosný i pro iOS."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:15 sites/roadmaps.thunderbird.net/desktop/index.html:19 sites/roadmaps.thunderbird.net/ios/index.html:14
 #: sites/roadmaps.thunderbird.net/services/index.html:15
@@ -151,8 +157,8 @@ msgid ""
 "Users spend most of their time on the message list, waiting for messages to load, scrolling to find messages, and quickly interacting with them through swipe actions. This effort is aimed at "
 "improving this primary view and addressing all major concerns. Now planned for 2027."
 msgstr ""
-"Uživatelé tráví většinu času nad seznamem zpráv, kde čekají na načtení zprávy, najdou jejich posouváním stránku a rychle s nimi pracují přejetím prstem. Toto úsilí je zaměřeno na zlepšení tohoto "
-"primárního zobrazení a na řešení všech hlavních problémů. Nyní je plánováno na rok 2027."
+"Uživatelé tráví většinu času v seznamu zpráv, kde čekají na jejich načtení, posouváním vyhledávají konkrétní zprávy a rychle s nimi pracují pomocí gest přejetí. Cílem je vylepšit toto hlavní "
+"zobrazení a vyřešit všechny zásadní nedostatky. Realizace je nyní plánována na rok 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "JMAP Support Exploration"
@@ -160,7 +166,7 @@ msgstr "Zkoumání podpory JMAP"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:18
 msgid "Exploring JMAP integration, learning what it means to add a new protocol on Android, and ensuring future proofing against proprietary protocols. Now planned for 2027."
-msgstr "Zkoumání integrace JMAP, zjištění, co to znamená přidání nového protokolu na Android, a zajištění budoucí ochrany proti proprietárním protokolům. Nyní je plánováno na rok 2027."
+msgstr "Prověřujeme integraci JMAP, zjišťujeme, co obnáší přidání nového protokolu do Androidu, a připravujeme se na budoucí proprietární protokoly. Nyní je realizace plánována na rok 2027."
 
 #: sites/roadmaps.thunderbird.net/android/index.html:19
 msgid "Message View Improvements - Phase 2"
