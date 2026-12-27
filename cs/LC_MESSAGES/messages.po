@@ -1535,7 +1535,7 @@ msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
 msgstr ""
-"Zde je jednoduchý pohled na to, co se skrývá pod kapotou Thundermailu: jak se připojuje, co obsahuje, kde jsou vaše data a jak jsou chráněna. Pokud nic nenalezne odpověď na váš dotaz, náš <a "
+"Zde najdete srozumitelný přehled fungování Thundermailu: jak se připojuje, co zahrnuje, kde jsou uložena vaše data a jak jsou chráněna. Pokud níže nenajdete odpověď na svou otázku, náš <a "
 "href=\"%(url)s\">tým podpory</a> vám rád pomůže."
 
 #: sites/tb.pro/technical/index.html:27
@@ -1551,18 +1551,18 @@ msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
-"Podporuje IMAP4rev1/rev2 přes TLS, ověřené odesílání přes SMTP a JMAP pro poštu (RFC 8621) přes HTTPS. JMAP dávkuje operace a podporuje aktualizace push, čímž omezuje nutnost opakovaného zadávání "
-"chyb u spojení s velkou latencí."
+"Podporuje IMAP4rev1/rev2 přes TLS, autentizované odesílání prostřednictvím SMTP a JMAP pro poštu (RFC 8621) přes HTTPS. JMAP sdružuje operace do dávek a podporuje nabízené aktualizace, čímž snižuje "
+"počet výměn dat u připojení s vysokou latencí."
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
-msgstr "Model s doručenou poštou"
+msgstr "Model složky doručené pošty"
 
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
-"Aliasy a vlastní doménové adresy jsou mapovány do jedné poštovní schránky, nikoli do samostatných účtů. Pomocí pravidel Sieve na straně serveru nebo klientských filtrů seřaďte zprávy podle adresy "
-"příjemce."
+"Aliasy a adresy na vlastní doméně směřují do jedné poštovní schránky, nikoli do samostatných účtů. Zprávy můžete třídit podle adresy příjemce pomocí serverových pravidel Sieve nebo filtrů v "
+"poštovním klientovi."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
@@ -1571,7 +1571,8 @@ msgstr "Rozpoznání nevyžádané pošty"
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
 msgstr ""
-"Běží na Stalwart; klasifikuje příchozí poštu na straně serveru pomocí pravidel, signálů reputace a statistické analýzy. Thundermail upravuje hodnocení tak, aby omezilo počet falešných poplachů."
+"Využívá technologii Stalwart; příchozí poštu klasifikuje na straně serveru podle pravidel, reputačních signálů a statistické analýzy. Thundermail optimalizuje bodové hodnocení, aby snížil počet "
+"falešně pozitivních výsledků."
 
 #: sites/tb.pro/technical/index.html:35 sites/tb.pro/technical/index.html:121
 msgid "Webmail"
@@ -1579,7 +1580,7 @@ msgstr "Webová pošta"
 
 #: sites/tb.pro/technical/index.html:36
 msgid "Open-source (MPL 2.0) JMAP web client with a browser-local SQLite cache backed by IndexedDB. Early alpha became available in July 2026."
-msgstr "Open-source (MPL 2.0) webový klient JMAP s mezipaměťí SQLite podporovanou IndexedDB. První alfa verze byla dostupná od července 2026."
+msgstr "Webový klient JMAP s otevřeným zdrojovým kódem (MPL 2.0) a lokální mezipamětí SQLite v prohlížeči využívající IndexedDB. Raná alfa verze byla zpřístupněna v červenci 2026."
 
 #: sites/tb.pro/technical/index.html:37
 msgid "SMTP Mail Relay"
@@ -1588,7 +1589,9 @@ msgstr "SMTP Mail Relay"
 #: sites/tb.pro/technical/index.html:38
 msgid ""
 "Authenticated SMTP submission is available on port 465 with implicit TLS and port 587 with STARTTLS. App passwords let clients, devices, and services send without using the main account password."
-msgstr "Autentizované odesílání SMTP serveru je dostupné na portu 465 s implicitním TLS a portu 587 s STARTTLS. Hesla aplikací umožňují klientům, zařízením a službám odesílat bez hlavního hesla účtu."
+msgstr ""
+"Ověřené odesílání přes SMTP je dostupné na portu 465 s implicitním TLS a na portu 587 se STARTTLS. Hesla aplikací umožňují klientům, zařízením a službám odesílat zprávy bez použití hlavního hesla k "
+"účtu."
 
 #: sites/tb.pro/technical/index.html:39
 msgid "Server-side Filtering"
@@ -1596,7 +1599,8 @@ msgstr "Filtrování na straně serveru"
 
 #: sites/tb.pro/technical/index.html:40
 msgid "Supports ManageSieve (RFC 5804) for uploading and activating server-side Sieve scripts from a compatible client. Rules execute at delivery time, even while your mail clients are offline."
-msgstr "Podporuje ManageSieve (RFC 5804) pro nahrávání a spouštění skriptů Sieve na straně serveru z kompatibilního klienta. Pravidla jsou platná při doručování, i když jsou poštovní klienti offline."
+msgstr ""
+"Podporuje ManageSieve (RFC 5804), který umožňuje z kompatibilního klienta nahrávat a aktivovat serverové skripty Sieve. Pravidla se spouštějí při doručení, i když jsou vaši poštovní klienti offline."
 
 #: sites/tb.pro/technical/index.html:41
 msgid "Unlimited calendars"
@@ -1606,8 +1610,8 @@ msgstr "Neomezený počet kalendářů"
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
 msgstr ""
-"Na úrovni plánu není žádný limit pro počet kalendářů. Synchronizace pomocí CalDAV (RFC 4791) nebo JMAP pro kalendáře, jejichž model události je JSCalendar; rozšíření kalendáře JMAP je aktuálně IETF "
-"Internet-Draft."
+"Počet kalendářů není v rámci tarifu omezen. Synchronizace probíhá přes CalDAV (RFC 4791) nebo JMAP for Calendars, jehož model událostí vychází z JSCalendar; kalendářové rozšíření JMAP je v "
+"současnosti návrhem internetového standardu IETF."
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
@@ -1615,7 +1619,8 @@ msgstr "Neomezený počet kontaktů"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
-msgstr "Počet kontaktů není na úrovni plánu omezen. Synchronizujte pomocí CardDAV (RFC 6352) nebo JMAP pro kontakty (RFC 9610), jejichž objekty ContactCard používají formát JSContact (RFC 9553)."
+msgstr ""
+"Počet kontaktů není v rámci tarifu omezen. Synchronizaci lze provádět přes CardDAV (RFC 6352) nebo JMAP for Contacts (RFC 9610), jehož objekty ContactCard používají formát JSContact (RFC 9553)."
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
@@ -1630,8 +1635,8 @@ msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
 msgstr ""
-"Můžete použít až tři domény. Nastavení je s průvodcem, ale DNS zůstává ve správě zákazníka: k aktivaci je potřeba MX a tři hostované DKIM CNAME; průvodce také poskytne záznamy SPF, DMARC, service-"
-"discovery SRV, MTA-STS a TLS-RPT."
+"Přidejte až tři domény. Nastavením vás provede průvodce, DNS však nadále spravuje zákazník: aktivace vyžaduje záznam MX a tři hostované záznamy CNAME pro DKIM; průvodce poskytne také záznamy SPF, "
+"DMARC, SRV pro zjišťování služeb, MTA-STS a TLS-RPT."
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
@@ -1642,17 +1647,18 @@ msgid ""
 "Aliases are additional delivery addresses on the same mailbox, not separate accounts. A matching @tb.pro address is provisioned automatically with your primary @thundermail.com address; custom-"
 "domain addresses are managed separately."
 msgstr ""
-"Aliasy jsou další doručovací adresy ve stejné schránce, ne samostatné účty. Odpovídající adrese @tb.pro je automaticky přidělena vaše primární adresa @thundermail.com; adresy vlastních domén jsou "
-"spravovány samostatně."
+"Aliasy jsou další doručovací adresy pro tutéž poštovní schránku, nikoli samostatné účty. K vaší primární adrese @thundermail.com se automaticky vytvoří odpovídající adresa @tb.pro; adresy s vlastní "
+"doménou se spravují samostatně."
 
 #: sites/tb.pro/technical/index.html:55
 msgid "Catch-all aliases and + addressing"
-msgstr "Všeobecné aliasy a adresování"
+msgstr "Univerzální aliasy a adresování pomocí +"
 
 #: sites/tb.pro/technical/index.html:56
 msgid "Create one catch-all per verified custom domain to receive mail for otherwise undefined local parts. Catch-all is not available on the shared @thundermail.com or @tb.pro domains."
 msgstr ""
-"Pro každou ověřenou vlastní doménu vytvořte jeden doménový koš na příjem pošty pro jinak nedefinované místní části. Catch-all není dostupný na sdílených doménách @thundermail.com nebo @tb.pro."
+"Pro každou ověřenou vlastní doménu vytvořte jednu univerzální adresu, která bude přijímat poštu určenou jinak nedefinovaným místním částem adres. Tato funkce není dostupná pro sdílené domény "
+"@thundermail.com ani @tb.pro."
 
 #: sites/tb.pro/technical/index.html:63
 msgid "External calendar connection"
@@ -1663,8 +1669,8 @@ msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
 msgstr ""
-"Připojte účet CalDAV jedním klepnutím na tlačítko \"Připojit k Thundermailu\" nebo pomocí URL serveru a přihlašovacích údajů. Appointment provádí vyhledávání služeb, čas zaneprázdnění a zapisuje "
-"potvrzené rezervace zpět do zdrojového kalendáře; Jedná se o integraci plánování, ne o plnou replikaci kalendáře."
+"Účet CalDAV můžete připojit jediným kliknutím na tlačítko „Připojit přes Thundermail“ nebo zadáním URL serveru a přihlašovacích údajů. Appointment automaticky vyhledá službu, načte údaje o "
+"zaneprázdněnosti a zapíše potvrzené rezervace zpět do zdrojového kalendáře; jde o integraci plánování, nikoli o úplnou replikaci kalendáře."
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
@@ -1672,7 +1678,9 @@ msgstr "Pravidla dostupnosti"
 
 #: sites/tb.pro/technical/index.html:66
 msgid "Recurring weekly rules support multiple time ranges per weekday and a selected time zone. One-off date overrides and blackout dates are not currently supported."
-msgstr "Opakovaná týdenní pravidla podporují více časových rozsahů pro den v týdnu a vybranou časovou zónu. Jednorázové přepsání data a data blackoutu nejsou v současné době podporovány."
+msgstr ""
+"Opakující se týdenní pravidla umožňují nastavit pro každý den v týdnu více časových intervalů a zvolit časové pásmo. Jednorázové přepsání pro konkrétní datum ani data úplného vyloučení nejsou v "
+"současnosti podporována."
 
 #: sites/tb.pro/technical/index.html:67
 msgid "Booking window"
@@ -1680,15 +1688,15 @@ msgstr "Období na rezervaci"
 
 #: sites/tb.pro/technical/index.html:68
 msgid "Choose immediate, 12-hour, or 1-5-day minimum notice and a 1-4-week booking horizon. Bounds use elapsed clock time, not business-day calculations."
-msgstr "Vyberte si okamžité upozornění, 12 hodin nebo minimálně 1-5 dní předem a rezervační horizont 1-4 týdny. Hranice používá uplynulý čas, ne výpočet obchodních dnů."
+msgstr "Zvolte minimální předstih ihned, 12 hodin nebo 1–5 dní a možnost rezervace 1–4 týdny dopředu. Lhůty se počítají podle skutečně uplynulého času, nikoli podle pracovních dnů."
 
 #: sites/tb.pro/technical/index.html:69
 msgid "Meeting duration"
-msgstr "Délka schůzky"
+msgstr "Doba trvání schůzky"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr "Každý plán používá jednu pevnou dobu trvání: 15, 30, 45, 60, 75 nebo 90 minut. Automaty jsou generovány postupně po filtrování konfliktů."
+msgstr "Každý rozvrh používá jednu pevně stanovenou délku: 15, 30, 45, 60, 75 nebo 90 minut. Po odfiltrování kolizí se časové úseky vytvářejí bezprostředně za sebou."
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
@@ -1697,7 +1705,8 @@ msgstr "Jednotné zobrazení"
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
 msgstr ""
-"Týdenní zobrazení překrývá události připojeného kalendáře, čekající požadavky na rezervaci a vypočtená volná místa. Spravujte své naplánované rezervace bez nechtěné úpravy položek v kalendáři."
+"V týdenním zobrazení se společně zobrazují události z propojených kalendářů, nevyřízené žádosti o rezervaci a vypočítané volné termíny. Naplánované rezervace tak můžete spravovat, aniž byste omylem "
+"upravili položky v kalendáři."
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
@@ -1705,7 +1714,7 @@ msgstr "Správa rezervací"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr "Vlastníci mohou schvalovat či zamítat požadavky, povolit automatické potvrzování a rušit rezervace. Změna plánu a úpravy zatím nejsou podporovány."
+msgstr "Vlastníci mohou žádosti schvalovat nebo zamítat, zapnout automatické potvrzování a rušit rezervace. Přesouvání termínů ani jiné úpravy zatím nejsou podporovány."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
@@ -1713,15 +1722,15 @@ msgstr "Odkaz na rezervaci"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr "Stránky pro veřejné rezervace nevyžadují účet návštěvníka a používají přizpůsobitelný, otočitelný URL apt.mt; jejím otočením zneplatní předchozí URL."
+msgstr "Veřejné rezervační stránky nevyžadují, aby měl návštěvník účet, a používají přizpůsobitelný a obměnitelný identifikátor apt.mt; jeho změnou se předchozí URL zneplatní."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr "Videokonference"
+msgstr "Videohovory"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
-msgstr "Zoom se připojuje přes OAuth; každá potvrzená rezervace může vytvořit samostatnou schůzku a připojit se k ní. Podporované je také statické URL schůzky."
+msgstr "Zoom se připojuje prostřednictvím OAuth; pro každou potvrzenou rezervaci lze vytvořit samostatnou schůzku v Zoomu a jedinečné URL pro připojení. Podporováno je také statické URL schůzky."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
@@ -1733,7 +1742,7 @@ msgstr "Úložiště pošty"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
-msgstr "Předplatné Early Bird zahrnuje 30 GB pro každou doručenou poštu; interně je to 30 GiB Stalwart kvóta, přičemž využití je hlášeno poštovním serverem."
+msgstr "Tarif Early Bird nabízí 30 GB pro každou schránku; interně jde o kvótu Stalwart o velikosti 30 GiB, přičemž využití hlásí poštovní server."
 
 #: sites/tb.pro/technical/index.html:87
 msgid "Send storage"
@@ -1741,7 +1750,7 @@ msgstr "Úložiště pro Send"
 
 #: sites/tb.pro/technical/index.html:88
 msgid "The Early Bird plan includes 60 GB of Send storage (60,000,000,000 bytes), with a 20 GB maximum per file."
-msgstr "Plán Early Bird zahrnuje 60 GB úložiště pro Send (60 000 000 000 bajtů), s maximálně 20 GB na soubor."
+msgstr "Tarif Early Bird nabízí 60 GB úložiště služby Send (60 000 000 000 bajtů), přičemž jeden soubor může mít maximálně 20 GB."
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
@@ -1749,15 +1758,15 @@ msgstr "Balíčky služeb"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
-msgstr "Schůzka je zahrnuta v předplatném a umožňuje sdílení dostupnosti a samoobslužné plánování pro snížení koordinace rezervací pomocí e-mailu."
+msgstr "Appointment je součástí předplatného a umožňuje sdílet dostupnost i samostatně plánovat termíny, čímž omezuje domlouvání rezervací e-mailem."
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
 msgstr ""
-"Funkce Send je zahrnuta pro end-to-end šifrované sdílení souborů. Před nahráním je každý soubor zašifrován unikátním 256-bitovým klíčem AES-GCM; tento klíč je zabalen s 256-bitovým klíčem AES-KW pro"
-" každou složku a žádný z nich není na serveru uložen v prostém textu."
+"Součástí je funkce Send pro sdílení souborů s koncovým šifrováním. Každý soubor je před nahráním zašifrován jedinečným 256bitovým klíčem AES-GCM; tento klíč je následně obalen 256bitovým klíčem AES-"
+"KW specifickým pro danou složku, přičemž ani jeden z nich není na serveru uložen v nešifrované podobě."
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
@@ -1769,7 +1778,7 @@ msgstr "Hosting dat"
 
 #: sites/tb.pro/technical/index.html:106
 msgid "All of your Thundermail data, including messages, calendars, contacts, Appointment bookings, and Send files, is stored on infrastructure located in Germany (eu-central-1)."
-msgstr "Všechna vaše data v Thundermailu, včetně zpráv, kalendářů, kontaktů, rezervovaných událostí a souborů služby Send, jsou uložena na infrastruktuře umístěné v Německu (eu-central-1)."
+msgstr "Veškerá vaše data v Thundermailu, včetně zpráv, kalendářů, kontaktů, rezervací schůzek a souborů odeslaných přes Send, jsou uložena na infrastruktuře v Německu (eu-central-1)."
 
 #: sites/tb.pro/technical/index.html:107
 msgid "App passwords"
@@ -1780,8 +1789,8 @@ msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
-"Spravováno z nástěnky účtu. Klienti podporující protokol OAuth2 se přihlašují pomocí účtu Thunderbirdu. Zastaralí klienti sdílejí jedno vyměnitelné heslo aplikace, které je uložené pouze jako Argon2"
-" hash; Jeho nahrazení způsobí neplatnost každého klienta, který jej používá a holý text již nelze obnovit."
+"Spravuje se z ovládacího panelu účtu. Klienti s podporou OAuth2 využívají přihlášení k účtům Thunderbird. Starší klienti sdílejí jedno nahraditelné heslo aplikace, které se ukládá pouze jako hash "
+"Argon2; jeho nahrazením se zneplatní přístup všech klientů, kteří ho používají, a heslo v otevřeném textu nelze obnovit."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
@@ -1789,7 +1798,7 @@ msgstr "Dvoufaktorová autentizace"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
-msgstr "Chraňte svůj účet pomocí TOTP (RFC 6238) a jednorázových obnovovacích kódů. Obnova SMS a e-mailových zpráv není podporována."
+msgstr "Zabezpečte svůj účet pomocí TOTP (RFC 6238) v autentizační aplikaci a jednorázových kódů pro obnovení. Obnovení prostřednictvím SMS ani e-mailu není podporováno."
 
 #: sites/tb.pro/technical/index.html:115
 msgid "Access & setup"
@@ -1804,8 +1813,8 @@ msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
 msgstr ""
-"Počínaje Thunderbirdem 153 ESR poskytuje Account Hub nastavení OAuth2 jediným klepnutím. Integrace je dodávána jako přibalené systémové rozšíření, není tedy vyžadována instalace žádné samostatné "
-"doplňku; mail stále používá IMAP a SMTP přes TLS."
+"Od Thunderbirdu 153 ESR umožňuje Centrum účtů nastavit OAuth2 jediným kliknutím. Integrace je součástí systému jako přibalené rozšíření, takže není nutné instalovat samostatný doplněk; pošta nadále "
+"používá protokoly IMAP a SMTP přes TLS."
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
@@ -1813,11 +1822,11 @@ msgstr "Mobilní aplikace"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr "Thunderbird pro Android se připojuje přes IMAP a SMTP, TLS a OAuth2. Podpora JMAP na Androidu ještě není dostupná."
+msgstr "Thunderbird pro Android se připojuje prostřednictvím protokolů IMAP a SMTP se zabezpečením TLS a OAuth2. Podpora JMAP zatím není ve verzi pro Android k dispozici."
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr "Přistupujte k poště z nástěnky účtu pomocí účtu Thunderbirdu/OIDC; není vyžadována žádná konfigurace klienta ani heslo aplikace."
+msgstr "K webmailu se dostanete z přehledu účtu pomocí Thunderbird Accounts/OIDC; není nutné konfigurovat klienta ani používat heslo aplikace."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
@@ -1825,7 +1834,9 @@ msgstr "Klienti třetích stran"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
-msgstr "Použít IMAP na portu 993 plus SMTP na portu 465 přes TLS, nebo JMAP Mail/Submission přes HTTPS na portu 443. Preferováno OAuth2; hesla aplikací podporují starší klienty. POP není nabízen."
+msgstr ""
+"Použijte IMAP na portu 993 a SMTP na portu 465 přes TLS, případně JMAP Mail/Submission přes HTTPS na portu 443. Upřednostňuje se OAuth2; starší klienti mohou používat hesla aplikací. POP není k "
+"dispozici."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
@@ -1836,8 +1847,8 @@ msgid ""
 "The dashboard QR code imports TLS, OAuth2, server, username, and identity settings into Thunderbird for Android; it embeds no password or token. Thunderbird 153+ uses Account Hub for one-click "
 "desktop setup; custom-domain DNS remains guided and manual."
 msgstr ""
-"QR kód na nástěnce naimportuje TLS, OAuth2, server, uživatelské jméno a identitu do Thunderbirdu pro Android. nemá vložené žádné heslo ani token. Thunderbird 153+ používá pro nastavení plochy jedním"
-" klepnutím Centrum účtů; DNS vlastní domény zůstává řízené a manuální."
+"QR kód na řídicím panelu importuje do Thunderbirdu pro Android nastavení TLS, OAuth2, serveru, uživatelského jména a identity; neobsahuje žádné heslo ani token. Thunderbird 153 a novější používá k "
+"nastavení desktopové verze jedním kliknutím Centrum účtů; konfigurace DNS pro vlastní doménu zůstává ruční a probíhá podle průvodce."
 
 #: sites/tb.pro/waitlist/index.html:8 sites/tb.pro/waitlist/index.html:63 sites/tb.pro/waitlist/index.html:69
 msgid "Join the Waitlist"
@@ -1845,19 +1856,19 @@ msgstr "Přidat se na čekací listinu"
 
 #: sites/tb.pro/waitlist/index.html:9
 msgid "Join the waitlist to get early access to Thundermail Early Bird."
-msgstr "Přidejte se na čekací listinu a získejte přednostní přístup k Thundermail Early Bird."
+msgstr "Zapište se na čekací listinu a získejte přednostní přístup k Thundermail Early Bird."
 
 #: sites/tb.pro/waitlist/index.html:73
 msgid "Thundermail is currently available by invitation only. Join the waitlist to follow our progress and get early access as availability expands."
-msgstr "Thundermail je aktuálně dostupný pouze na pozvání. Přidejte se na čekací listinu, sledujte náš pokrok a získejte rychlý přístup s rozšiřující se dostupností."
+msgstr "Thundermail je zatím dostupný pouze na pozvání. Zapište se na čekací listinu, sledujte náš vývoj a získejte přednostní přístup, jakmile se dostupnost rozšíří."
 
 #: sites/tb.pro/waitlist/index.html:96
 msgid "This email will be used for account verification when setup is available."
-msgstr "Na tento e-mail bude použito pro ověření účtu, jakmile bude nastavení dostupné."
+msgstr "Tento e-mail bude použit k ověření účtu, jakmile bude možné účet nastavit."
 
 #: sites/tb.pro/waitlist/index.html:99
 msgid "Verification email cannot use @thundermail.com or @tb.pro."
-msgstr "Ověřovací e-mail nemůže použít @thundermail.com nebo @tb.pro."
+msgstr "Pro ověřovací e-mail nelze použít doménu @thundermail.com ani @tb.pro."
 
 #: sites/tb.pro/waitlist/index.html:104
 msgid "First name"
