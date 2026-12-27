@@ -1527,7 +1527,7 @@ msgstr "無限量聯絡人"
 
 #: sites/tb.pro/technical/index.html:44
 msgid "No plan-level limit on contact count. Synchronize via CardDAV (RFC 6352) or JMAP for Contacts (RFC 9610), whose ContactCard objects use the JSContact format (RFC 9553)."
-msgstr ""
+msgstr "方案層級不限制聯絡人數量。可透過 CardDAV（RFC 6352）或 JMAP for Contacts（RFC 9610）同步，後者的 ContactCard 物件採用 JSContact 格式（RFC 9553）。"
 
 #: sites/tb.pro/technical/index.html:49
 msgid "Addresses & domains"
@@ -1541,7 +1541,7 @@ msgstr "自訂網域"
 msgid ""
 "Bring up to three domains. Setup is guided, but DNS remains customer-managed: activation requires MX plus three hosted-DKIM CNAMEs; the wizard also supplies SPF, DMARC, service-discovery SRV, MTA-"
 "STS, and TLS-RPT records."
-msgstr ""
+msgstr "可加入三個網域。設定流程會逐步引導，但 DNS 仍由客戶自行管理：啟用時須設定 MX 及三筆託管式 DKIM CNAME 記錄；精靈也會提供 SPF、DMARC、服務探索 SRV、MTA-STS 與 TLS-RPT 記錄。"
 
 #: sites/tb.pro/technical/index.html:53
 msgid "Aliases"
@@ -1569,7 +1569,7 @@ msgstr "連結外部行事曆"
 msgid ""
 "Connect a CalDAV account via one-click \"Connect with Thundermail\" button or by server URL and credentials. Appointment performs service discovery, reads busy time, and writes confirmed bookings "
 "back to the source calendar; it is scheduling integration, not full calendar replication."
-msgstr ""
+msgstr "可透過「使用 Thundermail 連線」按鈕一鍵連結 CalDAV 帳號，或輸入伺服器網址與帳號密碼進行連線。Appointment 會自動探索服務、讀取忙碌時段，並將已確認的預約寫回來源行事曆；這是排程整合功能，並非完整複製行事曆。"
 
 #: sites/tb.pro/technical/index.html:65
 msgid "Availability rules"
@@ -1593,7 +1593,7 @@ msgstr "會議長度"
 
 #: sites/tb.pro/technical/index.html:70
 msgid "Each schedule uses one fixed duration: 15, 30, 45, 60, 75, or 90 minutes. Slots are generated back-to-back after conflict filtering."
-msgstr ""
+msgstr "每個排程皆採用單一固定時長：15、30、45、60、75 或 90 分鐘。系統會自動產生前後相接但不衝突的時段。"
 
 #: sites/tb.pro/technical/index.html:71
 msgid "Unified view"
@@ -1601,7 +1601,7 @@ msgstr "整合檢視畫面"
 
 #: sites/tb.pro/technical/index.html:72
 msgid "The week view overlays connected-calendar events, pending booking requests, and computed free slots. Manage your scheduled bookings without accidentally editing your calendar items."
-msgstr ""
+msgstr "週檢視會疊加顯示已連結行事曆中的活動、待處理的預約請求，以及計算出的可預約時段。您可以管理已排定的預約，而不會誤改行事曆中的項目。"
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
@@ -1727,13 +1727,13 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr ""
+msgstr "使用入門"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
 "The dashboard QR code imports TLS, OAuth2, server, username, and identity settings into Thunderbird for Android; it embeds no password or token. Thunderbird 153+ uses Account Hub for one-click "
 "desktop setup; custom-domain DNS remains guided and manual."
-msgstr ""
+msgstr "可透過儀表板上的 QR Code 將 TLS、OAuth2、伺服器、使用者名稱及身分設定匯入 Android 版 Thunderbird，且不含任何密碼或權杖。Thunderbird 153 以上版本可透過「帳號中心」一鍵完成桌面版設定；自訂網域的 DNS 設定仍會提供引導，但須手動完成。"
 
 #: sites/tb.pro/waitlist/index.html:8 sites/tb.pro/waitlist/index.html:63 sites/tb.pro/waitlist/index.html:69
 msgid "Join the Waitlist"
