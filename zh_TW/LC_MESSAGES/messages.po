@@ -740,6 +740,8 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
+"初步支援加密郵件（透過現有程式庫支援 OpenPGP 與 S/MIME）。這項功能原先屬於「完整的電子郵件撰寫與閱讀體驗」計畫，目前預定於 2027 "
+"年推出。我們會優先完善應用程式的核心體驗：加密功能必須建立在能可靠載入郵件以供閱讀與撰寫的應用程式之上；此外，各家服務供應商實作郵件標準（IMAP/SMTP/MIME）的方式略有不同，因此在進一步開發加密功能前，我們會先確保各種情況都能獲得可靠支援。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -785,7 +787,7 @@ msgstr "探索 JMAP 支援"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr ""
+msgstr "JMAP 通訊協定的初步研究已完成。完整架構將於全面實作時一併建置。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -808,17 +810,17 @@ msgid ""
 "What would an email service be without webmail? We will spend time making the proof of concept more usable, and enable this as an experimental feature for users willing to try new things early. The "
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
-msgstr ""
+msgstr "電子郵件服務怎麼能少了網頁郵件？我們將投入時間提升概念驗證版本的可用性，並將其作為實驗性功能，開放給願意搶先嘗鮮的使用者啟用。初期範圍僅限於基本的資料夾顯示與郵件內容檢視。Alpha 版已提供給使用者，我們也會持續推進初期里程碑，包括將網頁郵件整合至主要產品的標頭。網頁郵件的開發工作將持續至 2027 年。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr ""
+msgstr "帳號停用流程"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
-msgstr ""
+msgstr "已開始設計帳號停用流程。由於這項專案相當複雜，且涉及許多環環相扣的工作，我們將分階段處理，優先聚焦於影響最大的部分。相關工作將持續至第四季，並延續到 2027 年初。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
@@ -826,7 +828,7 @@ msgstr "改進輔助功能"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr ""
+msgstr "這是我們持續在所有產品上推動的工作。目前，我們正針對 Thundermail 網頁郵件進行使用者體驗稽核與易用性研究。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
@@ -836,7 +838,7 @@ msgstr "匯入電子郵件、聯絡人、行事曆功能"
 msgid ""
 "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
 "users’ primary inbox. Now planned for 2027."
-msgstr ""
+msgstr "這是 ideas.tb.pro 上最受歡迎的提案之一，我們已採納來自 https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature 的建議，也符合我們致力讓 Thundermail 成為使用者主要收件匣的目標。目前預計於 2027 年推出。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:21
 msgid "Improve Thundermail Add-on Integration"
@@ -846,7 +848,7 @@ msgstr "改善與 Thundermail 附加元件整合"
 msgid ""
 "The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
 "Thunderbird."
-msgstr ""
+msgstr "在 Thunderbird 桌面版中啟用 Thundermail 功能的附加元件，現在會以系統附加元件的形式隨附，降低使用門檻，也讓使用者更容易在 Thunderbird 中找到並使用這些功能。"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Active Sessions"
@@ -1087,7 +1089,7 @@ msgstr "符合您需求的電子郵件服務"
 
 #: sites/tb.pro/index.html:25
 msgid "Ad free, privacy-first email from Thunderbird that puts you in control."
-msgstr ""
+msgstr "Thunderbird 提供無廣告、隱私優先的電子郵件服務，讓一切由您掌控。"
 
 #: sites/tb.pro/appointment/index.html:23 sites/tb.pro/includes/macros/subscription-plan.html:10 sites/tb.pro/index.html:28 sites/tb.pro/send/index.html:23
 msgid "Join Waitlist"
@@ -1115,7 +1117,7 @@ msgstr "無廣告"
 
 #: sites/tb.pro/index.html:57
 msgid "You’ll never see ads in Thundermail. Stay focused on what matters, not on what advertisers want to sell you."
-msgstr ""
+msgstr "您永遠不會在 Thundermail 看到廣告。專注於真正重要的事，而不是廣告商想推銷給您的商品。"
 
 #: sites/tb.pro/index.html:61
 msgid "Your data, not ours"
@@ -1123,7 +1125,7 @@ msgstr "資料歸您所有，不屬於我們"
 
 #: sites/tb.pro/index.html:63
 msgid "Many email services rely on selling your data. Thundermail doesn’t. Your data stays yours, and we don’t share it."
-msgstr ""
+msgstr "許多電子郵件服務靠販售您的資料獲利，Thundermail 則不會。您的資料始終屬於您，我們絕不會與他人分享。"
 
 #: sites/tb.pro/index.html:67
 msgid "You are in control"
@@ -1131,7 +1133,7 @@ msgstr "一切由您掌控"
 
 #: sites/tb.pro/index.html:69
 msgid "Use it in Thunderbird or your favorite apps. Thundermail is built on open standards, so you’re never locked in."
-msgstr ""
+msgstr "可在 Thunderbird 或您喜愛的應用程式中使用。Thundermail 採用開放標準打造，讓您不受單一平台綁定。"
 
 #: sites/tb.pro/index.html:80
 msgctxt "paid subscription"
@@ -1140,7 +1142,7 @@ msgstr "訂閱"
 
 #: sites/tb.pro/appointment/index.html:101 sites/tb.pro/index.html:83 sites/tb.pro/send/index.html:101
 msgid "Get Thundermail, Appointment, and Send in one simple subscription. You’ll love the confidence, ease, and security these services add to Thunderbird. Thank you for supporting freedom."
-msgstr ""
+msgstr "只要一項簡單的訂閱，即可同時使用 Thundermail、Appointment 和 Send。這些服務能讓您更安心、便利且安全地使用 Thunderbird。感謝您支持自由。"
 
 #: sites/tb.pro/index.html:93
 msgid "For the nerds:"
@@ -1162,7 +1164,7 @@ msgstr "Thundermail 支援哪些電子郵件通訊協定？"
 msgid ""
 "Based on modern standards, Thundermail supports faster, more efficient email with JMAP support alongside traditional IMAP and SMTP protocols. Built on Stalwart’s modern, modular mail server "
 "architecture, Thundermail delivers performance and reliability without the bloat."
-msgstr ""
+msgstr "Thundermail 採用現代話標準，除支援傳統的 IMAP 與 SMTP 通訊協定外，也支援 JMAP，讓電子郵件收發更快速、更有效率。Thundermail 以 Stalwart 現代化的模組化郵件伺服器架構為基礎，在不臃腫的前提下兼顧效能與可靠性。"
 
 #: sites/tb.pro/index.html:122
 msgid "Where will my data be hosted?"
@@ -1170,7 +1172,7 @@ msgstr "我的資料會存放在哪裡？"
 
 #: sites/tb.pro/index.html:126
 msgid "Thundermail data is hosted on infrastructure located in Germany, supporting reliable delivery worldwide and prioritizing privacy."
-msgstr ""
+msgstr "Thundermail 的資料託管於德國境內的基礎設施，確保全球寄送穩定可靠，並以隱私保護為優先。"
 
 #: sites/tb.pro/index.html:133
 msgid "Will I be able to use my own domain?"
@@ -1180,7 +1182,7 @@ msgstr "我可以掛上自己的網域嗎？"
 msgid ""
 "Choose from @thundermail.com or @tb.pro addresses, or bring your own custom domain for a professional touch. Your email, your identity, your way to have full control over how you present yourself "
 "online."
-msgstr ""
+msgstr "您可以選用 @thundermail.com 或 @tb.pro 電子郵件地址，也能使用自己的自訂網域，展現專業形象。您的電子郵件、您的身分，由您全權掌控自己的網路形象。"
 
 #: sites/tb.pro/index.html:144
 msgid "Can Thundermail only be used with Thunderbird?"
@@ -1188,7 +1190,7 @@ msgstr "Thundermail 只能搭配 Thunderbird 使用嗎？"
 
 #: sites/tb.pro/index.html:148
 msgid "While we recommend using Thunderbird, you can use your new Thundermail email account on any device or mail program."
-msgstr ""
+msgstr "雖然我們建議您使用 Thunderbird，但您可以在任何裝置、任何慣用的郵件軟體中使用 Thundermail 帳號。"
 
 #: sites/tb.pro/index.html:159
 msgid "Email Power Tools"
@@ -1204,7 +1206,7 @@ msgstr "輕鬆安排時程"
 
 #: sites/tb.pro/index.html:175
 msgid "Stop exchanging multiple messages to schedule a meeting. Share a link and let others book time on your calendar."
-msgstr ""
+msgstr "不必再為了安排會議而來回傳送多則訊息。只要分享連結，讓其他人直接在您的行事曆上預約時段。"
 
 #: sites/tb.pro/index.html:190 sites/tb.pro/technical/index.html:97
 msgid "Send"
@@ -1216,7 +1218,7 @@ msgstr "安全地附加檔案"
 
 #: sites/tb.pro/index.html:196
 msgid "Send large, end to end encrypted files directly from your email. From personal videos to sensitive documents, it’s simple and secure."
-msgstr ""
+msgstr "直接透過電子郵件傳送經端對端加密的大型檔案。無論是私人影片或敏感文件，都能輕鬆又安全地傳送。"
 
 #: sites/tb.pro/appointment/index.html:12
 msgid "Thunderbird Appointment"
@@ -1224,7 +1226,7 @@ msgstr "Thunderbird Appointment"
 
 #: sites/tb.pro/appointment/index.html:13 sites/tb.pro/appointment/index.html:20
 msgid "Thunderbird Appointment makes it easy to find a time to meet. So you can ditch the admin and streamline your day."
-msgstr ""
+msgstr "Thunderbird Appointment 讓您輕鬆找出合適的會議時間，省去繁瑣的行政作業，讓一天的行程更有效率。"
 
 #: sites/tb.pro/appointment/index.html:18
 msgid "Plan Less. Do more."
