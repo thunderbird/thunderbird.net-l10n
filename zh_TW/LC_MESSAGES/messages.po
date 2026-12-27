@@ -1416,7 +1416,7 @@ msgstr "端到端加密"
 msgid ""
 "Your files are protected from the moment they leave your device until they reach their destination. With encryption both in transit and at rest, plus optional password protection, sensitive "
 "documents stay private, so even we can’t see what you’re sharing."
-msgstr ""
+msgstr "您的檔案從離開裝置到抵達目的地，全程都受到保護。透過傳輸中與靜態加密，以及可選用的密碼保護，敏感文件得以保持私密，就連我們也無法查看您分享的內容。"
 
 #: sites/tb.pro/send/index.html:45
 msgid "Massive File Support"
@@ -1426,7 +1426,7 @@ msgstr "支援超大型檔案"
 msgid ""
 "Share files up to 20GB without worrying about attachment restrictions. Whether it’s high-resolution photos, design files, or project archives, Send handles what traditional email can’t, while "
 "maintaining the familiar attachment experience in Thunderbird Desktop."
-msgstr ""
+msgstr "輕鬆分享最大 20GB 的檔案，不必擔心附件限制。無論是高解析度相片、設計檔案或專案封存檔，Send 都能傳送傳統電子郵件無法處理的內容，同時保留 Thunderbird 桌面版熟悉的附件操作體驗。"
 
 #: sites/tb.pro/send/index.html:52
 msgid "Desktop App Integrated"
@@ -1436,7 +1436,7 @@ msgstr "已整合桌面程式"
 msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
-msgstr ""
+msgstr "直接從 Thunderbird 桌面版傳送大型檔案，就像附加一般檔案一樣。使用 Thunderbird 的收件者會看到一般的電子郵件附件，其他人則可透過連結安全地存取檔案。"
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
@@ -1455,7 +1455,7 @@ msgstr "訂閱服務的技術規格"
 msgid ""
 "Here is a plain look at what's under the hood of Thundermail: how it connects, what's included, where your data lives, and how it's protected. If something below doesn't answer your question, our <a"
 " href=\"%(url)s\">support team</a> is happy to help."
-msgstr ""
+msgstr "以下將以淺顯易懂的方式介紹 Thundermail 的運作原理：如何連線、包含哪些內容、您的資料儲存於何處，以及如何受到保護。如果以下內容未能解答您的疑問，我們的<a href=\"%(url)s\">支援團隊</a>很樂意協助您。"
 
 #: sites/tb.pro/technical/index.html:27
 msgid "Thundermail Features"
@@ -1473,11 +1473,11 @@ msgstr "支援以 TLS 使用 IMAP4rev1/rev2、驗證身分後的 SMTP 寄件，�
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
-msgstr ""
+msgstr "信件匣模式"
 
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
-msgstr ""
+msgstr "別名與自訂網域地址均可對應至同一個信箱，而非各自獨立的帳號。請使用伺服器端的 Sieve 規則或用戶端篩選器，依收件地址分類郵件。"
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
@@ -1485,7 +1485,7 @@ msgstr "垃圾信偵測"
 
 #: sites/tb.pro/technical/index.html:34
 msgid "Powered by Stalwart; classifies inbound mail server-side using rules, reputation signals, and statistical analysis. Thundermail tunes the scoring to reduce false positives."
-msgstr ""
+msgstr "由 Stalwart 提供技術支援；透過規則、信譽訊號與統計分析，在伺服器端分類收到的郵件。Thundermail 會調整評分機制，以減少誤判。"
 
 #: sites/tb.pro/technical/index.html:35 sites/tb.pro/technical/index.html:121
 msgid "Webmail"
@@ -1502,7 +1502,7 @@ msgstr "SMTP 郵件轉寄"
 #: sites/tb.pro/technical/index.html:38
 msgid ""
 "Authenticated SMTP submission is available on port 465 with implicit TLS and port 587 with STARTTLS. App passwords let clients, devices, and services send without using the main account password."
-msgstr ""
+msgstr "經驗證的 SMTP 郵件寄件服務可透過使用隱式 TLS 的 465 連接埠，或使用 STARTTLS 的 587 連接埠進行。應用程式密碼可讓用戶端、裝置和服務傳送郵件，而無須使用主要帳號的密碼。"
 
 #: sites/tb.pro/technical/index.html:39
 msgid "Server-side Filtering"
@@ -1519,7 +1519,7 @@ msgstr "無限量行事曆"
 #: sites/tb.pro/technical/index.html:42
 msgid ""
 "No plan-level limit on calendar count. Synchronize via CalDAV (RFC 4791) or JMAP for Calendars, whose event model is JSCalendar; the JMAP calendar extension is currently an IETF Internet-Draft."
-msgstr ""
+msgstr "各方案皆不限制行事曆數量。可透過 CalDAV（RFC 4791）或 JMAP for Calendars 進行同步；後者採用 JSCalendar 事件模型，其 JMAP 行事曆擴充套件目前仍是 IETF 網際網路草案。"
 
 #: sites/tb.pro/technical/index.html:43
 msgid "Unlimited contacts"
