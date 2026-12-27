@@ -127,7 +127,7 @@ msgstr "通知與同步"
 msgid ""
 "Broken out from the rearchitecture program to prioritize this specific effort, because many of the low ratings are because of this and we are listening to what our community wants. We have "
 "documented the current issues and begun introducing initial solutions. This work is closely tied to the rearchitecture effort."
-msgstr ""
+msgstr "我們已將這項工作從重新架構計畫中獨立出來，以便優先處理，因為許多低評分都與此有關，而我們也重視社群的需求。我們已記錄目前的問題，並開始導入初步的解決方案。這項工作與重新架構密切相關。"
 
 #: sites/roadmaps.thunderbird.net/android/index.html:13 sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Calendar Exploration"
@@ -298,7 +298,7 @@ msgstr "行事曆對話框的 UI/UX 設計"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:16
 msgid "Complete the refresh of the calendar interface and user experience. Some protocols handling changes might be needed. This work will also land a major part of the compose window refresh."
-msgstr ""
+msgstr "完成行事曆介面與使用者體驗的全面改版。部分通訊協定的處理方式可能也需要調整。這項工作也將完成撰寫視窗改版的大部分內容。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "System Add-on Integration - Remote Updates"
@@ -306,7 +306,7 @@ msgstr "系統附加元件整合 - 遠端更新"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:17
 msgid "Building on the system add-on integration shipped in 153, enable system add-ons to be updated remotely, outside of the regular release train."
-msgstr ""
+msgstr "以 153 版推出的系統附加元件整合功能為基礎，啟用系統附加元件的遠端更新，不受一般版本發布週期限制。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Conversation View"
@@ -314,7 +314,7 @@ msgstr "對話畫面"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:21
 msgid "Display related messages together as a single conversation. This work depends on the new Global Database (Panorama)."
-msgstr ""
+msgstr "將相關訊息整合顯示為單一對話。此功能需使用新版全域資料庫（Panorama）。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "JMAP"
@@ -322,7 +322,7 @@ msgstr "JMAP"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:22
 msgid "Add support for the JMAP protocol. This will be a priority in 2027 as Thundermail opens to the public and leverages JMAP."
-msgstr ""
+msgstr "新增對 JMAP 通訊協定的支援。隨著 Thundermail 於 2027 年向大眾開放並採用 JMAP，這將成為優先事項。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:26
 msgid "OAuth2 Enhancements"
@@ -332,7 +332,7 @@ msgstr "OAuth2 加強功能"
 msgid ""
 "OAuth became a significant initiative due to evolving provider authentication requirements (including PKCE adoption), browser-based authentication improvements, and the need to deliver a seamless "
 "Thundermail sign-in experience. Delivery began in 154."
-msgstr ""
+msgstr "隨著服務提供者的身分驗證要求不斷演進（包括採用 PKCE）、瀏覽器式驗證持續改善，以及提供流暢 Thundermail 登入體驗的需求日益增加，OAuth 因而成為一項重要計畫。此功能自 154 版起開始推出。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise"
@@ -340,7 +340,7 @@ msgstr "Thunderbird 企業版"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:27
 msgid "Thunderbird Enterprise work was completed, including extending the add-ons Account API to accommodate Enterprise requirements."
-msgstr ""
+msgstr "Thunderbird 企業版相關工作已完成，包括擴充附加元件的帳號 API，以滿足企業版需求。"
 
 #: sites/roadmaps.thunderbird.net/desktop/index.html:28
 msgid "First Time User Experience: Account Hub"
@@ -705,11 +705,11 @@ msgstr "完整的郵件撰寫與閱讀體驗"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:11
 msgid "Implement the full reading and writing email experience on mobile. Compose, reading, and writing are in place; the remaining piece is rendering the inbox."
-msgstr ""
+msgstr "在行動裝置上實作完整的電子郵件讀寫體驗。郵件撰寫、閱讀與編輯功能皆已就緒；目前只剩收件匣的顯示功能尚待完成。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:12
 msgid "Exploring calendar support with a platform-agnostic approach alongside Android, while looking for some quick wins on iOS."
-msgstr ""
+msgstr "在 Android 之外也以跨平台方式探索行事曆支援，並尋找能在 iOS 上快速見效的做法。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:16
 msgid "JMAP Support - Complete Implementation"
@@ -719,7 +719,7 @@ msgstr "JMAP 支援 - 完整實作"
 msgid ""
 "Support the JMAP protocol as one of the first extra protocols we ship with by default outside of IMAP. Currently we are prioritizing IMAP so the first release covers all email users. Now planned for"
 " 2027."
-msgstr ""
+msgstr "除了 IMAP 之外，JMAP 將是首批預設提供的額外通訊協定之一。目前我們還在優先處理 IMAP，讓第一個版本就能滿足所有使用者。計畫將於 2027 年完成。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid "Database - Phase 2"
@@ -728,7 +728,7 @@ msgstr "資料庫 - 第 2 階段"
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
-msgstr ""
+msgstr "將資料庫操作從通訊協定與框架的開發工作中拆分出來，以提供更完整的功能。應用程式第一版可採用記憶體內快取，僅提供基本的資料庫功能。"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
