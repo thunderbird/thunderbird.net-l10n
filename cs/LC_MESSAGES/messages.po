@@ -754,7 +754,9 @@ msgstr "Databáze - Fáze 2"
 #: sites/roadmaps.thunderbird.net/ios/index.html:17
 msgid ""
 "Split out from the protocol and framework work to provide more fully featured database operations. The first version of the app can ship using an in-memory cache with minimal database functionality."
-msgstr "Oddělte práci nad protokolem a frameworkem tak, abyste zajistili více funkcí databáze operací. První verze aplikace může být dodávána s použitím mezipaměti s minimální funkčností databáze."
+msgstr ""
+"Vyčleněno z práce na protokolu a frameworku, aby bylo možné nabídnout pokročilejší databázové operace. První verze aplikace může být vydána s mezipamětí v operační paměti a pouze základními "
+"databázovými funkcemi."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:18
 msgid "Email Encryption Support"
@@ -766,9 +768,9 @@ msgid ""
 " We are focusing on the core app experience first: encryption needs an app that reliably loads emails for reading and writing, and because every provider implements the mail standards "
 "(IMAP/SMTP/MIME) a little differently, we are making sure every case is covered and reliable before building on top of it."
 msgstr ""
-"Počáteční podpora pro šifrované zprávy (OpenPGP a S/MIME s existujícími knihovnami). Toto bylo dříve součástí iniciativy Úplné čtení e-mailů a jejich psaní je naplánováno na rok 2027. Nejprve se "
-"zaměřujeme na jádro aplikace: k šifrování je potřeba aplikace, která spolehlivě načítá e-maily pro čtení a psaní, a protože každý poskytovatel má standardy (IMAP/SMTP/MIME) trochu jinak, ujišťujeme "
-"se, že je pokrytý a spolehlivý každý případ, než na tom stavíme."
+"Základní podpora šifrovaných zpráv (OpenPGP a S/MIME s využitím stávajících knihoven). Původně byla součástí iniciativy zaměřené na plnohodnotné psaní a čtení e-mailů, nyní je však plánována na rok "
+"2027. Nejprve se soustředíme na základní fungování aplikace: šifrování vyžaduje aplikaci, která spolehlivě načítá e-maily pro čtení i psaní. Protože každý poskytovatel implementuje poštovní "
+"standardy (IMAP/SMTP/MIME) trochu jinak, chceme před dalším rozšiřováním zajistit spolehlivou podporu všech případů."
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:22
 msgid "Architecture"
@@ -817,7 +819,7 @@ msgstr "Podpora JMAP - Průzkum"
 
 #: sites/roadmaps.thunderbird.net/ios/index.html:26
 msgid "Initial exploration of the JMAP protocol is complete. The full scaffolding will be done as part of the complete implementation."
-msgstr "Úvodní průzkum protokolu JMAP je dokončen. Kompletní lešení bude hotovo jako součást kompletní implementace."
+msgstr "Úvodní analýza protokolu JMAP je dokončena. Veškerá potřebná infrastruktura bude vytvořena v rámci úplné implementace."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:4
 msgid "Services Roadmap"
@@ -841,21 +843,21 @@ msgid ""
 "scope will initially be limited to basic folder visibility and message display. An alpha version has shipped to users, and we are continuing to work on the initial milestones, including integrating "
 "webmail into the main product headers. Work on webmail will continue into 2027."
 msgstr ""
-"Co by to bylo za e-mailovou službu bez webmailu? Budeme trávit čas vylepšováním použitelnosti ověřování konceptu a umožníme ho jako experimentální funkci pro uživatele, kteří chtějí brzy zkoušet "
-"nové věci. Rozsah bude zpočátku omezen na základní viditelnost složek a zobrazení zpráv. Uživatelům byla odeslána alfa verze a my pokračujeme v práci na prvních milníčkách, včetně integrace webmailu"
-" do hlavičky hlavního produktu. Práce na webmailu budou pokračovat do roku 2027."
+"Jaká by to byla e-mailová služba bez webmailu? Zaměříme se na zlepšení použitelnosti prototypu a zpřístupníme jej jako experimentální funkci uživatelům, kteří rádi zkoušejí novinky mezi prvními. "
+"Zpočátku bude nabízet pouze základní zobrazení složek a zpráv. Alfa verze již byla uživatelům zpřístupněna a nadále pracujeme na prvních milnících, včetně začlenění webmailu do hlavních záhlaví "
+"produktu. Vývoj webmailu bude pokračovat i v roce 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid "Account Offboarding"
-msgstr "Opuštění účtu"
+msgstr "Ukončení účtu"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:12
 msgid ""
 "Work has begun on the account offboarding process. This is a complex project with many moving pieces, so we are breaking it down to focus on the highest-impact parts first. Work will continue "
 "through Q4 and into early 2027."
 msgstr ""
-"Byly zahájeny práce na procesu opuštění účtu. Toto je složitý projekt s mnoha pohyblivými částmi, proto ho rozdělíme tak, aby se první zaměřily na ty nejpůsobivější části. Práce budou pokračovat "
-"během 4. čtvrtletí a do začátku roku 2027."
+"Zahájili jsme práce na procesu ukončování účtů. Jde o komplexní projekt s mnoha vzájemně provázanými částmi, proto jej realizujeme postupně a nejprve se zaměřujeme na oblasti s největším dopadem. "
+"Práce budou pokračovat po celé 4. čtvrtletí až do začátku roku 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "Accessibility Improvements"
@@ -863,7 +865,7 @@ msgstr "Zlepšení přístupnosti"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:13
 msgid "An ongoing effort across all our products. We are currently running a UX audit and usability study on Thundermail webmail."
-msgstr "Neustálé úsilí napříč všemi našimi produkty. V současné době probíhá UX audit a studie použitelnosti webové pošty Thundermail."
+msgstr "Na zdokonalování všech našich produktů pracujeme průběžně. V současnosti provádíme UX audit a studii použitelnosti webmailu Thundermail."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:17
 msgid "Import email, contacts, and calendar feature"
@@ -874,8 +876,8 @@ msgid ""
 "As one of the top ideas on ideas.tb.pro, we have added this suggestion from: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature and it fits into our quest to make Thundermail the "
 "users’ primary inbox. Now planned for 2027."
 msgstr ""
-"Jako jeden z nejlepších nápadů na Ideas.tb.pro jsme přidali tento návrh z adresy: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature, který zapadá do našeho úsilí o nastavit "
-"Thundermail jako hlavní složku doručené pošty. Nyní je plánováno na rok 2027."
+"Tento návrh, který patří mezi nejlépe hodnocené nápady na ideas.tb.pro, jsme převzali z: https://ideas.tb.pro/p/import-email-calendar-and-contacts-feature a zapadá do našeho úsilí učinit z "
+"Thundermailu hlavní schránku uživatelů. Nyní je naplánován na rok 2027."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:21
 msgid "Improve Thundermail Add-on Integration"
@@ -886,7 +888,7 @@ msgid ""
 "The add-on that enables Thundermail features in Thunderbird desktop now ships as a system add-on, keeping the barrier to entry low and making these features easier to discover and use within "
 "Thunderbird."
 msgstr ""
-"Doplněk, který umožňuje funkce Thundermailu v desktopovém Thunderbirdu, je nyní k dispozici jako systémový doplněk, čímž brání vstupu na trh a usnadňuje jeho objevení a použití v rámci Thunderbirdu."
+"Doplněk, který zpřístupňuje funkce Thundermailu v Thunderbirdu pro počítače, je nyní dodáván jako systémový doplněk, takže je snadné začít a tyto funkce lze v Thunderbirdu snáze najít a používat."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:22
 msgid "Active Sessions"
@@ -902,7 +904,7 @@ msgstr "Monitorování a upozornění"
 
 #: sites/roadmaps.thunderbird.net/services/index.html:23
 msgid "Improved monitoring and alerting across our services."
-msgstr "Vylepšili jsme monitorování a upozornění napříč našimi službami."
+msgstr "Zdokonalené monitorování a výstrahy ve všech našich službách."
 
 #: sites/roadmaps.thunderbird.net/services/index.html:24
 msgid "Services Logging"
