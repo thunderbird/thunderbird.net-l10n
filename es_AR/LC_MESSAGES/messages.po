@@ -1300,23 +1300,23 @@ msgstr ""
 
 #: sites/tb.pro/appointment/index.html:39
 msgid "Simply Powerful"
-msgstr ""
+msgstr "Simplemente poderoso"
 
 #: sites/tb.pro/appointment/index.html:41
 msgid "An intuitive interface unlocks powerful capabilities. Select available times, send a customizable link, and track RSVPs real-time."
-msgstr ""
+msgstr "Una interfaz intuitiva que desbloquea capacidades poderosas. Seleccioná los horarios disponibles, enviá un enlace personalizable y rastreá las confirmaciones de asistencia en tiempo real."
 
 #: sites/tb.pro/appointment/index.html:45
 msgid "Broadly Compatible"
-msgstr ""
+msgstr "Ampliamente compatible"
 
 #: sites/tb.pro/appointment/index.html:47
 msgid "Coordinate with contacts using Thunderbird, Google, Microsoft, and more. With unique CalDAV support, syncing is easy and everyone is invited."
-msgstr ""
+msgstr "Coordiná con contactos usando Thunderbird, Google, Microsoft y más. Con el soporte único de CalDAV, la sincronización es fácil y todos están invitados."
 
 #: sites/tb.pro/appointment/index.html:52
 msgid "Private, Open, Practical"
-msgstr ""
+msgstr "Privado, abierto, práctico"
 
 #: sites/tb.pro/appointment/index.html:54
 msgid "Appointment is private, open source, and integrates with third-party tools like Zoom to align with the needs of your work and personal life."
@@ -1324,7 +1324,7 @@ msgstr ""
 
 #: sites/tb.pro/appointment/index.html:66 sites/tb.pro/send/index.html:66
 msgid "Made for You"
-msgstr ""
+msgstr "Hecho para vos"
 
 #: sites/tb.pro/appointment/index.html:69 sites/tb.pro/send/index.html:69
 msgid "Open Source"
@@ -1335,16 +1335,20 @@ msgid ""
 "The technology powering Thundermail is freely licensed and open source, offering you transparency, security, and freedom. By subscribing you fund the development of our other open source tools which"
 " remain free-of-charge, free-of-ads, and free-of-data-harvesting."
 msgstr ""
+"La tecnología que hace funcionar a Thundermail tiene licencia libre y es de código abierto, lo que te ofrece transparencia, seguridad y libertad. Al suscribirte, financiás el desarrollo de nuestras "
+"otras herramientas de código abierto que siguen siendo gratuitas, sin publicidad y sin recolección de datos."
 
 #: sites/tb.pro/appointment/index.html:77 sites/tb.pro/send/index.html:77
 msgid "User Focused"
-msgstr ""
+msgstr "Orientado al usuario"
 
 #: sites/tb.pro/appointment/index.html:79 sites/tb.pro/send/index.html:79
 msgid ""
 "Thundermail is part of our mission to help you communicate, collaborate, and connect freely. The Thunderbird Desktop and Mobile apps remain the core of how we offer these benefits and your "
 "subscription helps us make them even better."
 msgstr ""
+"Thundermail es parte de nuestra misión de ayudarte a comunicarte, colaborar y conectarte libremente. Las aplicaciones Thunderbird para escritorio y móvil siguen siendo el núcleo de cómo ofrecemos "
+"estos beneficios y tu suscripción nos ayuda a hacerlas aún mejores."
 
 #: sites/tb.pro/appointment/index.html:85 sites/tb.pro/send/index.html:85
 msgid "Freedom Driven"
@@ -1355,10 +1359,12 @@ msgid ""
 "Money isn’t our mission, it is the means to bring freedom and productivity to as many people as possible. Freely licensed software, open source code, and open standards liberate you and remain at "
 "the heart of Thunderbird."
 msgstr ""
+"El dinero no es nuestra misión, es el medio para llevar libertad y productividad a la mayor cantidad de personas posible. El software con licencia libre, el código fuente abierto y los estándares "
+"abiertos te liberan y siguen siendo el corazón de Thunderbird."
 
 #: sites/tb.pro/appointment/index.html:98 sites/tb.pro/send/index.html:98
 msgid "Subscribe to Thundermail"
-msgstr ""
+msgstr "Suscribite a Thundermail"
 
 #: sites/tb.pro/includes/base/base.html:11
 msgid ""
@@ -1368,7 +1374,7 @@ msgstr ""
 
 #: sites/tb.pro/includes/base/footer.html:13
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: sites/tb.pro/includes/base/footer.html:15
 msgid "Need help? Visit Support"
@@ -1422,7 +1428,7 @@ msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-des
 #: sites/tb.pro/includes/macros/subscription-plan.html:28
 #, python-format
 msgid "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">of Send Storage</span>"
-msgstr ""
+msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-desc\">de almacenamiento para envíos</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:33
 #, python-format
@@ -1502,6 +1508,8 @@ msgid ""
 "Send large files directly from Thunderbird Desktop just like any other attachment. Recipients with Thunderbird see your files as natural email attachments, others can access them securely via a "
 "link."
 msgstr ""
+"Enviá archivos grandes directamente desde Thunderbird de escritorio como cualquier otro adjunto. Los destinatarios con Thunderbird ven tus archivos como adjuntos de correo electrónico naturales, "
+"otros pueden acceder a ellos de forma segura a través de un enlace."
 
 #: sites/tb.pro/technical/index.html:7
 msgid "Technical Specifications"
@@ -1535,6 +1543,8 @@ msgid ""
 "Supports IMAP4rev1/rev2 over TLS, authenticated SMTP submission, and JMAP for Mail (RFC 8621) over HTTPS. JMAP batches operations and supports push updates, reducing round trips on high-latency "
 "connections."
 msgstr ""
+"Soporta IMAP4rev1/rev2 sobre TLS, envío SMTP autenticado y JMAP para correo (RFC 8621) sobre HTTPS. JMAP procesa operaciones por lotes y soporta actualizaciones push, lo que reduce las "
+"transferencias de ida y vuelta en conexiones de alta latencia."
 
 #: sites/tb.pro/technical/index.html:31
 msgid "Inbox model"
@@ -1543,6 +1553,8 @@ msgstr "Modelo de bandeja de entrada"
 #: sites/tb.pro/technical/index.html:32
 msgid "Aliases and custom-domain addresses map to one mailbox rather than separate accounts. Use server-side Sieve rules or client filters to sort messages by recipient address."
 msgstr ""
+"Los alias y las direcciones de dominio personalizado se asignan a un solo buzón en lugar de cuentas separadas. Use reglas Sieve del lado del servidor o filtros de cliente para ordenar los mensajes "
+"por dirección del destinatario."
 
 #: sites/tb.pro/technical/index.html:33
 msgid "Spam detection"
@@ -1670,35 +1682,35 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:73
 msgid "Booking management"
-msgstr ""
+msgstr "Administración de reservas"
 
 #: sites/tb.pro/technical/index.html:74
 msgid "Owners can approve or decline requests, enable automatic confirmation, and cancel bookings. Rescheduling and modification are not yet supported."
-msgstr ""
+msgstr "Los propietarios pueden aprobar o rechazar solicitudes, habilitar la confirmación automática y cancelar reservas. La reprogramación y la modificación aún no están soportadas."
 
 #: sites/tb.pro/technical/index.html:75
 msgid "Booking link"
-msgstr ""
+msgstr "Enlace de reserva"
 
 #: sites/tb.pro/technical/index.html:76
 msgid "Public booking pages require no visitor account and use a customizable, rotatable apt.mt slug; rotating it invalidates the previous URL."
-msgstr ""
+msgstr "Las páginas de reservas públicas no requieren una cuenta de visitante y usan un slug apt.mt personalizable y rotativo; rotarlo invalida la URL anterior."
 
 #: sites/tb.pro/technical/index.html:77
 msgid "Video meetings"
-msgstr ""
+msgstr "Videollamadas"
 
 #: sites/tb.pro/technical/index.html:78
 msgid "Zoom connects through OAuth; each confirmed booking can create a distinct Zoom meeting and join URL. A static meeting URL is also supported."
-msgstr ""
+msgstr "Zoom se conecta a través de OAuth; cada reserva confirmada puede crear una reunión de Zoom distinta y una URL de entrada. También se admite una URL de reunión estática."
 
 #: sites/tb.pro/technical/index.html:83
 msgid "Storage"
-msgstr ""
+msgstr "Almacenamiento"
 
 #: sites/tb.pro/technical/index.html:85
 msgid "Mail storage"
-msgstr ""
+msgstr "Almacenamiento de correo"
 
 #: sites/tb.pro/technical/index.html:86
 msgid "The Early Bird plan includes 30 GB per inbox; internally this is a 30 GiB Stalwart quota, with usage reported by the mail server."
@@ -1714,7 +1726,7 @@ msgstr ""
 
 #: sites/tb.pro/technical/index.html:93
 msgid "Bundled services"
-msgstr ""
+msgstr "Servicios incluidos"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
