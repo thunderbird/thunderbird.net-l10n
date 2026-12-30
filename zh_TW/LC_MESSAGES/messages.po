@@ -1653,13 +1653,13 @@ msgstr "套裝服務"
 
 #: sites/tb.pro/technical/index.html:96
 msgid "Appointment is included with the subscription, providing availability sharing and self-service scheduling to reduce booking coordination by email."
-msgstr ""
+msgstr "訂閱方案包含 Appointment 功能，可分享可預約時段讓預約者自行選擇，減少需透過電子郵件來回協調預約。"
 
 #: sites/tb.pro/technical/index.html:98
 msgid ""
 "Send is included for end-to-end encrypted file sharing. Before upload, every file is encrypted with a unique 256-bit AES-GCM key; that key is wrapped with a per-folder 256-bit AES-KW key, and "
 "neither is stored in plaintext on the server."
-msgstr ""
+msgstr "內建 Send 功能，提供端到端加密的檔案分享機制。每個檔案在上傳前，都會使用專屬的 256 位元 AES-GCM 金鑰加密；該金鑰再以各資料夾專屬的 256 位元 AES-KW 金鑰封裝，且兩者皆不會明文儲存在伺服器上。"
 
 #: sites/tb.pro/technical/index.html:103
 msgid "Privacy & security"
@@ -1681,7 +1681,7 @@ msgstr "應用程式密碼"
 msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
-msgstr ""
+msgstr "可從帳號儀表板進行管理。支援 OAuth2 的郵件軟體可使用 Thunderbird 帳號登入。舊型軟體則共用一組可更換的應用程式密碼，且僅以 Argon2 雜湊值儲存；更換後，使用該密碼的所有軟體都無法再連線，且無法還原密碼明文。"
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
@@ -1689,7 +1689,7 @@ msgstr "兩階段驗證"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
-msgstr ""
+msgstr "使用驗證器應用程式的 TOTP（RFC 6238）與單次復原碼保護您的帳號。不支援透過簡訊或電子郵件復原。"
 
 #: sites/tb.pro/technical/index.html:115
 msgid "Access & setup"
@@ -1703,7 +1703,7 @@ msgstr "Thunderbird 桌面版"
 msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
-msgstr ""
+msgstr "自 Thunderbird 153 ESR 版起，帳號中心提供一鍵式 OAuth2 設定功能。此整合功能以內建系統擴充套件的形式提供，因此無須另行安裝附加元件；郵件仍以 TLS 加密後使用 IMAP 與 SMTP 收發。"
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
@@ -1711,11 +1711,11 @@ msgstr "行動應用程式"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr ""
+msgstr "Thunderbird for Android 透過採用 TLS 與 OAuth2 的 IMAP 和 SMTP 連線。目前 Android 版尚未提供 JMAP 支援。"
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr ""
+msgstr "透過 Thunderbird Accounts/OIDC，直接從帳號儀表板存取網頁郵件，無須設定軟體或使用應用程式密碼。"
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
@@ -1723,7 +1723,7 @@ msgstr "第三方軟體"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
-msgstr ""
+msgstr "使用連接埠 993 的 IMAP 搭配連接埠 465 的 SMTP over TLS，或透過連接埠 443 的 HTTPS 使用 JMAP Mail/Submission。建議優先使用 OAuth2；舊型軟體則可使用應用程式密碼。不提供 POP。"
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
