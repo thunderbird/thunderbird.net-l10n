@@ -1454,22 +1454,22 @@ msgstr "<span class=\"info-number\">%(storage)s GB</span> <span class=\"info-des
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inbox,</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Inboxes,</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Caixa de entrada,</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Caixas de entrada,</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:34
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Address</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Email Addresses</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Endereço de e-mail</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Endereços de e-mail</span>"
 
 #: sites/tb.pro/includes/macros/subscription-plan.html:39
 #, python-format
 msgid "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domain</span>"
 msgid_plural "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Custom Domains</span>"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Domínio personalizado</span>"
+msgstr[1] "<span class=\"info-number\">%(count)s</span> <span class=\"info-desc\">Domínio personalizado</span>"
 
 #: sites/tb.pro/send/index.html:12
 msgid "Thunderbird Send"
@@ -1497,7 +1497,7 @@ msgstr ""
 
 #: sites/tb.pro/send/index.html:39
 msgid "End-to-End Encrypted"
-msgstr ""
+msgstr "Encriptação ponto a ponto"
 
 #: sites/tb.pro/send/index.html:41
 msgid ""
