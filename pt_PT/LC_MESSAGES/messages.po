@@ -1805,52 +1805,58 @@ msgid ""
 "Managed from the account dashboard. OAuth2-capable clients use Thunderbird Accounts sign-in. Legacy clients share one replaceable app password, stored only as an Argon2 hash; replacing it "
 "invalidates every client using it, and plaintext cannot be recovered."
 msgstr ""
+"Gerido a partir do painel de controlo da conta. Os clientes com capacidade OAuth2 utilizam o início de sessão das contas do Thunderbird. Os clientes mais antigos partilham uma palavra-passe de "
+"aplicação substituível, armazenada apenas como um hash Argon2; a sua substituição invalida todos os clientes que a utilizam, e o texto simples não pode ser recuperado."
 
 #: sites/tb.pro/technical/index.html:109
 msgid "2-Factor Authentication"
-msgstr ""
+msgstr "Autenticação de 2 fatores"
 
 #: sites/tb.pro/technical/index.html:110
 msgid "Protect your account with authenticator-app TOTP (RFC 6238) and one-time recovery codes. SMS and email recovery are not supported."
-msgstr ""
+msgstr "Proteja a sua conta com uma aplicação de autenticação TOTP (RFC 6238) e códigos de recuperação únicos. A recuperação por SMS e e-mail não é suportada."
 
 #: sites/tb.pro/technical/index.html:115
 msgid "Access & setup"
-msgstr ""
+msgstr "Acesso e configuração"
 
 #: sites/tb.pro/technical/index.html:117
 msgid "Thunderbird desktop"
-msgstr ""
+msgstr "Thunderbird para computador"
 
 #: sites/tb.pro/technical/index.html:118
 msgid ""
 "Beginning with Thunderbird 153 ESR, Account Hub provides one-click OAuth2 setup. The integration ships as a bundled system extension, so no separate add-on install is required; mail still uses IMAP "
 "and SMTP over TLS."
 msgstr ""
+"A partir do Thunderbird 153 ESR, o Centro de Contas permite configurar o OAuth2 com um só clique. A integração é fornecida como uma extensão de sistema incluída, pelo que não é necessário instalar "
+"um complemento em separado; o correio continua a utilizar IMAP e SMTP através de TLS."
 
 #: sites/tb.pro/technical/index.html:119
 msgid "Mobile apps"
-msgstr ""
+msgstr "Aplicações móveis"
 
 #: sites/tb.pro/technical/index.html:120
 msgid "Thunderbird for Android connects over IMAP and SMTP with TLS and OAuth2. JMAP support on Android is not yet shipped."
-msgstr ""
+msgstr "O Thunderbird para Android estabelece ligação através de IMAP e SMTP com TLS e OAuth2. O suporte para JMAP ainda não está disponível no Android."
 
 #: sites/tb.pro/technical/index.html:122
 msgid "Access webmail from the account dashboard using Thunderbird Accounts/OIDC; no client configuration or app password is required."
-msgstr ""
+msgstr "Aceda ao webmail através do painel da conta com as Contas Thunderbird/OIDC; não é necessário configurar o cliente nem utilizar uma palavra-passe de aplicação."
 
 #: sites/tb.pro/technical/index.html:123
 msgid "Third-party clients"
-msgstr ""
+msgstr "Clientes de terceiros"
 
 #: sites/tb.pro/technical/index.html:124
 msgid "Use IMAP on port 993 plus SMTP on port 465 over TLS, or JMAP Mail/Submission over HTTPS on port 443. OAuth2 is preferred; app passwords support legacy clients. POP is not offered."
 msgstr ""
+"Utilizar IMAP na porta 993 mais SMTP na porta 465 por TLS ou JMAP Mail/Submission sobre HTTPS na porta 443. OAuth2 é preferido; as palavras-passe da aplicação suportam clientes de legado. POP não é "
+"disponibilizado."
 
 #: sites/tb.pro/technical/index.html:125
 msgid "Onboarding"
-msgstr ""
+msgstr "Introdução"
 
 #: sites/tb.pro/technical/index.html:126
 msgid ""
